@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15063953891783477757",
+  "started_at": 1795957618,
+  "completed_at": 1795957777,
+  "pages": 4,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15064523457084791736",
@@ -767,11 +771,91 @@
       "created_at": 1795777283,
       "platform": "channels",
       "content_unavailable": false
+    },
+    {
+      "comment_id": "15064936191139911885",
+      "author": "育铨",
+      "content": "善恶终有报，天道好轮回，不信抬头看，苍天饶过谁。",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795880340,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15064456853925863027",
+      "author": "修心6387",
+      "content": "🍎二、提出了3点要求：\n①请大家一定要做到相信万董！支持万董！跟随万董！祝福万董！坚定信念：信念是什么？信念就是不管经历什么风吹草动不动摇，任何时候万董、公司、市场伙伴都是一个三角鼎立坚不可催的整体，每一个人各司其职，这个有机整体就稳步前进。不信谣不传谣.更不要捕风捉影，不要风声鹤唳，要立得住，泰山崩于前而色不变，何况根本没有什么事情，一切以万总的信息为主。万董远在大洋彼岸，还在为我们圆梦马不停蹄奔波拼搏，我们在后方一定要团结一致，全力支持，一个声音，一个阵仗，一个思想。\n②心往一处想劲往一处使：大家各司其职全力以赴：宣总带着我们运营部的伙伴在公司将这份财报加班加点熬了两个通宵，终于全部赶出来并提交了。公司每一个部门的员工都在非常努力踏实的工作，我们市场的每一个伙伴在我们的领导人的带领下，也在稳步地往前推进我们的业务。远在大洋彼岸的万总也是日夜不停的奔波着；",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795823199,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15064456585885785728",
+      "author": "修心6387",
+      "content": "11月23日全国合伙人会议内容摘要：（供未参会者学习参考）\n\n叶总分享：\n🍎一、三个好消息\n①我们Q3季度的财报已经于11月20提交且完全通过审核了，已经可在OTC的官网可以看到了，数据业绩.利润率无论是环比还是同比都非常不错！后期每个季度的业绩.利润都在OTC官网上公开的。\n②万总在百忙之中召集高管们开了会，董事长在美国为我们的圆梦之旅、为我们的梦想做最后的一系列的流程的签订和推进，为我们的梦想奋斗，回国后会如实告知大家的，敬请期待；\n③组织升级：公司市场部已经成立了宣传部，会把第一手资料和消息通过各战区的宣传员精准发送给大家；",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795823167,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15064027729620573712",
+      "author": "朱芙蓉1...",
+      "content": "[评论内容无法获取]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795772043,
+      "platform": "channels",
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "红色背景上排列金色书法祝福语“顺风顺水顺财神一帆风顺”",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：红色背景上排列金色书法祝福语“顺风顺水顺财神一帆风顺”"
+    },
+    {
+      "comment_id": "15064027671423098450",
+      "author": "朱芙蓉1...",
+      "content": "加油加油加油[强][强][强][强][合十]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795772036,
+      "platform": "channels",
+      "content_unavailable": false
     }
   ],
-  "pages": 3,
-  "cursor": 0,
-  "last_buffer": "CtEGCP///////////wEYuLfQ0M2I/IfRARigttTclKPfidEBGNC3gPmXgZiH0QEY4Lvs8azzg4fRARjXl5DzpeTWiNEBGKeXvOaG06aI0QEYrZKM1sX6sIjRARjYkuTJuNzlh9EBGL25gK+PgeeH0QEYxZXogOv7o4fRARiamqjAvcCHh9EBGJmUhKGDrKmH0QEYwJusmdbpqofRARiFsIy8pJCDh9EBGO2WsP7MvIuH0QEYs7LcvZm8rIfRARiNmpisqpWfh9EBGI6ynKvkuq+I0QEYhryEoaDmlIfRARjYuqyOtKb/htEBGJK81Ja888uJ0QEY5LPQ3r7Yh4nRARipsMTG7u+yiNEBGJScyOjt6KaI0QEYxZCU+dyvm4jRARjRvKyJzIDMidEBGIWVpJic+teJ0QEY2Je8h5Dy04jRARjSm4j+362iiNEBGJa51OPkooWI0QEY1JTkoY6rtIjRARi7vNjqmsfUiNEBGPK0wO21r/WH0QEYjJC89P+wgojRARjLl/CQ1dy2iNEBGLyQ+NjQpYSI0QEY1JO077/1n4jRARj2tYD/6Mzsh9EBGP+1hIWntdqH0QEY9by0iPWxx4jRARj+tMTP/fPlh9EBGK+w0Mal7KyI0QEYy7GUqu/Z/4fRARiutuC08eHih9EBGNGyiKOU6eeH0QEYnZzonKXXrIfRARiLsoT1i/7qh9EBGOq0yPuumM2H0QEYqJS0i8rP64fRARjctLDQl72IiNEBGOqX3PXz7J6I0QEY3prQ1IeT84fRARiOkojmw5Dxh9EBGKqb4KKTs6iI0QEYnJzw2NbB9IfRARiTlLyIk+zhh9EBGNOzpIzH1faH0QEYyrDs+aWTq4fRARiplMTp74qaiNEBGM+SzJ3znZeH0QEY3pfstsSq3YfRARiFsbDIs8qxh9EBGJ2UjP+4qLKH0QEY1rW48NTUlIfRARjwmLT33pmYh9EBGKC60Musm8WH0QEY7bTAz+G1q4fRARilt+Th0c31h9EBGNiS6Ln2sqKH0QEY4rrgzsulm4fRARj0usSx9bWQh9EBGNq14P7PtK2H0QEYhrSY643Ll4fRARjPu5Cp5/Ohh9EBGP61zPW3rJWH0QEwATj///////////8B",
-  "source_version": 2,
-  "updated_at": 1795957634
+  "primary_count": 80,
+  "reply_count": 0,
+  "reply_pages": 80,
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面情绪为主，共66条正面评论，大量使用表情符号表达对万董的支持、感恩和祝福；中性评论10条，多为普通提问或陈述；负面评论仅2条，表达失望、质疑或暗示报应。",
+    "negatives": [
+      {
+        "number": 5,
+        "reason": "表达多年落空的失望和对承诺的质疑"
+      },
+      {
+        "number": 76,
+        "reason": "暗示报应，含威胁和恶意"
+      }
+    ],
+    "positive_count": 66,
+    "neutral_count": 10,
+    "analyzed_count": 78,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 2
+  },
+  "video": {
+    "description": "所有难熬的时刻，都是登顶前最后的考验，同心聚力 沉心深耕，相信万总 相信我们团队！#万全通 #新健康运动 #健康运动",
+    "create_time": 1795763241,
+    "account_name": "万董健身日记"
+  }
 }
