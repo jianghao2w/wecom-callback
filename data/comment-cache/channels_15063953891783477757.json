@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15063953891783477757",
+  "started_at": 1795935838,
+  "completed_at": 1795936002,
+  "pages": 5,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15064523457084791736",
@@ -757,11 +761,65 @@
       "created_at": 1795777283,
       "platform": "channels",
       "content_unavailable": false
+    },
+    {
+      "comment_id": "15064027729620573712",
+      "author": "朱芙蓉1...",
+      "content": "[评论内容无法获取]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795772043,
+      "platform": "channels",
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "红色背景上排列三行金色祝福语“顺风顺水顺财神一帆风顺”",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：红色背景上排列三行金色祝福语“顺风顺水顺财神一帆风顺”"
+    },
+    {
+      "comment_id": "15064027671423098450",
+      "author": "朱芙蓉1...",
+      "content": "加油加油加油[强][强][强][强][合十]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795772036,
+      "platform": "channels",
+      "content_unavailable": false
     }
   ],
-  "pages": 4,
-  "cursor": 0,
-  "last_buffer": "CqUGCIa0mOuNy5eH0QEYuLfQ0M2I/IfRARjks9DevtiHidEBGNC3gPmXgZiH0QEY4Lvs8azzg4fRARjXl5DzpeTWiNEBGK2SjNbF+rCI0QEYp5e85obTpojRARiamqjAvcCHh9EBGMWV6IDr+6OH0QEYwJusmdbpqofRARizsty9mbysh9EBGL25gK+PgeeH0QEY2JLkybjc5YfRARiOspyr5LqviNEBGO2WsP7MvIuH0QEYhbCMvKSQg4fRARiNmpisqpWfh9EBGJmUhKGDrKmH0QEY2LqsjrSm/4bRARiGvIShoOaUh9EBGKmwxMbu77KI0QEY8rTA7bWv9YfRARjYl7yHkPLTiNEBGJa51OPkooWI0QEYvJD42NClhIjRARi7vNjqmsfUiNEBGPW8tIj1sceI0QEY0puI/t+toojRARjLl/CQ1dy2iNEBGOqX3PXz7J6I0QEYxZCU+dyvm4jRARiqm+Cik7OoiNEBGKiUtIvKz+uH0QEY/rTEz/3z5YfRARivsNDGpeysiNEBGP+1hIWntdqH0QEY3LSw0Je9iIjRARiUnMjo7eimiNEBGIuyhPWL/uqH0QEY1JO077/1n4jRARjRsoijlOnnh9EBGKmUxOnvipqI0QEYjJC89P+wgojRARiOkojmw5Dxh9EBGPa1gP/ozOyH0QEY1JTkoY6rtIjRARjLsZSq79n/h9EBGJ2UjP+4qLKH0QEY3pfstsSq3YfRARjemtDUh5Pzh9EBGO20wM/htauH0QEY4rrgzsulm4fRARiFsbDIs8qxh9EBGK624LTx4eKH0QEYnJzw2NbB9IfRARidnOicpdesh9EBGM+SzJ3znZeH0QEYk5S8iJPs4YfRARjTs6SMx9X2h9EBGNq14P7PtK2H0QEY8Ji0996ZmIfRARj0usSx9bWQh9EBGKC60Musm8WH0QEY1rW48NTUlIfRARjKsOz5pZOrh9EBGIa0mOuNy5eH0QEY6rTI+66YzYfRARjYkui59rKih9EBGP61zPW3rJWH0QEYpbfk4dHN9YfRARjPu5Cp5/Ohh9EBMAE4hrSY643Ll4fRAQ==",
-  "source_version": 2,
-  "updated_at": 1795935858
+  "primary_count": 76,
+  "reply_count": 0,
+  "reply_pages": 76,
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面为主，共61条正面、10条中性、3条负面。正面评论多为点赞、感恩及支持万董的表态；中性评论包含少量普通提问和含义不明的表情/图片描述；负面评论则质疑多年承诺落空、诱导充值，并出现报应诅咒式言论。",
+    "negatives": [
+      {
+        "number": 3,
+        "reason": "诱导充值交钱，疑似拉人头广告"
+      },
+      {
+        "number": 5,
+        "reason": "质疑多年承诺落空，表达失望与不信任"
+      },
+      {
+        "number": 51,
+        "reason": "含报应诅咒意味，隐含恶意"
+      }
+    ],
+    "positive_count": 61,
+    "neutral_count": 10,
+    "analyzed_count": 74,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 2
+  },
+  "video": {
+    "description": "所有难熬的时刻，都是登顶前最后的考验，同心聚力 沉心深耕，相信万总 相信我们团队！#万全通 #新健康运动 #健康运动",
+    "create_time": 1795763241,
+    "account_name": "万董健身日记"
+  }
 }
