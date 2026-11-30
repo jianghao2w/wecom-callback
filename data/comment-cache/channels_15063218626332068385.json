@@ -1,11 +1,7 @@
 {
-  "status": "complete",
+  "status": "collecting",
   "platform": "channels",
   "content_id": "15063218626332068385",
-  "started_at": 1796000459,
-  "completed_at": 1796000564,
-  "pages": 3,
-  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15063738640595815046",
@@ -18,17 +14,17 @@
       "content_unavailable": false,
       "media_only": true,
       "media_status": "analyzed",
-      "media_description": "白底手写“最佳表演奖”配简笔画奖杯",
+      "media_description": "白底手写文字“最佳表演奖”配简笔画奖杯",
       "visual_sentiment": "neutral",
-      "analysis_content": "图片或表情描述：白底手写“最佳表演奖”配简笔画奖杯"
+      "analysis_content": "图片或表情描述：白底手写文字“最佳表演奖”配简笔画奖杯"
     },
     {
-      "comment_id": "15064784944046020944",
-      "author": "好运连连一唐",
-      "content": "[强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][合十][合十][合十][合十][合十][合十]",
+      "comment_id": "15064581069719280092",
+      "author": "省团装码刘姐",
+      "content": "1月18敲",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795862310,
+      "created_at": 1795838006,
       "platform": "channels",
       "content_unavailable": false
     },
@@ -53,26 +49,6 @@
       "content_unavailable": false
     },
     {
-      "comment_id": "15063358162177301691",
-      "author": "爱真之音生态农业",
-      "content": "坚定不移，不忘初心，方能致远[强][强][强]\n​",
-      "likes": 3,
-      "replies": 0,
-      "created_at": 1795692224,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063382689625610741",
-      "author": "东方鲁",
-      "content": "12月18日。",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795695148,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15063275721815689941",
       "author": "张国凤1353",
       "content": "[强][强][强][强][强][强]万总辛苦了",
@@ -83,12 +59,32 @@
       "content_unavailable": false
     },
     {
+      "comment_id": "15063358162177301691",
+      "author": "爱真之音生态农业",
+      "content": "坚定不移，不忘初心，方能致远[强][强][强]\n​",
+      "likes": 3,
+      "replies": 0,
+      "created_at": 1795692224,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
       "comment_id": "15063335988002756759",
       "author": "莎莎女土",
       "content": "坚持到底……[强][强][强][强][强]",
       "likes": 1,
       "replies": 0,
       "created_at": 1795689581,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15063382689625610741",
+      "author": "东方鲁",
+      "content": "12月18日。",
+      "likes": 2,
+      "replies": 0,
+      "created_at": 1795695148,
       "platform": "channels",
       "content_unavailable": false
     },
@@ -106,6 +102,16 @@
       "media_description": "三人持红绸鼓槌击鼓",
       "visual_sentiment": "positive",
       "analysis_content": "图片或表情描述：三人持红绸鼓槌击鼓"
+    },
+    {
+      "comment_id": "15063311410904762937",
+      "author": "雷峰苗木-王绍贵",
+      "content": "努力奋斗[强][强][强][强][强][强][强]",
+      "likes": 2,
+      "replies": 0,
+      "created_at": 1795686651,
+      "platform": "channels",
+      "content_unavailable": false
     },
     {
       "comment_id": "15063667349040995230",
@@ -128,32 +134,12 @@
       "content_unavailable": false
     },
     {
-      "comment_id": "15063311410904762937",
-      "author": "雷峰苗木-王绍贵",
-      "content": "努力奋斗[强][强][强][强][强][强][强]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795686651,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15063455475016146388",
       "author": "博爱之义",
       "content": "最后不要辜负我们，但是我们必须支持你",
       "likes": 1,
       "replies": 0,
       "created_at": 1795703825,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063766872322611306",
-      "author": "郭利富1...",
-      "content": "放心老天看正能量。善良正能量人",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795740946,
       "platform": "channels",
       "content_unavailable": false
     },
@@ -168,12 +154,12 @@
       "content_unavailable": false
     },
     {
-      "comment_id": "15064581069719280092",
-      "author": "省团装码刘姐",
-      "content": "1月18敲",
+      "comment_id": "15063766872322611306",
+      "author": "郭利富1...",
+      "content": "放心老天看正能量。善良正能量人",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795838006,
+      "created_at": 1795740946,
       "platform": "channels",
       "content_unavailable": false
     },
@@ -188,17 +174,37 @@
       "content_unavailable": false,
       "media_only": true,
       "media_status": "analyzed",
-      "media_description": "红色背景双手合十图案配平安吉祥祝福文字",
+      "media_description": "红色背景配双手合十图案和“平安吉祥”祝福文字",
       "visual_sentiment": "positive",
-      "analysis_content": "图片或表情描述：红色背景双手合十图案配平安吉祥祝福文字"
+      "analysis_content": "图片或表情描述：红色背景配双手合十图案和“平安吉祥”祝福文字"
     },
     {
-      "comment_id": "15063951042187365597",
-      "author": "环保.草木神话顶俏水果多酶洗护",
-      "content": "能遇到万董这么优秀的人，真是我的幸运[合十]",
+      "comment_id": "15063713122322680590",
+      "author": "钱法珍",
+      "content": "感恩感谢万董[合十][合十][合十]",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795762901,
+      "created_at": 1795734539,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15063636472478047151",
+      "author": "黄爱子1...",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795725401,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15063411078431709194",
+      "author": "任东虎",
+      "content": "[拳头][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795698532,
       "platform": "channels",
       "content_unavailable": false
     },
@@ -218,137 +224,12 @@
       "analysis_content": "图片或表情描述：三人持红绸鼓槌击鼓"
     },
     {
-      "comment_id": "15063713122322680590",
-      "author": "钱法珍",
-      "content": "感恩感谢万董[合十][合十][合十]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795734539,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063718894890649805",
-      "author": "松林子度假村",
-      "content": "合发都激活了，百分之八十以上",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795735227,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063908765489961885",
-      "author": "快乐",
-      "content": "[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795757861,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063906435515424277",
-      "author": "何玲芳",
-      "content": "[强][强][强][爱心][爱心][爱心][福][福][福]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795757584,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063896168508956176",
-      "author": "王余堂",
-      "content": "主播说的太对了太棒啦值得点赞宣传推广万董事长你辛苦啦注意安全[合十][合十][合十][合十][合十][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795756360,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063881045981534431",
-      "author": "芝兰1911",
-      "content": "主播讲的对，让自己的呼吸充满力量，压倒一切小人[强][强][强][太阳]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795754557,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15065314604493114356",
       "author": "心存善念，心存善念，必有福报",
       "content": "[强][强][强][玫瑰][玫瑰][玫瑰]",
       "likes": 0,
       "replies": 0,
       "created_at": 1795925450,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15065206991725922457",
-      "author": "黄1331",
-      "content": "[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795912622,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063891042661637535",
-      "author": "静璟姐",
-      "content": "[评论内容无法获取]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795755749,
-      "platform": "channels",
-      "content_unavailable": false,
-      "media_only": true,
-      "media_status": "analyzed",
-      "media_description": "多帧展示红色切割宝石",
-      "visual_sentiment": "positive",
-      "analysis_content": "图片或表情描述：多帧展示红色切割宝石"
-    },
-    {
-      "comment_id": "15063411078431709194",
-      "author": "任东虎",
-      "content": "[拳头][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795698532,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063636472478047151",
-      "author": "黄爱子1...",
-      "content": "[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795725401,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063726879231449183",
-      "author": "青山绿水3904",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795736179,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063942476189670766",
-      "author": "李英子",
-      "content": "[强][强][强][强][强][强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795761880,
       "platform": "channels",
       "content_unavailable": false
     },
@@ -363,132 +244,39 @@
       "content_unavailable": false
     },
     {
-      "comment_id": "15063339211718466254",
-      "author": "江振兰",
-      "content": "[强][强][强]万总辛苦了[爱心][爱心][爱心]",
+      "comment_id": "15065206991725922457",
+      "author": "黄1331",
+      "content": "[强]",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795689965,
+      "created_at": 1795912622,
       "platform": "channels",
       "content_unavailable": false
     },
     {
-      "comment_id": "15063343501612358385",
-      "author": "林美珍6050",
-      "content": "[强][强][强][强][强]",
+      "comment_id": "15064784944046020944",
+      "author": "好运连连一唐",
+      "content": "[强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][合十][合十][合十][合十][合十][合十]",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795690477,
+      "created_at": 1795862310,
       "platform": "channels",
       "content_unavailable": false
     },
     {
-      "comment_id": "15063407260391448008",
-      "author": "知足常乐颜姣美",
-      "content": "[强][强][强][强][爱心][爱心][爱心][爱心]",
+      "comment_id": "15063951042187365597",
+      "author": "环保.草木神话顶俏水果多酶洗护",
+      "content": "能遇到万董这么优秀的人，真是我的幸运[合十]",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795698077,
+      "created_at": 1795762901,
       "platform": "channels",
       "content_unavailable": false
-    },
-    {
-      "comment_id": "15063359394818104782",
-      "author": "知心二姐",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795692371,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063379112058100661",
-      "author": "蓉蓉0257",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795694722,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063374513142503693",
-      "author": "章齐姜",
-      "content": "‘",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795694173,
-      "platform": "channels",
-      "content_unavailable": false,
-      "media_only": false,
-      "media_status": "unavailable",
-      "media_description": "白底红字感恩宇宙贵人，配绿草红花笑脸爱心举牌，评论仅单引号无实质内容",
-      "media_reason": "画面语义不明确"
-    },
-    {
-      "comment_id": "15065226726156016242",
-      "author": "盛久(武警老兵)1554055039",
-      "content": "黎明前的黑暗是最难熬的，家人们坚持坚持坚持就是胜利！！！",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795914974,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063868915427510593",
-      "author": "Locodocoo",
-      "content": "听懂掌声",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795753111,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15063282229864632751"
-    },
-    {
-      "comment_id": "15063901035333224829",
-      "author": "李霞",
-      "content": "激活了需要交1280元吗，",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795756940,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15063718894890649805"
-    },
-    {
-      "comment_id": "15065822205338650995",
-      "author": "huang",
-      "content": "[强][强][强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795985961,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15063343501612358385"
     }
   ],
-  "primary_count": 40,
-  "reply_count": 3,
-  "reply_pages": 40,
-  "analysis": {
-    "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量鼓励、赞美和感谢；少数为中性提问和陈述；无明确负面评论。",
-    "negatives": [],
-    "positive_count": 33,
-    "neutral_count": 10,
-    "analyzed_count": 43,
-    "classification_valid": true,
-    "themes": [],
-    "urgent": [],
-    "response_suggestions": [],
-    "unavailable_count": 0
-  },
-  "video": {
-    "description": "所有难熬的时刻，都是登顶前最后的考验，看得懂长远布局，才懂得这份坚守有多珍贵，脚步不停 一起静待佳音。#万全通 #新健康运动 #健康运动 ",
-    "create_time": 1795675590,
-    "account_name": "万董健身日记"
-  }
+  "pages": 1,
+  "cursor": 0,
+  "last_buffer": "CqsCCP///////////wEYhpWosLjPyYbRARjcs8S1rZWJiNEBGK+jpPSR7OGF0QEYxrugsqyU0YbRARjVldzE3a7ghdEBGLu5vOiHjvOF0QEYl7GMytqI7oXRARj1s5zX89f4hdEBGMKzhIXB8NmF0QEYuZTE4LW96IXRARiet/TRyrS5htEBGI2znLiwyPuF0QEY1LuAsp6eiYbRARjkubSa18z3htEBGOqw2OCLhdCG0QEY67P0tp7x2YXRARiOlryz4ejDhtEBGK+3sL36sbKG0QEYirDsnJCS/4XRARiukPyWxqrzhdEBGPSXxLKD+q+J0QEYjbD8oPOFhobRARiZkbjMir6XidEBGNCykLzwwreI0QEY3ZnQ+5H1+YbRATABOP///////////wE=",
+  "source_version": 2,
+  "updated_at": 1796022198
 }
