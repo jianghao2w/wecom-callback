@@ -21,7 +21,7 @@ from approval_store import ApprovalStore
 from approval_coordinator import execute_confirmed_batch
 from channels_delete import delete_verified_batch
 from channels_session_probe import check_session
-from monitor_schedule import ScheduleStore
+from monitor_schedule import MATURE_AGE, ScheduleStore
 from deepseek_batch import DeepSeekBatch
 from media_comment_analysis import media_urls, analyze_image
 from cloud_moderation import LOGIN_PAGE
@@ -810,8 +810,8 @@ def run_monitor_tick():
     store = ScheduleStore(APPROVAL_DB_PATH)
     for item in store.claim_due():
         platform, cid, chat = item['platform'], item['content_id'], item['chat_id']
-        def completed(success, platform=platform, cid=cid):
-            ScheduleStore(APPROVAL_DB_PATH).complete(platform, cid, success)
+        def completed(success, platform=platform, cid=cid, slot=item['scheduled_at']):
+            ScheduleStore(APPROVAL_DB_PATH).complete(platform, cid, success, scheduled_at=slot)
         if not collect_target(platform, cid, chat, on_complete=completed, first_run=item['last_success'] is None):
             store.complete(platform, cid, False)
 
@@ -1397,6 +1397,8 @@ def handle_registration(content, chat_id):
         name = PLATFORM_NAMES.get(platform, platform)
         if time.time() - int(metadata['create_time']) < 6*3600:
             reply_to_group(f'✅ {name}作品已加入评论监控，发布满 6 小时后开始采集。')
+        elif platform == 'channels' and time.time() - int(metadata['create_time']) >= MATURE_AGE:
+            reply_to_group(f'✅ {name}作品已加入评论监控，每天北京时间 09:00 和 15:00 采集。')
         else:
             reply_to_group(f'✅ {name}作品已加入评论监控，正在安排采集评论。')
         run_monitor_tick()
