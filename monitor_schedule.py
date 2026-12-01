@@ -66,6 +66,9 @@ class ScheduleStore:
                 content_id TEXT PRIMARY KEY, metadata TEXT NOT NULL, added_at INTEGER NOT NULL)''')
             db.execute('''CREATE TABLE IF NOT EXISTS account_sync (
                 username TEXT PRIMARY KEY, last_slot INTEGER NOT NULL)''')
+            db.execute('''CREATE TABLE IF NOT EXISTS account_sync_notices (
+                username TEXT NOT NULL, slot INTEGER NOT NULL, added INTEGER NOT NULL,
+                total INTEGER NOT NULL, PRIMARY KEY(username,slot))''')
 
     @contextmanager
     def _connect(self):
@@ -109,7 +112,18 @@ class ScheduleStore:
                     (content_id, json.dumps(work, ensure_ascii=False), now))
             db.execute('''INSERT INTO account_sync VALUES(?,?) ON CONFLICT(username)
                 DO UPDATE SET last_slot=excluded.last_slot''', (username, slot))
+            if added:
+                db.execute('INSERT INTO account_sync_notices VALUES(?,?,?,?)', (username, slot, added, len(works)))
             return added
+
+    def pending_account_notices(self, username):
+        with self._connect() as db:
+            return db.execute('SELECT slot,added,total FROM account_sync_notices WHERE username=? ORDER BY slot',
+                              (username,)).fetchall()
+
+    def mark_account_notice_sent(self, username, slot):
+        with self._connect() as db:
+            db.execute('DELETE FROM account_sync_notices WHERE username=? AND slot=?', (username, slot))
 
     def account_targets(self):
         with self._connect() as db:

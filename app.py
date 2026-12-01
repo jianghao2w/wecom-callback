@@ -451,16 +451,27 @@ def channel_sync_loop():
         try:
             now = int(time.time())
             slot = channel_sync_slot(now)
-            if slot is not None and APPROVAL_DB_PATH and APPROVAL_CHAT_ID and TIKHUB_TOKEN:
+            if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and TIKHUB_TOKEN:
                 store = ScheduleStore(APPROVAL_DB_PATH)
-                if store.last_account_sync(MONITORED_CHANNEL) < slot:
+                if slot is not None and store.last_account_sync(MONITORED_CHANNEL) < slot:
                     works = fetch_monitored_channel_works(now)
                     added = store.sync_account_works(MONITORED_CHANNEL, slot, works, APPROVAL_CHAT_ID)
                     print(f'视频号账号作品同步完成：{MONITORED_CHANNEL_NAME}，共 {len(works)} 条，新增监控 {added} 条', flush=True)
+                send_account_sync_notices(store)
         except Exception as error:
             print(f'视频号账号作品同步失败：{type(error).__name__}', flush=True)
             time.sleep(240)
         time.sleep(60)
+
+
+def send_account_sync_notices(store):
+    if not WECOM_BOT_WEBHOOK:
+        return
+    for slot, added, total in store.pending_account_notices(MONITORED_CHANNEL):
+        time_label = time.strftime('%m月%d日 %H:%M', time.gmtime(slot + BEIJING_OFFSET))
+        send_approval_message(f'【视频号作品同步】{MONITORED_CHANNEL_NAME} {time_label} 这一轮新增 {added} 条作品，均已加入评论监控。'
+                              f'本次同步共找到 {total} 条作品。')
+        store.mark_account_notice_sent(MONITORED_CHANNEL, slot)
 
 def tikhub_json(url, body=None):
     headers = {"Accept": "application/json", "Authorization": "Bearer " + TIKHUB_TOKEN,

@@ -38,6 +38,18 @@ class AccountSyncTest(unittest.TestCase):
             self.assertEqual(len(store.account_targets()), 16)
             self.assertEqual(store.account_metadata(works[0]['id']), works[0])
             self.assertEqual(store.claim_due(now, limit=1)[0]['chat_id'], 'original-group')
+            self.assertEqual(store.sync_account_works(app.MONITORED_CHANNEL, now + 1, works, 'group', now + 1), 0)
+            self.assertEqual(store.pending_account_notices(app.MONITORED_CHANNEL), [(now, 15, 16)])
+            with patch.object(app, 'WECOM_BOT_WEBHOOK', 'configured'), patch.object(app, 'send_approval_message') as send:
+                send.side_effect = RuntimeError('temporary failure')
+                with self.assertRaises(RuntimeError):
+                    app.send_account_sync_notices(store)
+                self.assertEqual(store.pending_account_notices(app.MONITORED_CHANNEL), [(now, 15, 16)])
+                send.side_effect = None
+                app.send_account_sync_notices(store)
+                app.send_account_sync_notices(store)
+                self.assertEqual(send.call_count, 2)
+            self.assertEqual(store.pending_account_notices(app.MONITORED_CHANNEL), [])
 
     def test_sync_slots_are_beijing_nine_and_eighteen(self):
         self.assertIsNone(app.channel_sync_slot(timestamp(28, '08:59')))
