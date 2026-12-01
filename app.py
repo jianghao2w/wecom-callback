@@ -490,7 +490,7 @@ def channel_page(data):
         raise RuntimeError('视频号评论响应缺少评论列表或分页状态，采集未完成')
     return rows, bool(flag), data.get('last_buffer') or data.get('lastBuffer')
 
-def add_media_analysis(item, raw, parent=''):
+def add_media_analysis(item, raw, parent='', video_context=''):
     info=raw.get('contentInfo') if isinstance(raw,dict) else None
     if not isinstance(info,dict) or not (info.get('emoticonInfos') or info.get('imageInfos')): return item
     urls=media_urls(raw);results=[]
@@ -503,7 +503,8 @@ def add_media_analysis(item, raw, parent=''):
     for url in urls:
         try:
             results.append(analyze_image(url,LLM_API_URL,LLM_API_KEY,LLM_VISION_MODEL,
-                                         '' if item['media_only'] else item['content'],parent))
+                                         '' if item['media_only'] else item['content'],parent,
+                                         video_context=video_context))
         except Exception as error:
             failed=True;item['media_reason']='图片获取或视觉分析失败';print(f'表情图片分析失败: {type(error).__name__}')
     # Multiple candidate URLs can be different variants of one image; deduplicate descriptions.
@@ -525,7 +526,7 @@ def add_media_analysis(item, raw, parent=''):
     item['analysis_content']=('' if item['media_only'] else item['content']+'；')+'图片或表情描述：'+item['media_description']
     return item
 
-def fetch_all_comments(platform, content_id, checkpoint=None):
+def fetch_all_comments(platform, content_id, checkpoint=None, video_context=''):
     """在 Railway 后台抓取所有可用分页；不受 Dify Sandbox 的 15 秒限制。"""
     checkpoint = checkpoint or {}
     if platform == 'channels' and checkpoint.get('source_version') != 2:
@@ -579,7 +580,7 @@ def fetch_all_comments(platform, content_id, checkpoint=None):
             if identity in seen:
                 continue
             seen.add(identity)
-            if platform == 'channels': add_media_analysis(item,row)
+            if platform == 'channels': add_media_analysis(item,row,video_context=video_context)
             comments.append(item)
         pages += 1
         if not more:
@@ -607,7 +608,7 @@ def fetch_all_comments(platform, content_id, checkpoint=None):
     return comments, pages, False
 
 
-def fetch_all_replies(platform, content_id, primary_comments):
+def fetch_all_replies(platform, content_id, primary_comments, video_context=''):
     """Fetch every parent's replies, preserving IDs for later verification."""
     if platform not in ('channels', 'douyin'):
         raise ValueError('该平台暂不支持楼中楼采集')
@@ -642,7 +643,7 @@ def fetch_all_replies(platform, content_id, primary_comments):
                 key = (parent_id, item['comment_id'])
                 if key in seen: continue
                 seen.add(key); item['parent_comment_id'] = parent_id
-                if platform == 'channels': add_media_analysis(item,row,parent.get('content') or '')
+                if platform == 'channels': add_media_analysis(item,row,parent.get('content') or '',video_context)
                 replies.append(item)
             if not more: break
             if not rows or next_cursor is None or next_cursor == '' or next_cursor == prior_cursor:
@@ -666,11 +667,18 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
         try:
             previous = load_comment_cache(platform, content_id)
             checkpoint = previous if previous.get("status") in ("collecting", "failed") else {}
-            comments, pages, capped = fetch_all_comments(platform, content_id, checkpoint)
+            metadata = {}
+            if platform == 'channels':
+                try:
+                    metadata = load_video_metadata(content_id)
+                except (OSError, ValueError, RuntimeError, TypeError) as error:
+                    print(f"读取作品信息失败: {type(error).__name__}")
+            video_context = str(metadata.get('description') or '') if str(metadata.get('id') or '') == str(content_id) else ''
+            comments, pages, capped = fetch_all_comments(platform, content_id, checkpoint, video_context)
             primary_count = len(comments)
             reply_pages = 0
             if platform == 'channels':
-                replies, reply_pages = fetch_all_replies(platform, content_id, comments)
+                replies, reply_pages = fetch_all_replies(platform, content_id, comments, video_context)
                 comments.extend(replies)
             result = {
                 "status": "complete", "platform": platform, "content_id": content_id,
@@ -684,7 +692,8 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
                 result['analysis'] = DeepSeekBatch(LLM_API_URL, LLM_API_KEY, LLM_MODEL).analyze(numbered)
             if platform in ('channels', 'douyin'):
                 try:
-                    metadata = load_video_metadata(content_id) if platform == 'channels' else douyin_publication_metadata(content_id)
+                    if platform == 'douyin':
+                        metadata = douyin_publication_metadata(content_id)
                     if str(metadata.get('id') or '') == str(content_id):
                         account_name = str(metadata.get('account_name') or '').strip()
                         if not account_name and platform == 'channels' and cloud_moderation:
