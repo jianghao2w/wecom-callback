@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15066426515860818421",
+  "started_at": 1796097451,
+  "completed_at": 1796097587,
+  "pages": 4,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15066614522022599833",
@@ -568,11 +572,176 @@
       "created_at": 1796075571,
       "platform": "channels",
       "content_unavailable": false
+    },
+    {
+      "comment_id": "15066637413319122314",
+      "author": "无敌飞鹰",
+      "content": "圈圈圈圈圈圈",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1796083141,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066636905966803729"
+    },
+    {
+      "comment_id": "15066646284788631861",
+      "author": "Niming😎 😎 小镇青年",
+      "content": "啊？股票高一点？没上市啊，传销能上市",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796084199,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066449782736621981"
+    },
+    {
+      "comment_id": "15066616311916268429",
+      "author": "忙里偷闲",
+      "content": "在菜市场上市了，敲锣了？",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1796080626,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066449782736621981"
+    },
+    {
+      "comment_id": "15066635065127147663",
+      "author": "强典业食...",
+      "content": "老年公园广扬上天天敲锣敲鼓",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796082862,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066449782736621981"
+    },
+    {
+      "comment_id": "15066746732080793864",
+      "author": "静",
+      "content": "投资没有，如果投资啦静等，我投了七万，等他们努力会有收获的",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796096173,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066706935301019705"
+    },
+    {
+      "comment_id": "15066750049965972030",
+      "author": "莲子米儿",
+      "content": "收到5000块钱的分红了。当初只投了10000块钱很值得[强][强][强]赞赞赞！！！万钱通万岁万岁万万岁！！！",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796096569,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066706935301019705"
+    },
+    {
+      "comment_id": "15066749718535674442",
+      "author": "莲子米儿",
+      "content": "谢谢，我已经收到5000块钱的分红了。当初只投了10000块钱很值得[强][强][强]赞赞赞！！！万钱通万岁万岁万万岁！！！",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796096529,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066670063434205949"
+    },
+    {
+      "comment_id": "15066757532195756676",
+      "author": "51可救",
+      "content": "静等老万生第七个娃吧[捂脸]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796097461,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066580147358211279"
     }
   ],
-  "pages": 3,
-  "cursor": 0,
-  "last_buffer": "CqwFCP///////////wEYmbmYx83C14vRARjlkdCMhML1i9EBGJOSoKjKz/OL0QEYoLTgh96h5ovRARiyurD0sb7hi9EBGJG2xJ+IztyL0QEYg7nModDN1IvRARido5zyh4iyi9EBGLmwoOyXxOyL0QEY8rWA+auQ4YvRARjRuvSv39qti9EBGMaSlO26zdmL0QEYoJC4k4bl2ovRARigu6iLstjci9EBGP2ViLiJk+SL0QEY8JWM8fGG5IvRARikkai5n9D3i9EBGJC2iMWVxeqL0QEY4LHk9Z7n8ovRARi6m6ir1LPoi9EBGOiQ+I2ZtcyL0QEY6Jyc1sbR7ovRARjdurTAmqHzi9EBGIWSkKWKsPWL0QEY57PQ5PXF3YvRARjNu+C2wfHzi9EBGJK0kMDZh/GL0QEYpZK048DG2YvRARj8uujMpKHsi9EBGLCyrNOO692L0QEYi7fQmqax8IvRARjquvzRw9Xdi9EBGLKyrIOrnd2L0QEY/LSc2v3Z8IvRARiSstjcm4nxi9EBGNSx3KTsremL0QEYiLfw6M7T14vRARiikoCl37Dbi9EBGOGxuPq7seyL0QEYwLK4qIDa3ovRARiJlPzbl73Zi9EBGLK7pOLU4NyL0QEYyLSgkef00ovRARi8vND6karRi9EBGOq2mNaD4dGL0QEY/JCw7uT+04vRARjPufT5ldrPi9EBGIGRmM2fnuOL0QEYhLuo3ZaVz4vRARjDmqzN2rbWi9EBGOaw5Oe1wrGL0QEY4bXEm/XbzIvRARiVlrypuqTOi9EBGKSRqLmf0PeL0QEY5ZHQjITC9YvRARiFkpClirD1i9EBGM274LbB8fOL0QEYk5KgqMrP84vRARjdurTAmqHzi9EBGOCx5PWe5/KL0QEwATj///////////8B",
-  "source_version": 2,
-  "updated_at": 1796097487
+  "primary_count": 53,
+  "reply_count": 8,
+  "reply_pages": 53,
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体情绪分化明显：正面评论占多数（40条），以支持表情和鼓励为主；负面评论15条，主要质疑上市进展、嘲讽传销模式并催促兑现承诺；中性评论3条。综合来看，正面声量占优但负面质疑集中且尖锐，整体呈现支持与质疑并存的态势。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "表情图片分析"
+      },
+      {
+        "number": 4,
+        "reason": "称大师克星是警方，含嘲讽质疑"
+      },
+      {
+        "number": 5,
+        "reason": "欲哭无泪，表达失望悲伤"
+      },
+      {
+        "number": 6,
+        "reason": "质疑敲钟进展，催促意味"
+      },
+      {
+        "number": 8,
+        "reason": "催促股价高一点，质疑做事成效"
+      },
+      {
+        "number": 9,
+        "reason": "表情图片分析"
+      },
+      {
+        "number": 12,
+        "reason": "暗指靠拉人头买货，含质疑嘲讽"
+      },
+      {
+        "number": 16,
+        "reason": "“饼饼圈圈”暗讽画饼圈钱"
+      },
+      {
+        "number": 19,
+        "reason": "质疑敲钟承诺未兑现，催要股权"
+      },
+      {
+        "number": 20,
+        "reason": "坐等第二次敲钟，含嘲讽质疑"
+      },
+      {
+        "number": 54,
+        "reason": "“圈圈圈圈”暗讽圈钱，含嘲讽"
+      },
+      {
+        "number": 55,
+        "reason": "质疑未上市，指为传销，恶意贬损"
+      },
+      {
+        "number": 56,
+        "reason": "嘲讽在菜市场上市敲锣，质疑进展"
+      },
+      {
+        "number": 57,
+        "reason": "嘲讽敲锣敲鼓，质疑上市"
+      },
+      {
+        "number": 61,
+        "reason": "“生第七个娃”含嘲讽调侃，质疑承诺"
+      }
+    ],
+    "positive_count": 40,
+    "neutral_count": 3,
+    "analyzed_count": 58,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 3
+  },
+  "video": {
+    "description": "做大事 总会有不一样的看法，我们不必纠结 不必争辩，聚力同心 不畏杂音，心之所向 我们一定会成功！#万全通#新健康运动 #健康运动 ",
+    "create_time": 1796058001,
+    "account_name": "万董健身日记"
+  }
 }
