@@ -526,10 +526,29 @@ def add_media_analysis(item, raw, parent='', video_context=''):
     item['analysis_content']=('' if item['media_only'] else item['content']+'；')+'图片或表情描述：'+item['media_description']
     return item
 
+def prepare_channel_replies(parent, raw, video_context):
+    embedded = raw.get('levelTwoComment')
+    inline = {}
+    parent_id = parent['comment_id']
+    if parent_id and isinstance(embedded, list):
+        for row in embedded:
+            reply = normalise_comment('channels', row) if isinstance(row, dict) else None
+            if not reply or not reply['comment_id'] or reply['comment_id'] in inline:
+                continue
+            reply['parent_comment_id'] = parent_id
+            add_media_analysis(reply, row, parent['content'], video_context)
+            inline[reply['comment_id']] = reply
+    expected = max(parent['replies'], safe_int(raw.get('expandCommentCount')))
+    parent['replies'] = max(expected, len(inline))
+    parent['_inline_replies'] = list(inline.values())
+    parent['_fetch_replies'] = (bool(safe_int(raw.get('continueFlag'))) or expected > len(inline)
+                                or (isinstance(embedded, list) and len(embedded) > len(inline)))
+
+
 def fetch_all_comments(platform, content_id, checkpoint=None, video_context=''):
     """在 Railway 后台抓取所有可用分页；不受 Dify Sandbox 的 15 秒限制。"""
     checkpoint = checkpoint or {}
-    if platform == 'channels' and checkpoint.get('source_version') != 2:
+    if platform == 'channels' and checkpoint.get('source_version') != 3:
         checkpoint = {}
     comments = [comment for comment in (checkpoint.get("comments") or [])
                 if not comment.get("parent_comment_id")]
@@ -569,7 +588,8 @@ def fetch_all_comments(platform, content_id, checkpoint=None, video_context=''):
         else:
             raise ValueError("不支持的平台: " + str(platform))
 
-        rows = comment_rows(payload)
+        if platform != 'channels':
+            rows = comment_rows(payload)
         for row in rows:
             if not isinstance(row, dict):
                 continue
@@ -580,7 +600,9 @@ def fetch_all_comments(platform, content_id, checkpoint=None, video_context=''):
             if identity in seen:
                 continue
             seen.add(identity)
-            if platform == 'channels': add_media_analysis(item,row,video_context=video_context)
+            if platform == 'channels':
+                add_media_analysis(item, row, video_context=video_context)
+                prepare_channel_replies(item, row, video_context)
             comments.append(item)
         pages += 1
         if not more:
@@ -600,7 +622,7 @@ def fetch_all_comments(platform, content_id, checkpoint=None, video_context=''):
         save_comment_cache(platform, content_id, {
             "status": "collecting", "platform": platform, "content_id": content_id,
             "comments": comments, "pages": pages, "cursor": cursor, "last_buffer": last_buffer,
-            "source_version": 2 if platform == 'channels' else 1,
+            "source_version": 3 if platform == 'channels' else 1,
             "updated_at": int(time.time()),
         }, f"collect: checkpoint {platform} {content_id}")
     if pages >= COLLECTION_PAGE_LIMIT and more:
@@ -609,12 +631,20 @@ def fetch_all_comments(platform, content_id, checkpoint=None, video_context=''):
 
 
 def fetch_all_replies(platform, content_id, primary_comments, video_context=''):
-    """Fetch every parent's replies, preserving IDs for later verification."""
+    """Reuse embedded Channels replies and fetch pages only when indicated."""
     if platform not in ('channels', 'douyin'):
         raise ValueError('该平台暂不支持楼中楼采集')
     replies, seen, page_count = [], set(), 0
     for parent in primary_comments:
         parent_id = str(parent.get('comment_id') or '').strip()
+        if platform == 'channels':
+            for item in parent.get('_inline_replies', []):
+                key = (parent_id, item['comment_id'])
+                if key not in seen:
+                    seen.add(key)
+                    replies.append(item)
+            if not parent.get('_fetch_replies'):
+                continue
         if not parent_id:
             raise RuntimeError('一级评论缺少 ID，无法完整采集楼中楼')
         cursor, last_buffer = 0, None
@@ -679,6 +709,9 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
             reply_pages = 0
             if platform == 'channels':
                 replies, reply_pages = fetch_all_replies(platform, content_id, comments, video_context)
+                for parent in comments:
+                    parent.pop('_inline_replies', None)
+                    parent.pop('_fetch_replies', None)
                 comments.extend(replies)
             result = {
                 "status": "complete", "platform": platform, "content_id": content_id,
