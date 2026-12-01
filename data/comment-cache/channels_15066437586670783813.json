@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15066437586670783813",
+  "started_at": 1796105683,
+  "completed_at": 1796105764,
+  "pages": 3,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15066728431841319439",
@@ -331,11 +335,180 @@
       "created_at": 1796082217,
       "platform": "channels",
       "content_unavailable": false
+    },
+    {
+      "comment_id": "15066774544205487292",
+      "author": "黎军1765",
+      "content": "不知道又有多少人被骗了",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796099489,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15066656452153837627",
+      "author": "W",
+      "content": "高科技电脑算命。。牛逼啊",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1796085411,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15066641982308228686",
+      "author": "朱芙蓉1...",
+      "content": "[评论内容无法获取]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796083686,
+      "platform": "channels",
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "红色背景上排列三行金色祝福文字“顺风顺水”“顺财神”“一帆风顺”",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：红色背景上排列三行金色祝福文字“顺风顺水”“顺财神”“一帆风顺”"
+    },
+    {
+      "comment_id": "15066725300840433665",
+      "author": "封岗",
+      "content": "我也问了好多次，没人理我[呲牙]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796093618,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066659617351932816"
+    },
+    {
+      "comment_id": "15066769229519259698",
+      "author": "回忆往事ing",
+      "content": "回收合发",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796098855,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066659617351932816"
+    },
+    {
+      "comment_id": "15066774060353785272",
+      "author": "食堂王文珍",
+      "content": "我的给你，2份12万元你收吗",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796099431,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066659617351932816"
+    },
+    {
+      "comment_id": "15066785883308886090",
+      "author": "回忆往事ing",
+      "content": "低价收",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796100840,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066659617351932816"
+    },
+    {
+      "comment_id": "15066814169492032507",
+      "author": "小螃蟹",
+      "content": "他的学位和祖宗都是假的。骗是真的。",
+      "likes": 2,
+      "replies": 0,
+      "created_at": 1796104212,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066640433094596744"
+    },
+    {
+      "comment_id": "15066683898344119955",
+      "author": "田王平",
+      "content": "[强][强][强][强][强][合十][合十][合十][爱心][爱心]坚持到底",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796088683,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066629465840880149"
+    },
+    {
+      "comment_id": "15066808178768808848",
+      "author": "请叫我红领巾2178",
+      "content": "想多了",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796103498,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15066595298783071134"
     }
   ],
-  "pages": 2,
-  "cursor": 0,
-  "last_buffer": "CpkDCP///////////wEYj7S42ei18YvRARiElMTJ0tSHjNEBGJC38N+G4+GL0QEYprukgvHR+4vRARiYkMi3q5XOi9EBGMG23MbC7N+L0QEY07vwwprGz4vRARiskfjNsujui9EBGP62rMWs8f2L0QEYiLGQ6du03YvRARjwnISS7KD7i9EBGO2z0Oi86t2L0QEYr7Gkt4DJ2YvRARjzueTru7n/i9EBGMu5uIiJz8+L0QEYgJiUofbw/4vRARjitbCJxIH7i9EBGJ+RjOCFx+6L0QEYxLrUypbS7ovRARiVlITPw/Xai9EBGOG1hPqxi82L0QEY1bSEq9yqzovRARjrkPCMtfy6i9EBGIORzI/90IKM0QEYl5LQ+vb21ovRARjzu6SizrP6i9EBGOK6sNK8luuL0QEYqJGY5LS/74vRARiel6S0kZPTi9EBGJW74Luxwt+L0QEYibLEnYjY1YvRARj8sMyGmPvai9EBGISUxMnS1IeM0QEYg5HMj/3QgozRARiAmJSh9vD/i9EBMAE4////////////AQ==",
-  "source_version": 2,
-  "updated_at": 1796105696
+  "primary_count": 35,
+  "reply_count": 7,
+  "reply_pages": 35,
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论情绪分化明显，正面评论23条，多为点赞、感谢和鼓励；负面评论10条，集中质疑上市进展、嘲讽骗局和人身攻击；中性评论8条，数量较少且含义模糊。",
+    "negatives": [
+      {
+        "number": 3,
+        "reason": "质疑上市进展，催促敲钟"
+      },
+      {
+        "number": 4,
+        "reason": "讽刺继续圈钱"
+      },
+      {
+        "number": 14,
+        "reason": "质疑上市进展"
+      },
+      {
+        "number": 17,
+        "reason": "讽刺上市遥遥无期"
+      },
+      {
+        "number": 24,
+        "reason": "暗示时间已到但无进展，表达失望"
+      },
+      {
+        "number": 33,
+        "reason": "质疑并暗示骗局"
+      },
+      {
+        "number": 34,
+        "reason": "嘲讽为电脑算命"
+      },
+      {
+        "number": 36,
+        "reason": "表达被忽视的失望"
+      },
+      {
+        "number": 40,
+        "reason": "人身攻击和诽谤"
+      },
+      {
+        "number": 42,
+        "reason": "嘲讽对方想多了"
+      }
+    ],
+    "positive_count": 23,
+    "neutral_count": 8,
+    "analyzed_count": 41,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 1
+  },
+  "video": {
+    "description": "关关难过关关过，为了这一天 他忙了10年，聚力同心 步调一致，相信我们 一定会成功💪#万全通 #新健康运动 #健康运动",
+    "create_time": 1796059320,
+    "account_name": "万董的健身局"
+  }
 }
