@@ -1,6 +1,7 @@
 """Determine when a registered work is eligible for comment monitoring."""
 import sqlite3
 import time
+import json
 from contextlib import contextmanager
 
 HOUR = 3600
@@ -61,6 +62,10 @@ class ScheduleStore:
                 PRIMARY KEY(platform,content_id))''')
             if 'registered_at' not in {row[1] for row in db.execute('PRAGMA table_info(monitor_schedule)')}:
                 db.execute('ALTER TABLE monitor_schedule ADD COLUMN registered_at INTEGER NOT NULL DEFAULT 0')
+            db.execute('''CREATE TABLE IF NOT EXISTS account_works (
+                content_id TEXT PRIMARY KEY, metadata TEXT NOT NULL, added_at INTEGER NOT NULL)''')
+            db.execute('''CREATE TABLE IF NOT EXISTS account_sync (
+                username TEXT PRIMARY KEY, last_slot INTEGER NOT NULL)''')
 
     @contextmanager
     def _connect(self):
@@ -81,14 +86,51 @@ class ScheduleStore:
                           published_at=excluded.published_at, chat_id=excluded.chat_id''',
                        (platform,content_id,int(published_at),chat_id,int(time.time() if now is None else now)))
 
-    def claim_due(self, now=None):
+    def last_account_sync(self, username):
+        with self._connect() as db:
+            row = db.execute('SELECT last_slot FROM account_sync WHERE username=?', (username,)).fetchone()
+            return row[0] if row else 0
+
+    def sync_account_works(self, username, slot, works, chat_id, now=None):
+        now = int(time.time() if now is None else now)
+        with self._connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            prior = db.execute('SELECT last_slot FROM account_sync WHERE username=?', (username,)).fetchone()
+            if prior and prior[0] >= slot:
+                return 0
+            added = 0
+            for work in works:
+                content_id, published_at = work['id'], work['create_time']
+                added += db.execute('''INSERT OR IGNORE INTO monitor_schedule
+                    (platform,content_id,published_at,chat_id,registered_at) VALUES('channels',?,?,?,?)''',
+                    (content_id, published_at, chat_id, now)).rowcount
+                db.execute('''INSERT INTO account_works VALUES(?,?,?) ON CONFLICT(content_id)
+                    DO UPDATE SET metadata=excluded.metadata''',
+                    (content_id, json.dumps(work, ensure_ascii=False), now))
+            db.execute('''INSERT INTO account_sync VALUES(?,?) ON CONFLICT(username)
+                DO UPDATE SET last_slot=excluded.last_slot''', (username, slot))
+            return added
+
+    def account_targets(self):
+        with self._connect() as db:
+            return [{'platform': 'channels', 'id': cid, 'added_at': added_at}
+                    for cid, added_at in db.execute('SELECT content_id,added_at FROM account_works')]
+
+    def account_metadata(self, content_id):
+        with self._connect() as db:
+            row = db.execute('SELECT metadata FROM account_works WHERE content_id=?', (content_id,)).fetchone()
+            return json.loads(row[0]) if row else {}
+
+    def claim_due(self, now=None, *, limit=None):
         now=int(time.time() if now is None else now)
         if now != resume_after_quiet_hours(now):
             return []
         with self._connect() as db:
             db.row_factory=sqlite3.Row
             db.execute('BEGIN IMMEDIATE')
-            rows=db.execute('SELECT * FROM monitor_schedule WHERE lease_until<=?',(now,)).fetchall()
+            rows=db.execute('''SELECT s.*, a.content_id IS NOT NULL AS account_managed FROM monitor_schedule s
+                LEFT JOIN account_works a ON s.platform='channels' AND a.content_id=s.content_id
+                WHERE s.lease_until<=? ORDER BY s.last_success, s.published_at DESC''',(now,)).fetchall()
             selected=[]
             for row in rows:
                 mature = row['platform'] == 'channels' and now >= row['published_at'] + MATURE_AGE
@@ -98,6 +140,8 @@ class ScheduleStore:
                     db.execute('UPDATE monitor_schedule SET lease_until=? WHERE platform=? AND content_id=?',
                                (now+1800,row['platform'],row['content_id']))
                     selected.append({**dict(row), 'scheduled_at': slot})
+                    if limit is not None and len(selected) >= limit:
+                        break
             return selected
 
     def complete(self, platform, content_id, success, now=None, *, scheduled_at=None):

@@ -21,7 +21,7 @@ from approval_store import ApprovalStore
 from approval_coordinator import execute_confirmed_batch
 from channels_delete import delete_verified_batch
 from channels_session_probe import check_session
-from monitor_schedule import MATURE_AGE, ScheduleStore
+from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, ScheduleStore
 from deepseek_batch import DeepSeekBatch
 from media_comment_analysis import media_urls, analyze_image
 from cloud_moderation import LOGIN_PAGE
@@ -314,6 +314,10 @@ def save_video_metadata(metadata):
 
 def load_video_metadata(content_id):
     path = video_metadata_path(content_id)
+    if APPROVAL_DB_PATH:
+        account_metadata = ScheduleStore(APPROVAL_DB_PATH).account_metadata(content_id)
+        if account_metadata:
+            return account_metadata
     if GITHUB_REPO and GITHUB_TOKEN:
         return github_load_json(path, {}) or {}
     local = os.path.join(os.path.dirname(TARGETS_FILE), path.replace("/", os.sep))
@@ -403,6 +407,60 @@ COMMENT_LIST_PATHS = [
 ]
 COLLECTION_LOCK = threading.Lock()
 COLLECTING = set()
+SCHEDULE_TICK_LOCK = threading.Lock()
+MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6ec0edfd6525f7eb260e6@finder'
+MONITORED_CHANNEL_NAME = '万董健身日记'
+
+
+def channel_sync_slot(now):
+    midnight = now - (now + BEIJING_OFFSET) % DAY
+    for hour in (18, 9):
+        if now >= midnight + hour * HOUR:
+            return midnight + hour * HOUR
+    return None
+
+
+def fetch_monitored_channel_works(now):
+    works, cursors = {}, set()
+    params = {'username': MONITORED_CHANNEL, 'raw': False}
+    for _ in range(200):
+        payload = tikhub_json('https://api.tikhub.io/api/v1/wechat_channels/v2/fetch_user_videos', params)
+        data = payload.get('data') or {}
+        page = data.get('videos')
+        if data.get('username') != MONITORED_CHANNEL or not isinstance(page, list):
+            raise ValueError('视频号作品列表无法验证账号或格式')
+        for item in page:
+            content_id, published = str(item.get('id') or ''), safe_int(item.get('create_time'))
+            if item.get('username') != MONITORED_CHANNEL or not re.fullmatch(r'\d{15,25}', content_id) or not 0 < published <= now + 300:
+                raise ValueError('视频号作品归属或发布时间无法验证')
+            works[content_id] = {'id': content_id, 'create_time': published,
+                                 'description': str(item.get('description') or item.get('title') or ''),
+                                 'account_name': MONITORED_CHANNEL_NAME}
+        if len(page) < 15 and works:
+            return list(works.values())
+        cursor = data.get('last_buffer')
+        if not cursor or cursor in cursors:
+            raise ValueError('视频号作品分页游标缺失或重复')
+        cursors.add(cursor)
+        params['last_buffer'] = cursor
+    raise ValueError('视频号作品列表超过分页上限')
+
+
+def channel_sync_loop():
+    while True:
+        try:
+            now = int(time.time())
+            slot = channel_sync_slot(now)
+            if slot is not None and APPROVAL_DB_PATH and APPROVAL_CHAT_ID and TIKHUB_TOKEN:
+                store = ScheduleStore(APPROVAL_DB_PATH)
+                if store.last_account_sync(MONITORED_CHANNEL) < slot:
+                    works = fetch_monitored_channel_works(now)
+                    added = store.sync_account_works(MONITORED_CHANNEL, slot, works, APPROVAL_CHAT_ID)
+                    print(f'视频号账号作品同步完成：{MONITORED_CHANNEL_NAME}，共 {len(works)} 条，新增监控 {added} 条', flush=True)
+        except Exception as error:
+            print(f'视频号账号作品同步失败：{type(error).__name__}', flush=True)
+            time.sleep(240)
+        time.sleep(60)
 
 def tikhub_json(url, body=None):
     headers = {"Accept": "application/json", "Authorization": "Bearer " + TIKHUB_TOKEN,
@@ -805,15 +863,22 @@ def trigger_dify(content, mode="register", chat_id=""):
         return False
 
 def run_monitor_tick():
-    if not APPROVAL_DB_PATH:
+    if not APPROVAL_DB_PATH or not SCHEDULE_TICK_LOCK.acquire(blocking=False):
         return
-    store = ScheduleStore(APPROVAL_DB_PATH)
-    for item in store.claim_due():
-        platform, cid, chat = item['platform'], item['content_id'], item['chat_id']
-        def completed(success, platform=platform, cid=cid, slot=item['scheduled_at']):
-            ScheduleStore(APPROVAL_DB_PATH).complete(platform, cid, success, scheduled_at=slot)
-        if not collect_target(platform, cid, chat, on_complete=completed, first_run=item['last_success'] is None):
-            store.complete(platform, cid, False)
+    try:
+        with COLLECTION_LOCK:
+            if COLLECTING:
+                return
+        store = ScheduleStore(APPROVAL_DB_PATH)
+        for item in store.claim_due(limit=1):
+            platform, cid, chat = item['platform'], item['content_id'], item['chat_id']
+            def completed(success, platform=platform, cid=cid, slot=item['scheduled_at']):
+                ScheduleStore(APPROVAL_DB_PATH).complete(platform, cid, success, scheduled_at=slot)
+            first_run = item['last_success'] is None and not item['account_managed']
+            if not collect_target(platform, cid, chat, on_complete=completed, first_run=first_run):
+                store.complete(platform, cid, False)
+    finally:
+        SCHEDULE_TICK_LOCK.release()
 
 def monitor_loop():
     while True:
@@ -854,7 +919,12 @@ def targets_api():
     """登记清单接口，供 Dify 定时任务拉取；设置 TARGETS_API_TOKEN 后需 ?token=xxx"""
     if TARGETS_API_TOKEN and request.args.get('token') != TARGETS_API_TOKEN:
         return jsonify({"error": "unauthorized"}), 403
-    return jsonify(load_targets())
+    targets = load_targets()
+    if APPROVAL_DB_PATH:
+        known = {(row.get('platform'), str(row.get('id'))) for row in targets if isinstance(row, dict)}
+        targets.extend(row for row in ScheduleStore(APPROVAL_DB_PATH).account_targets()
+                       if (row['platform'], row['id']) not in known)
+    return jsonify(targets)
 
 
 def approval_messages(comments, *, use_overview=False):
@@ -1418,6 +1488,8 @@ if __name__ == '__main__':
     print(f"Webhook: {'已配置' if WECOM_BOT_WEBHOOK else '未配置'}")
     print(f"Dify API: {'已配置' if DIFY_API_URL else '未配置'}")
     threading.Thread(target=monitor_loop, daemon=True).start()
+    if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and TIKHUB_TOKEN:
+        threading.Thread(target=channel_sync_loop, daemon=True, name='channel-account-sync').start()
     if APPROVAL_DB_PATH and APPROVAL_API_TOKEN and APPROVAL_CHAT_ID and WECOM_BOT_WEBHOOK and os.environ.get('RAILWAY_PUBLIC_DOMAIN'):
         cloud_moderation = CloudAccounts(APPROVAL_DB_PATH,
             os.environ.get('CHANNELS_CLOUD_ACCOUNT', '万董健身日记'),
