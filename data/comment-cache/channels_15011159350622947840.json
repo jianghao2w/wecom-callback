@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15011159350622947840",
-  "started_at": 1796192852,
-  "completed_at": 1796192875,
+  "started_at": 1796198497,
+  "completed_at": 1796198515,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15053964064691789028",
-      "parent_comment_id": "",
-      "author": "黄英",
-      "content": "11月18日去美国敲钟了吗",
-      "likes": 17,
-      "created_at": "1794572361",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15053916004990192851",
@@ -63,18 +51,6 @@
       "content": "共勉/:strong/:strong",
       "likes": 2,
       "created_at": "1789710578",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057706544240464148",
-      "parent_comment_id": "",
-      "author": "坚守初心",
-      "content": "11月18日去美国敲钟了吗",
-      "likes": 3,
-      "created_at": "1795018499",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -153,30 +129,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15059577131894966413",
-      "parent_comment_id": "",
-      "author": "原野",
-      "content": "钟呢",
-      "likes": 2,
-      "created_at": "1795241490",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058161116360415288",
-      "parent_comment_id": "",
-      "author": "滨",
-      "content": "今天19号了，钟敲在哪呢？",
-      "likes": 2,
-      "created_at": "1795072688",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057717023301961787",
       "parent_comment_id": "",
       "author": "铁汁打",
@@ -212,18 +164,6 @@
       "replies": 0,
       "media_status": "unavailable",
       "media_reason": "图片获取或视觉分析失败"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056032865514032293",
-      "parent_comment_id": "",
-      "author": "王",
-      "content": "坐等18号",
-      "likes": 0,
-      "created_at": "1794818981",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     },
     {
       "platform": "channels",
@@ -515,18 +455,6 @@
       "created_at": "1789642580",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059925698055310015",
-      "parent_comment_id": "15012610067706940040",
-      "author": "ACE08999",
-      "content": "上市了吗",
-      "likes": 0,
-      "created_at": "1795283043",
-      "content_unavailable": false,
-      "media_only": false,
       "replies": 0
     },
     {
@@ -608,18 +536,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011588804635922057",
-      "parent_comment_id": "",
-      "author": "哈斯特鞋用化工",
-      "content": "[捂脸][捂脸]很普通啊",
-      "likes": 5,
-      "created_at": "1789520836",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15011554847948348770",
       "parent_comment_id": "",
       "author": "曾祥滔",
@@ -668,18 +584,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067131456275683809",
-      "parent_comment_id": "",
-      "author": "朱",
-      "content": "一下子就这么热爱运动，同年轻人是没有可比性的，[捂脸]",
-      "likes": 0,
-      "created_at": "1796142036",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15012992660338579961",
       "parent_comment_id": "",
       "author": "牛哥南康家具分析",
@@ -691,50 +595,30 @@
       "replies": 0
     }
   ],
-  "primary_count": 54,
-  "reply_count": 2,
+  "primary_count": 47,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体偏正面，以点赞表情和赞美鼓励为主；部分评论质疑敲钟或上市进展、含催促嘲讽，另有少量贬损性评论，判为负面。分类计数：正面27条、中性18条、负面8条。",
+    "overall": "本批评论整体偏正面，以点赞表情和赞美鼓励为主，共27条正面；另有15条中性评论，多为普通提问或含义不明；负面评论3条，个别含嘲讽贬损。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "质疑敲钟进展，含催促嘲讽"
+        "number": 8,
+        "reason": "嘲讽为高科技电脑算命"
       },
       {
-        "number": 6,
-        "reason": "质疑敲钟进展，含催促嘲讽"
+        "number": 28,
+        "reason": "贬损其保养了也不年轻"
       },
       {
-        "number": 13,
-        "reason": "质疑敲钟，含嘲讽"
-      },
-      {
-        "number": 14,
-        "reason": "催促质疑敲钟进展"
-      },
-      {
-        "number": 18,
-        "reason": "坐等18号，含催促质疑意味"
-      },
-      {
-        "number": 43,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 50,
-        "reason": "贬损，称很普通"
-      },
-      {
-        "number": 55,
-        "reason": "贬损，称无法与年轻人比"
+        "number": 29,
+        "reason": "嘲讽有钱才精神好"
       }
     ],
     "positive_count": 27,
-    "neutral_count": 18,
-    "analyzed_count": 53,
+    "neutral_count": 15,
+    "analyzed_count": 45,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
