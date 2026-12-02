@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15027687157271104006",
-  "started_at": 1796192159,
-  "completed_at": 1796192168,
+  "started_at": 1796197716,
+  "completed_at": 1796197735,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -27,18 +27,6 @@
       "content": "跟做什么业务？",
       "likes": 1,
       "created_at": "1794838762",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15054721392053520844",
-      "parent_comment_id": "",
-      "author": "徐州翔会张飞翔【苏麦然】",
-      "content": "这个人有气无力",
-      "likes": 3,
-      "created_at": "1794662641",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -289,22 +277,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 22,
+  "primary_count": 21,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，包含赞美、祝福和鼓励；中性内容为普通提问；负面内容仅有一条对个人形象的贬损。",
-    "negatives": [
-      {
-        "number": 3,
-        "reason": "贬损他人形象，含负面评价"
-      }
-    ],
-    "positive_count": 20,
-    "neutral_count": 2,
-    "analyzed_count": 23,
+    "overall": "本批评论整体为正面，多为点赞、祝福、感谢与表达信任支持，仅有一条普通提问属中性，无负面评论。",
+    "negatives": [],
+    "positive_count": 21,
+    "neutral_count": 1,
+    "analyzed_count": 22,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
