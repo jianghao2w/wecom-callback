@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14993534328422271487",
-  "started_at": 1796193621,
-  "completed_at": 1796193635,
+  "started_at": 1796200057,
+  "completed_at": 1796200076,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15060500038576244765",
-      "parent_comment_id": "",
-      "author": "封岗",
-      "content": "怎么还不敲钟",
-      "likes": 0,
-      "created_at": "1795351509",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15059049790990457711",
@@ -260,22 +248,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 21,
+  "primary_count": 20,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论绝大多数为点赞表情、感谢辛苦和赞美万董/万总的内容，情感积极正面；仅第1条催促敲钟，对上市进展表达质疑，属负面。整体以正面情绪为主，共20条正面、0条中性、1条负面。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "催促敲钟，质疑上市进展"
-      }
-    ],
+    "overall": "所有评论均为正面，包含赞美、感谢与支持，无中性或负面内容。",
+    "negatives": [],
     "positive_count": 20,
     "neutral_count": 0,
-    "analyzed_count": 21,
+    "analyzed_count": 20,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
