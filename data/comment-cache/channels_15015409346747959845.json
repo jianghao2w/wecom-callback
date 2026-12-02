@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15015409346747959845",
-  "started_at": 1796192481,
-  "completed_at": 1796192519,
+  "started_at": 1796198077,
+  "completed_at": 1796198089,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -39,30 +39,6 @@
       "content": "万董真是人生赢家[强][强][强][强][强]",
       "likes": 6,
       "created_at": "1789987092",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059464221575089710",
-      "parent_comment_id": "",
-      "author": "杨素平，",
-      "content": "用别人的钱养五个孩子，真的是赢家",
-      "likes": 4,
-      "created_at": "1795228030",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055200982551759737",
-      "parent_comment_id": "",
-      "author": "zzz～",
-      "content": "这是什么值得庆祝的事吗[Facepalm]",
-      "likes": 4,
-      "created_at": "1794719813",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -105,78 +81,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15063091645208398264",
-      "parent_comment_id": "",
-      "author": "八千里路明月照",
-      "content": "还不敲钟？",
-      "likes": 0,
-      "created_at": "1795660453",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060948240546139020",
-      "parent_comment_id": "",
-      "author": "刘尊海",
-      "content": "今天20号了[捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1795404939",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058730696164248944",
-      "parent_comment_id": "",
-      "author": "龙",
-      "content": "上市了吗？",
-      "likes": 0,
-      "created_at": "1795140587",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057468623415544203",
-      "parent_comment_id": "",
-      "author": "飞天侠",
-      "content": "今天在哪个交易所敲钟？",
-      "likes": 0,
-      "created_at": "1794990137",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056604932060420175",
-      "parent_comment_id": "",
-      "author": "孙行者",
-      "content": "跑题了说点有用的！还有二天了就是你说的敲钟上市了！11月18号看结果",
-      "likes": 2,
-      "created_at": "1794887177",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055468461140613768",
-      "parent_comment_id": "",
-      "author": "海の鸿8008",
-      "content": "今天15号了",
-      "likes": 1,
-      "created_at": "1794751699",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15055247397830663691",
       "parent_comment_id": "",
       "author": "林静谷幽",
@@ -195,18 +99,6 @@
       "content": "万懂要低调，！！",
       "likes": 0,
       "created_at": "1794725276",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055070800629336676",
-      "parent_comment_id": "",
-      "author": "延吉装修的吉华",
-      "content": "11.18的事是不是真的",
-      "likes": 1,
-      "created_at": "1794704294",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -243,18 +135,6 @@
       "content": "[强]",
       "likes": 0,
       "created_at": "1794503365",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053136756451777245",
-      "parent_comment_id": "",
-      "author": "梁维义",
-      "content": "狂",
-      "likes": 2,
-      "created_at": "1794473738",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -674,108 +554,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065842680463432969",
-      "parent_comment_id": "",
-      "author": "超哥",
-      "content": "最终的气球会爆炸",
-      "likes": 0,
-      "created_at": "1795988402",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059379180036036736",
-      "parent_comment_id": "",
-      "author": "木随土",
-      "content": "钟呢",
-      "likes": 0,
-      "created_at": "1795217893",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059379126252083337",
-      "parent_comment_id": "",
-      "author": "木随土",
-      "content": "钟呢",
-      "likes": 0,
-      "created_at": "1795217886",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 57,
+  "primary_count": 44,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，共39条正面、3条中性、13条负面。正面评论多为点赞表情和祝福赞美；负面评论则围绕敲钟上市反复追问、催促和嘲讽，构成质疑。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "嘲讽用别人的钱养孩子"
-      },
-      {
-        "number": 5,
-        "reason": "质疑此事不值得庆祝"
-      },
-      {
-        "number": 9,
-        "reason": "催促敲钟，质疑上市进展"
-      },
-      {
-        "number": 10,
-        "reason": "暗示日期已到却无进展，表达失望"
-      },
-      {
-        "number": 11,
-        "reason": "质疑是否已上市"
-      },
-      {
-        "number": 12,
-        "reason": "嘲讽敲钟承诺"
-      },
-      {
-        "number": 13,
-        "reason": "催促并质疑11月18日上市承诺"
-      },
-      {
-        "number": 14,
-        "reason": "暗示日期临近却无进展，表达催促"
-      },
-      {
-        "number": 17,
-        "reason": "质疑11.18上市消息真实性"
-      },
-      {
-        "number": 21,
-        "reason": "单字“狂”，含贬损嘲讽"
-      },
-      {
-        "number": 55,
-        "reason": "隐喻泡沫终将破裂，含质疑嘲讽"
-      },
-      {
-        "number": 56,
-        "reason": "追问敲钟，质疑上市承诺"
-      },
-      {
-        "number": 57,
-        "reason": "追问敲钟，质疑上市承诺"
-      }
-    ],
-    "positive_count": 39,
-    "neutral_count": 3,
-    "analyzed_count": 55,
+    "overall": "本批评论整体情绪高度正面，以赞美、祝福和点赞表情为主，集中肯定万董的家庭与事业；另有少量中性建议或泛泛陈述，无任何负面评论。",
+    "negatives": [],
+    "positive_count": 38,
+    "neutral_count": 4,
+    "analyzed_count": 42,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
