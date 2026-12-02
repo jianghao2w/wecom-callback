@@ -2,71 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15012536645017078282",
-  "started_at": 1796192801,
-  "completed_at": 1796192829,
+  "started_at": 1796198377,
+  "completed_at": 1796198394,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15013246034340813233",
-      "parent_comment_id": "",
-      "author": "珍珍",
-      "content": "你是年轻了，我们老了，我们的股票啥时候兑现给我们[难过][难过][难过]",
-      "likes": 8,
-      "created_at": "1789718393",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 4
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15013265986023918094",
-      "parent_comment_id": "15013246034340813233",
-      "author": "万董健身日记",
-      "content": "已经转版了，指日可待/:heart",
-      "likes": 2,
-      "created_at": "1789720772",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056271117062903819",
-      "parent_comment_id": "15013246034340813233",
-      "author": "风之痕彡",
-      "content": "11.18号嘛[呲牙][呲牙][呲牙]",
-      "likes": 0,
-      "created_at": "1794847383",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067073432744429684",
-      "parent_comment_id": "15013246034340813233",
-      "author": "F",
-      "content": "之前不是说11月18号吗？",
-      "likes": 0,
-      "created_at": "1796135119",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067073529054562433",
-      "parent_comment_id": "15013246034340813233",
-      "author": "F",
-      "content": "现在十二月了[捂脸]",
-      "likes": 0,
-      "created_at": "1796135131",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15012644245003180297",
@@ -279,26 +219,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 17,
-  "reply_count": 5,
+  "primary_count": 16,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞和鼓励表情为主，共16条正面、3条中性、2条负面；少数涉及股票兑现的评论表达失望和催促，属负面。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "表达对股票兑现的失望和催促"
-      },
-      {
-        "number": 5,
-        "reason": "暗示承诺日期已过，表达失望"
-      }
-    ],
-    "positive_count": 16,
-    "neutral_count": 3,
-    "analyzed_count": 21,
+    "overall": "本批评论整体情绪积极，以点赞、爱心等正面表情和鼓励赞美为主，共14条正面、2条中性、0条负面；其中“退”含义不明，判为中性。",
+    "negatives": [],
+    "positive_count": 14,
+    "neutral_count": 2,
+    "analyzed_count": 16,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
