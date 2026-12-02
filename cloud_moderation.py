@@ -339,7 +339,32 @@ class CloudModeration:
             self.store.complete_cloud_item(batch_id, comment_id)
             completed.append(comment_id)
         self.store.finish(batch_id, {'status': 'completed', 'deleted': completed})
-        self.notice(f'云端删除完成：批次 {batch_id} 已删除 {len(completed)} 条。')
+
+    def send_deletion_receipts(self):
+        grouped = {}
+        for batch_id, comment_id, payload in self.store.deletion_receipts(self.account_key):
+            item = next(row for row in json.loads(payload) if row['comment_id'] == comment_id)
+            author = str(item.get('author') or '匿名').replace('@', '＠')[:50]
+            content = item.get('media_description') if item.get('media_only') else item['content']
+            content = str(content or item['content']).replace('@', '＠')[:380]
+            title = str(item.get('work_title') or '').replace('@', '＠')[:75]
+            topic = f'\n作品：{title}' if title else ''
+            header = f'【视频号评论已删除】{self.account}{topic}'
+            grouped.setdefault((batch_id, header), []).append((comment_id, f'{author}：{content}'))
+        for (batch_id, header), entries in grouped.items():
+            message, sent = header, []
+            for comment_id, line in entries:
+                if sent and len((message + '\n' + line).encode('utf-8')) > 1900:
+                    self.notice(message)
+                    for cid in sent:
+                        self.store.mark_deletion_receipt_sent(batch_id, cid)
+                    message, sent = header, []
+                message += '\n' + line
+                sent.append(comment_id)
+            if sent:
+                self.notice(message)
+                for cid in sent:
+                    self.store.mark_deletion_receipt_sent(batch_id, cid)
 
     def loop(self):
         import fcntl
@@ -363,7 +388,15 @@ class CloudModeration:
             blocked_login = False
             slot = False
             idle_since = time.monotonic()
+            next_receipt_attempt = 0
             while True:
+                if time.monotonic() >= next_receipt_attempt:
+                    try:
+                        self.send_deletion_receipts()
+                        next_receipt_attempt = time.monotonic() + 5
+                    except Exception as error:
+                        next_receipt_attempt = time.monotonic() + 60
+                        print(f'删除结果通知发送失败: {type(error).__name__}', flush=True)
                 with self.lock:
                     challenge, status = self.challenge, self.status
                     reset, self.reset = self.reset, False

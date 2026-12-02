@@ -38,6 +38,12 @@ class ApprovalStore:
                 enabled INTEGER NOT NULL DEFAULT 0, armed INTEGER NOT NULL DEFAULT 0)''')
             connection.execute('''CREATE TABLE IF NOT EXISTS cloud_video_bindings (
                 video_id TEXT PRIMARY KEY, account_key TEXT NOT NULL)''')
+            connection.execute('''CREATE TABLE IF NOT EXISTS automatic_deletions (
+                chat_id TEXT NOT NULL, object_id TEXT NOT NULL, comment_id TEXT NOT NULL,
+                PRIMARY KEY(chat_id,object_id,comment_id))''')
+            connection.execute('''CREATE TABLE IF NOT EXISTS deletion_receipts (
+                batch_id TEXT NOT NULL, comment_id TEXT NOT NULL, account_key TEXT NOT NULL,
+                PRIMARY KEY(batch_id,comment_id))''')
 
     @contextmanager
     def _connect(self):
@@ -61,6 +67,26 @@ class ApprovalStore:
                 "INSERT INTO deletion_batches (batch_id,chat_id,payload,state,created_at) VALUES (?,?,?,?,?)",
                 (batch_id, chat_id, payload, "announcing" if announcing else "pending", int(time.time())),
             )
+        return batch_id
+
+    def enqueue_automatic(self, chat_id, comments):
+        if not comments:
+            return None
+        batch_id, now = secrets.token_hex(6), int(time.time())
+        with self._connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            queued = []
+            for item in comments:
+                added = db.execute('INSERT OR IGNORE INTO automatic_deletions VALUES(?,?,?)',
+                                   (chat_id, item['object_id'], item['comment_id'])).rowcount
+                if added:
+                    queued.append(item)
+            if not queued:
+                return None
+            db.execute('''INSERT INTO deletion_batches
+                (batch_id,chat_id,payload,state,created_at,confirmed_by,confirmed_at)
+                VALUES(?,?,?,'confirmed',?,'automatic_policy',?)''',
+                (batch_id, chat_id, json.dumps(queued, ensure_ascii=False), now, now))
         return batch_id
 
     def mark_announced(self, batch_id):
@@ -169,18 +195,20 @@ class ApprovalStore:
             if cursor.rowcount != 1:
                 return False
             if result.get('status') == 'completed' and result.get('deleted'):
-                batch = connection.execute('SELECT chat_id, payload FROM deletion_batches WHERE batch_id=?', (batch_id,)).fetchone()
+                batch = connection.execute('SELECT chat_id,payload,rowid,confirmed_by FROM deletion_batches WHERE batch_id=?', (batch_id,)).fetchone()
                 work = json.loads(batch['payload'])[0]
                 if work.get('platform') and work.get('object_id'):
-                    self._clear_unconfirmed(connection, batch['chat_id'], work['platform'], work['object_id'])
+                    before = batch['rowid'] if batch['confirmed_by'] == 'automatic_policy' else None
+                    self._clear_unconfirmed(connection, batch['chat_id'], work['platform'], work['object_id'], before)
             return True
 
     @staticmethod
-    def _clear_unconfirmed(connection, chat_id, platform, object_id):
+    def _clear_unconfirmed(connection, chat_id, platform, object_id, before_row=None):
         return connection.execute('''DELETE FROM deletion_batches
             WHERE chat_id=? AND confirmed_at IS NULL AND state IN ('pending','announcing','delivery_failed')
-            AND json_extract(payload,'$[0].platform')=? AND json_extract(payload,'$[0].object_id')=?''',
-            (chat_id, platform, str(object_id))).rowcount
+            AND json_extract(payload,'$[0].platform')=? AND json_extract(payload,'$[0].object_id')=?
+            AND (? IS NULL OR rowid < ?)''',
+            (chat_id, platform, str(object_id), before_row, before_row)).rowcount
 
     def clear_unconfirmed(self, chat_id, platform, object_id):
         with self._connect() as connection:
@@ -256,8 +284,20 @@ class ApprovalStore:
 
     def complete_cloud_item(self, batch_id, comment_id):
         with self._connect() as db:
-            deleted = json.loads(db.execute('SELECT deleted FROM cloud_jobs WHERE batch_id=? AND inflight=?', (batch_id, comment_id)).fetchone()[0])
+            row = db.execute('SELECT deleted,account_key FROM cloud_jobs WHERE batch_id=? AND inflight=?', (batch_id, comment_id)).fetchone()
+            deleted = json.loads(row['deleted'])
             db.execute('UPDATE cloud_jobs SET inflight=NULL, deleted=? WHERE batch_id=?', (json.dumps(deleted + [comment_id]), batch_id))
+            db.execute('INSERT OR IGNORE INTO deletion_receipts VALUES(?,?,?)', (batch_id, comment_id, row['account_key']))
+
+    def deletion_receipts(self, account_key):
+        with self._connect() as db:
+            return db.execute('''SELECT r.batch_id,r.comment_id,b.payload FROM deletion_receipts r
+                JOIN deletion_batches b USING(batch_id) WHERE r.account_key=?
+                AND b.state NOT IN ('confirmed','executing') ORDER BY r.rowid''', (account_key,)).fetchall()
+
+    def mark_deletion_receipt_sent(self, batch_id, comment_id):
+        with self._connect() as db:
+            db.execute('DELETE FROM deletion_receipts WHERE batch_id=? AND comment_id=?', (batch_id, comment_id))
 
     def wait_cloud(self, batch_id, comment_id=None):
         with self._connect() as db:

@@ -23,8 +23,9 @@ from channels_delete import delete_verified_batch
 from channels_session_probe import check_session
 from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, ScheduleStore
 import channels_official_read
+from channels_moderation_policy import moderation_candidates
 from deepseek_batch import DeepSeekBatch
-from media_comment_analysis import media_urls, analyze_image
+from media_comment_analysis import media_urls, analyze_image, download_frames
 from cloud_moderation import LOGIN_PAGE, LoginRequired
 from cloud_accounts import CloudAccounts
 import secrets
@@ -408,6 +409,7 @@ COMMENT_LIST_PATHS = [
 ]
 COLLECTION_LOCK = threading.Lock()
 COLLECTING = set()
+REVIEW_MEDIA = threading.local()
 SCHEDULE_TICK_LOCK = threading.Lock()
 MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6ec0edfd6525f7eb260e6@finder'
 MONITORED_CHANNEL_NAME = '万董健身日记'
@@ -578,6 +580,8 @@ def add_media_analysis(item, raw, parent='', video_context=''):
     info=raw.get('contentInfo') if isinstance(raw,dict) else None
     if not isinstance(info,dict) or not (info.get('emoticonInfos') or info.get('imageInfos')): return item
     urls=media_urls(raw);results=[]
+    if urls and getattr(REVIEW_MEDIA, 'sources', None) is not None and item.get('comment_id'):
+        REVIEW_MEDIA.sources[item['comment_id']] = urls[0]
     assets = [x for group in (info.get('emoticonInfos'),info.get('imageInfos')) if isinstance(group,list) for x in group]
     failed = len(assets) > 8 or len(urls) < min(len(assets), 8)
     item['media_only']=bool(item.get('content_unavailable'))
@@ -849,6 +853,7 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
     def run():
         started = int(time.time())
         success = False
+        REVIEW_MEDIA.sources = {}
         try:
             previous = load_comment_cache(platform, content_id)
             checkpoint = previous if previous.get("status") in ("collecting", "failed") else {}
@@ -905,13 +910,21 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
                     print(f"读取作品信息失败: {type(error).__name__}")
             save_comment_cache(platform, content_id, result, f"collect: complete {platform} {content_id}")
             approval_chat = chat_id or APPROVAL_CHAT_ID
-            if platform == 'channels' and not capped and APPROVAL_DB_PATH and approval_chat:
+            if platform == 'channels' and not capped and APPROVAL_DB_PATH and approval_chat == APPROVAL_CHAT_ID and WECOM_BOT_WEBHOOK:
                 try:
-                    ApprovalStore(APPROVAL_DB_PATH).clear_unconfirmed(approval_chat, platform, content_id)
+                    store = ApprovalStore(APPROVAL_DB_PATH)
+                    store.clear_unconfirmed(approval_chat, platform, content_id)
+                    automatic, review = moderation_candidates(result)
+                    if store.enqueue_automatic(approval_chat, automatic) and cloud_moderation:
+                        cloud_moderation.wake.set()
+                    if review:
+                        batch_id = store.create(approval_chat, review, announcing=True)
+                        threading.Thread(target=announce_approval_batch, args=(store, batch_id, review),
+                                         kwargs={'image_sources': REVIEW_MEDIA.sources}, daemon=True).start()
                 except sqlite3.Error as error:
-                    print(f'清理旧待确认批次失败: {type(error).__name__}', flush=True)
+                    raise RuntimeError('保存视频号评论处理任务失败') from error
             print(f"✅ 全量评论采集完成: {platform} {content_id}, {len(comments)} 条, {pages} 页")
-            success = trigger_dify(f"{platform} {content_id}", "collected_first" if first_run else "collected", chat_id)
+            success = platform == 'channels' or trigger_dify(f"{platform} {content_id}", "collected_first" if first_run else "collected", chat_id)
         except Exception as e:
             print(f"❌ 全量评论采集失败: {e}")
             try:
@@ -922,6 +935,7 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
             except Exception as save_error:
                 print(f"❌ 保存采集失败状态失败: {save_error}")
         finally:
+            REVIEW_MEDIA.sources = None
             with COLLECTION_LOCK:
                 COLLECTING.discard(key)
             if on_complete:
@@ -1035,12 +1049,12 @@ def targets_api():
     return jsonify(targets)
 
 
-def approval_messages(comments, *, use_overview=False):
+def approval_messages(comments, *, use_overview=False, title=None):
     """Render all candidate text without exceeding the robot message size."""
     lines = []
     for index, comment in enumerate(comments, 1):
         author = str(comment.get("author") or "匿名").replace("@", "＠").replace("\n", " ").replace("\r", " ")
-        content = comment["content"].replace("@", "＠").replace("\n", " ").replace("\r", " ")
+        content = (comment.get('media_description') or comment['content']).replace("@", "＠").replace("\n", " ").replace("\r", " ")
         reason = str(comment.get("reason") or "").replace("@", "＠").replace("\n", " ").replace("\r", " ")
         label = "[楼中楼] " if comment.get('parent_comment_id') else ""
         lines.append(f"{index}. {label}{author}：{content}" + (f"（{reason}）" if reason else ""))
@@ -1048,19 +1062,23 @@ def approval_messages(comments, *, use_overview=False):
     chunks = []
     chunk = ""
     for char in text:
-        if len((chunk + char).encode("utf-8")) > 2600:
+        if len((chunk + char).encode("utf-8")) > 1800:
             chunks.append(chunk)
             chunk = ""
         chunk += char
     if chunk:
         chunks.append(chunk)
-    title = '评论清单' if use_overview else '待确认删除评论'
+    title = title or ('评论清单' if use_overview else '待确认删除评论')
     return [f"{title}（{index}/{len(chunks)}）\n{chunk}"
             for index, chunk in enumerate(chunks, 1)]
 
 
 def send_approval_message(content):
-    body = json.dumps({"msgtype": "text", "text": {"content": content}}, ensure_ascii=False).encode("utf-8")
+    send_moderation_webhook({"msgtype": "text", "text": {"content": content}})
+
+
+def send_moderation_webhook(message):
+    body = json.dumps(message, ensure_ascii=False).encode('utf-8')
     req = urllib.request.Request(WECOM_BOT_WEBHOOK, data=body,
         headers={"Content-Type": "application/json"}, method="POST")
     with urllib.request.urlopen(req, timeout=10) as response:
@@ -1069,10 +1087,26 @@ def send_approval_message(content):
         raise RuntimeError("群消息发送失败")
 
 
-def announce_approval_batch(store, batch_id, comments, *, use_overview=False):
+def announce_approval_batch(store, batch_id, comments, *, use_overview=False, image_sources=None):
     try:
-        for message in approval_messages(comments, use_overview=use_overview):
+        title = '含义不明确的图片评论' if image_sources is not None else None
+        for message in approval_messages(comments, use_overview=use_overview, title=title):
             send_approval_message(message)
+        if image_sources is not None:
+            for index, comment in enumerate(comments, 1):
+                url = image_sources.get(comment['comment_id'])
+                if not url:
+                    continue
+                try:
+                    image = download_frames(url)[0]
+                    if len(image) <= 2 * 1024 * 1024:
+                        send_approval_message(f'第 {index} 条图片预览')
+                        send_moderation_webhook({'msgtype': 'image', 'image': {
+                            'base64': base64.b64encode(image).decode('ascii'),
+                            'md5': hashlib.md5(image).hexdigest(),
+                        }})
+                except Exception as error:
+                    print(f'图片预览发送失败: {type(error).__name__}', flush=True)
         if not store.mark_announced(batch_id):
             raise RuntimeError("确认批次状态错误")
         if not use_overview:
@@ -1250,39 +1284,13 @@ def local_worker_finish(batch_id):
 
 @app.route('/approval-batches', methods=['POST'])
 def create_approval_batch():
-    """Create a batch only for an authenticated workflow with persistent storage configured."""
+    """Reject the retired workflow endpoint that queued all negatives for manual review."""
     if not APPROVAL_DB_PATH or not APPROVAL_API_TOKEN or not APPROVAL_CHAT_ID or not WECOM_BOT_WEBHOOK:
         return jsonify({"error": "approval service unavailable"}), 503
     token = request.headers.get("X-Approval-Token", "")
     if not hmac.compare_digest(token.encode("utf-8"), APPROVAL_API_TOKEN.encode("utf-8")):
         return jsonify({"error": "unauthorized"}), 403
-    body = request.get_json(silent=True)
-    if not isinstance(body, dict):
-        return jsonify({"error": "invalid request"}), 400
-    chat_id = body.get("chat_id")
-    comments = body.get("comments")
-    if not isinstance(chat_id, str) or not chat_id.strip() or not isinstance(comments, list) or not comments:
-        return jsonify({"error": "chat_id and comments required"}), 400
-    if not hmac.compare_digest(chat_id.encode("utf-8"), APPROVAL_CHAT_ID.encode("utf-8")):
-        return jsonify({"error": "chat not configured"}), 403
-    if len(comments) > 1000:
-        return jsonify({"error": "too many comments"}), 400
-    for comment in comments:
-        if not isinstance(comment, dict) or not all(
-            isinstance(comment.get(key), str) and comment[key].strip()
-            for key in ("platform", "object_id", "comment_id", "content")
-        ):
-            return jsonify({"error": "invalid comment"}), 400
-    if any(c["platform"] != "channels" or c["object_id"] != comments[0]["object_id"] for c in comments):
-        return jsonify({"error": "only one channels video per batch is supported"}), 400
-    try:
-        store = ApprovalStore(APPROVAL_DB_PATH)
-        batch_id = store.create(chat_id, comments, announcing=True)
-    except (OSError, ValueError, sqlite3.Error):
-        return jsonify({"error": "unable to persist batch"}), 503
-    threading.Thread(target=announce_approval_batch, args=(store, batch_id, comments),
-        kwargs={'use_overview': body.get('approval_notice') == 'overview'}, daemon=True).start()
-    return jsonify({"batch_id": batch_id, "count": len(comments), "status": "announcing"}), 202
+    return jsonify({"error": "manual review is generated from ambiguous images during collection"}), 410
 
 def api_authorized():
     return not TARGETS_API_TOKEN or request.args.get('token') == TARGETS_API_TOKEN
