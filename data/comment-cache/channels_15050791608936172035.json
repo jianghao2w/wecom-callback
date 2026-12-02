@@ -1,8 +1,8 @@
 {
-  "status": "complete",
+  "status": "failed",
   "platform": "channels",
   "content_id": "15050791608936172035",
-  "started_at": 1796176131,
+  "started_at": 1796191204,
   "completed_at": 1796176252,
   "pages": 18,
   "page_limit_reached": false,
@@ -4383,5 +4383,6 @@
     "description": "风浪面前 同心同行,我们信万董事长,时间会证明一切,静待美好如期而至。#万全通 #新健康运动 #健康运动 ",
     "create_time": 1794194174,
     "account_name": "万董健身日记"
-  }
+  },
+  "error": ""
 }
