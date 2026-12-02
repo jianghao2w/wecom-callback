@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15042279056142371352",
-  "started_at": 1796192050,
-  "completed_at": 1796192064,
+  "started_at": 1796197476,
+  "completed_at": 1796197494,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -110,10 +110,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含点赞、感恩和鼓励；仅有一条为中性行业陈述，无负面评论。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，共7条正面、0条中性、1条负面；仅有一条评论对产品新颖性提出贬损质疑。",
+    "negatives": [
+      {
+        "number": 3,
+        "reason": "贬损称不是新东西，质疑价值"
+      }
+    ],
     "positive_count": 7,
-    "neutral_count": 1,
+    "neutral_count": 0,
     "analyzed_count": 8,
     "classification_valid": true,
     "themes": [],
