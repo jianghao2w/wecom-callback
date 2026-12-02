@@ -2,59 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15061039481908562435",
-  "started_at": 1796190688,
-  "completed_at": 1796190690,
+  "started_at": 1796200597,
+  "completed_at": 1796200614,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15061055981039650825",
-      "parent_comment_id": "",
-      "author": "封岗",
-      "content": "[呲牙][呲牙][呲牙]到底敲钟没？？？18号都过了好多天了，这个事咋不提了[捂脸]",
-      "likes": 27,
-      "created_at": "1795417783",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 2
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061126720178228851",
-      "parent_comment_id": "15061055981039650825",
-      "author": "辉景绿化",
-      "content": "视频还在制作中[呲牙][呲牙]",
-      "likes": 4,
-      "created_at": "1795426216",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061103609892444821",
-      "parent_comment_id": "15061055981039650825",
-      "author": "九妹15...",
-      "content": "我也想知道，谁来告诉我们",
-      "likes": 1,
-      "created_at": "1795423461",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061200244505118946",
-      "parent_comment_id": "",
-      "author": "彭旗胜",
-      "content": "上市有代码，为什么股市无有代码可查。",
-      "likes": 5,
-      "created_at": "1795434980",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15061076496494632388",
@@ -63,18 +15,6 @@
       "content": "[强][强][强]",
       "likes": 3,
       "created_at": "1795420229",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15063250785683643257",
-      "parent_comment_id": "",
-      "author": "工控彭于晏",
-      "content": "你不是去美国上市的吗",
-      "likes": 0,
-      "created_at": "1795679424",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -177,30 +117,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15061271577443835400",
-      "parent_comment_id": "",
-      "author": "用户2062113702",
-      "content": "对呀敲钟了没有",
-      "likes": 0,
-      "created_at": "1795443484",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061271292757745164",
-      "parent_comment_id": "",
-      "author": "用户2062113702",
-      "content": "对呀敲钟了吗",
-      "likes": 0,
-      "created_at": "1795443450",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15061268619148790109",
       "parent_comment_id": "",
       "author": "光哥讲庄园",
@@ -243,18 +159,6 @@
       "content": "加油[强]",
       "likes": 0,
       "created_at": "1795440119",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061239985250901208",
-      "parent_comment_id": "",
-      "author": "周璟华",
-      "content": "上市了吗，请公司人员回答",
-      "likes": 1,
-      "created_at": "1795439718",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -368,18 +272,6 @@
       "content": "[强][强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1795427536",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061136164112305516",
-      "parent_comment_id": "",
-      "author": "心醉",
-      "content": "10年了没有看钱",
-      "likes": 1,
-      "created_at": "1795427341",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -522,46 +414,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 38,
-  "reply_count": 4,
+  "primary_count": 31,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体偏正面，以点赞表情和明确支持鼓励为主；负面评论涉及追问敲钟和上市进展、质疑代码可查性、抱怨十年未见钱；另有少量普通提问和含义不明表情为中性。计数：正面26条，中性9条，负面7条。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "质疑敲钟进展，催促并表达失望"
-      },
-      {
-        "number": 4,
-        "reason": "质疑上市真实性，称股市查不到代码"
-      },
-      {
-        "number": 6,
-        "reason": "反问质疑上市说法"
-      },
-      {
-        "number": 15,
-        "reason": "追问敲钟，隐含质疑进展"
-      },
-      {
-        "number": 16,
-        "reason": "追问敲钟，隐含质疑进展"
-      },
-      {
-        "number": 21,
-        "reason": "追问上市并要求公司回答，质疑进展"
-      },
-      {
-        "number": 31,
-        "reason": "抱怨十年没看到钱，表达失望"
-      }
-    ],
+    "overall": "本批评论整体情绪积极正面，以点赞表情和明确赞美支持为主，共26条正面评论；另有7条为普通提问或含义不明的表情，属中性；无任何负面评论。",
+    "negatives": [],
     "positive_count": 26,
-    "neutral_count": 9,
-    "analyzed_count": 42,
+    "neutral_count": 7,
+    "analyzed_count": 33,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
