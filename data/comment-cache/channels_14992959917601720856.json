@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14992959917601720856",
-  "started_at": 1796193697,
-  "completed_at": 1796193719,
+  "started_at": 1796200237,
+  "completed_at": 1796200257,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -39,30 +39,6 @@
       "content": "万董必胜，世上最厉害的领航人",
       "likes": 3,
       "created_at": "1787357611",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14999997017124706339",
-      "parent_comment_id": "",
-      "author": "秋意浓3843",
-      "content": "上市了才是胜[捂脸]",
-      "likes": 3,
-      "created_at": "1788138987",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14995979851957799418",
-      "parent_comment_id": "",
-      "author": "世龙世家手足健康",
-      "content": "上市了吗",
-      "likes": 3,
-      "created_at": "1787660104",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -123,30 +99,6 @@
       "content": "你练的是空手道[强][强][强][强][强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1795056617",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058025925235120273",
-      "parent_comment_id": "",
-      "author": "心若在梦就在",
-      "content": "今天上市？",
-      "likes": 0,
-      "created_at": "1795056572",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055408959774660955",
-      "parent_comment_id": "",
-      "author": "平安快乐",
-      "content": "不知道18号是啥结果？",
-      "likes": 0,
-      "created_at": "1794744605",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -756,34 +708,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 60,
+  "primary_count": 56,
   "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，多数表达对万董的赞美、鼓励和信任；少数评论对上市进展提出质疑或询问，属于负面或中性。分类计数：正面48条、中性8条、负面4条。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "质疑上市进展，暗示未上市不算胜"
-      },
-      {
-        "number": 5,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 11,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 12,
-        "reason": "对18号结果表示不确定和质疑"
-      }
-    ],
+    "overall": "本批评论绝大多数为正面支持与赞美，少量中性提问或含义不明表情，无负面评论。",
+    "negatives": [],
     "positive_count": 48,
     "neutral_count": 8,
-    "analyzed_count": 60,
+    "analyzed_count": 56,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
