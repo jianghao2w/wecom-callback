@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15051599267519793682",
-  "started_at": 1796191175,
-  "completed_at": 1796191188,
+  "started_at": 1796201197,
+  "completed_at": 1796201217,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -614,63 +614,55 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，包含较多点赞、爱心表情及对董事长的赞美；同时存在对上市进展的质疑催促（如“敲钟了没”）以及“学老许”“警钟长鸣”“啷当入狱”等贬损威胁性负面评论。分类计数：正面31条，中性6条，负面13条。",
+    "overall": "本批评论整体呈正负两极分化：正面居多，以点赞表情和赞美董事长孝顺大爱为主；同时存在对上市承诺的质疑与嘲讽（如追问“敲钟了没”“18号上市了吗”），以及“学老许”“警钟长鸣”“啷当入狱”等贬损攻击。计数显示正面31条、中性8条、负面11条。",
     "negatives": [
       {
         "number": 1,
-        "reason": "“学老许回家一日游”暗讽其步许家印后尘，含贬损与质疑"
+        "reason": "以“学老许回家一日游”暗讽，含贬损意味"
       },
       {
         "number": 2,
-        "reason": "以“今天吗”调侃敲钟上市，含嘲讽"
+        "reason": "以“今天吗”嘲讽敲钟上市承诺未兑现"
       },
       {
         "number": 6,
-        "reason": "追问18号是否上市，含质疑与催促"
+        "reason": "追问18号是否上市，质疑承诺进展"
       },
       {
         "number": 7,
-        "reason": "“真正能上市会这么高调”质疑上市真实性"
+        "reason": "“真正能上市会这么高调”质疑上市可能性"
       },
       {
         "number": 8,
-        "reason": "以“不是说”反问上市承诺，含质疑"
+        "reason": "反问11月18上市，质疑承诺未兑现"
       },
       {
         "number": 9,
-        "reason": "“警钟长鸣”暗含警示与贬损"
-      },
-      {
-        "number": 14,
-        "reason": "贬损小儿子慵懒、没范儿"
+        "reason": "“警钟长鸣”含警示嘲讽意味"
       },
       {
         "number": 25,
-        "reason": "“敲钟了没”质疑上市进展"
+        "reason": "“敲钟了没”质疑上市承诺未兑现"
       },
       {
         "number": 27,
-        "reason": "“敲钟了没”质疑上市进展"
-      },
-      {
-        "number": 31,
-        "reason": "“我们的公司现在怎么样了”含质疑与催促"
+        "reason": "“敲钟了没”质疑上市承诺未兑现"
       },
       {
         "number": 42,
-        "reason": "“敲钟了没”质疑上市进展"
+        "reason": "“敲钟了没”质疑上市承诺未兑现"
       },
       {
         "number": 48,
-        "reason": "“敲钟了没”质疑上市进展"
+        "reason": "“敲钟了没”质疑上市承诺未兑现"
       },
       {
         "number": 50,
-        "reason": "“总有一天要啷当入狱”为恶意诅咒与威胁"
+        "reason": "“总有一天要啷当入狱”恶意诅咒诽谤"
       }
     ],
     "positive_count": 31,
-    "neutral_count": 6,
+    "neutral_count": 8,
     "analyzed_count": 50,
     "classification_valid": true,
     "themes": [],
