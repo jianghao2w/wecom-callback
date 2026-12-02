@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15002253666328578570",
-  "started_at": 1796193339,
-  "completed_at": 1796193358,
+  "started_at": 1796199337,
+  "completed_at": 1796199356,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,18 +15,6 @@
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1796145798",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060265416903231490",
-      "parent_comment_id": "",
-      "author": "封岗",
-      "content": "敲钟了吗？[呲牙]",
-      "likes": 0,
-      "created_at": "1795323540",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -257,22 +245,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 20,
+  "primary_count": 19,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极支持，以点赞、爱心等表情为主，共16条正面、1条中性、1条负面；负面评论为第2条以呲牙追问敲钟，含质疑嘲讽。",
-    "negatives": [
-      {
-        "number": 2,
-        "reason": "以呲牙表情追问敲钟，含质疑与嘲讽"
-      }
-    ],
+    "overall": "本批评论整体情绪积极正面，以点赞、爱心、拳头等表情和吉祥祝福为主，共16条正面、1条中性、0条负面；仅有一条捂脸表情含义不明，判为中性。",
+    "negatives": [],
     "positive_count": 16,
     "neutral_count": 1,
-    "analyzed_count": 18,
+    "analyzed_count": 17,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
