@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15051599267519793682",
+  "started_at": 1796176011,
+  "completed_at": 1796176021,
+  "pages": 3,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15053996753566435447",
@@ -11,9 +15,7 @@
       "replies": 0,
       "created_at": 1794576257,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053169530318162973",
@@ -23,9 +25,7 @@
       "replies": 0,
       "created_at": 1794477645,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15057331955232021360",
@@ -35,9 +35,7 @@
       "replies": 0,
       "created_at": 1794973844,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052977644434951464",
@@ -47,9 +45,7 @@
       "replies": 1,
       "created_at": 1794454770,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": true
+      "content_unavailable": false
     },
     {
       "comment_id": "15058876599359577471",
@@ -59,21 +55,7 @@
       "replies": 1,
       "created_at": 1795157980,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15059742475576483239",
-          "author": "慧瀚2205",
-          "content": "真正能上市会这么高调",
-          "likes": 1,
-          "replies": 0,
-          "created_at": 1795261201,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15058876599359577471"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15059143101373552652",
@@ -83,9 +65,7 @@
       "replies": 0,
       "created_at": 1795189750,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053967600814328748",
@@ -95,21 +75,7 @@
       "replies": 1,
       "created_at": 1794572782,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15060190836202346541",
-          "author": "YZ",
-          "content": "敲钟了没",
-          "likes": 0,
-          "replies": 0,
-          "created_at": 1795314650,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15053967600814328748"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051751003210587467",
@@ -119,9 +85,7 @@
       "replies": 0,
       "created_at": 1794308543,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056691844548204610",
@@ -131,9 +95,7 @@
       "replies": 0,
       "created_at": 1794897537,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056691986214230114",
@@ -143,9 +105,7 @@
       "replies": 0,
       "created_at": 1794897554,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056691650123929682",
@@ -155,9 +115,7 @@
       "replies": 0,
       "created_at": 1794897514,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051883452669561761",
@@ -167,9 +125,7 @@
       "replies": 0,
       "created_at": 1794324332,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056083471812859957",
@@ -179,9 +135,7 @@
       "replies": 0,
       "created_at": 1794825014,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051614600601013521",
@@ -191,9 +145,7 @@
       "replies": 0,
       "created_at": 1794292283,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051856955515341333",
@@ -203,21 +155,7 @@
       "replies": 1,
       "created_at": 1794321174,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15060190892831873045",
-          "author": "YZ",
-          "content": "敲钟了没",
-          "likes": 1,
-          "replies": 0,
-          "created_at": 1795314656,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15051856955515341333"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056083295729031253",
@@ -227,9 +165,7 @@
       "replies": 0,
       "created_at": 1794824993,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15057249620859619848",
@@ -239,9 +175,7 @@
       "replies": 0,
       "created_at": 1794964029,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051847831274396232",
@@ -251,9 +185,7 @@
       "replies": 0,
       "created_at": 1794320086,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15066314006260422700",
@@ -263,9 +195,7 @@
       "replies": 0,
       "created_at": 1796044588,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15066162109200014256",
@@ -275,9 +205,7 @@
       "replies": 0,
       "created_at": 1796026481,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051614661845847348",
@@ -287,21 +215,7 @@
       "replies": 1,
       "created_at": 1794292290,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15060190663340660737",
-          "author": "YZ",
-          "content": "敲钟了没",
-          "likes": 1,
-          "replies": 0,
-          "created_at": 1795314629,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15051614661845847348"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056555260288437894",
@@ -311,9 +225,7 @@
       "replies": 0,
       "created_at": 1794881255,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053302848059809044",
@@ -323,9 +235,7 @@
       "replies": 0,
       "created_at": 1794493537,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15058328006907599762",
@@ -335,9 +245,7 @@
       "replies": 0,
       "created_at": 1795092583,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15060951364628060833",
@@ -347,9 +255,7 @@
       "replies": 0,
       "created_at": 1795405312,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051706471559075927",
@@ -359,9 +265,7 @@
       "replies": 0,
       "created_at": 1794303235,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052991080027396205",
@@ -371,9 +275,7 @@
       "replies": 0,
       "created_at": 1794456372,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053196835478314225",
@@ -383,9 +285,7 @@
       "replies": 0,
       "created_at": 1794480900,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053027299821685517",
@@ -395,9 +295,7 @@
       "replies": 0,
       "created_at": 1794460690,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064599777161190872",
@@ -407,9 +305,7 @@
       "replies": 0,
       "created_at": 1795840236,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053592978551413348",
@@ -419,9 +315,7 @@
       "replies": 0,
       "created_at": 1794528124,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053658468068559977",
@@ -431,9 +325,7 @@
       "replies": 0,
       "created_at": 1794535931,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052869562087708821",
@@ -443,9 +335,7 @@
       "replies": 0,
       "created_at": 1794441886,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052945962008185342",
@@ -455,9 +345,7 @@
       "replies": 0,
       "created_at": 1794450993,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053613393074986559",
@@ -467,9 +355,7 @@
       "replies": 0,
       "created_at": 1794530557,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053934066214051141",
@@ -479,26 +365,220 @@
       "replies": 1,
       "created_at": 1794568784,
       "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15056692128926341198",
+      "author": "福音4573",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794897571,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15056084039136254012",
+      "author": "福音4573",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794825081,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15056083720600688701",
+      "author": "福音4573",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794825043,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15052948005845338983",
+      "author": "魏挺好",
+      "content": "又孝顺又大爱的董事长[强][强][强][爱心][爱心][爱心]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794451237,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15052947015650975068",
+      "author": "A000木杉",
+      "content": "又孝顺又大爱的董事长[强]又孝顺又大爱的董事长[强][强][强][爱心][爱心][爱心][强][强][爱心][爱心][爱心]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794451119,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15052888763676756239",
+      "author": "苏琴413",
+      "content": "又孝顺又大爱的董事长[强][强][强][爱心][爱心][爱心]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794444175,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15051838242786183433",
+      "author": "户黄柳宗",
+      "content": "[强]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794318943,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15067218211087850040",
+      "author": "善积余庆.俊尧",
+      "content": "总有一天要啷当入狱",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796152378,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15067298336878430708",
+      "author": "风.继.续.吹",
+      "content": "万金油",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796161930,
+      "platform": "channels",
       "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15060190767315752969",
-          "author": "YZ",
-          "content": "敲钟了没",
-          "likes": 0,
-          "replies": 0,
-          "created_at": 1795314641,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15053934066214051141"
-        }
-      ],
-      "_fetch_replies": false
+      "parent_comment_id": "15052977644434951464"
+    },
+    {
+      "comment_id": "15059742475576483239",
+      "author": "慧瀚2205",
+      "content": "真正能上市会这么高调",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795261201,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15058876599359577471"
+    },
+    {
+      "comment_id": "15060190836202346541",
+      "author": "YZ",
+      "content": "敲钟了没",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795314650,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15053967600814328748"
+    },
+    {
+      "comment_id": "15060190892831873045",
+      "author": "YZ",
+      "content": "敲钟了没",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795314656,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051856955515341333"
+    },
+    {
+      "comment_id": "15060190663340660737",
+      "author": "YZ",
+      "content": "敲钟了没",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795314629,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051614661845847348"
+    },
+    {
+      "comment_id": "15060190767315752969",
+      "author": "YZ",
+      "content": "敲钟了没",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795314641,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15053934066214051141"
     }
   ],
-  "pages": 2,
-  "cursor": 0,
-  "last_buffer": "CqQDCP///////////wEY95DYkZvJovXQARidmOSy7L3m89ABGPC2+MWt9Jj70AEYqJrE453tuvPQARj/upSqtY/4/dABGIywlNnS27T+0AEYrJec1uD4m/XQARjLuvyPo/mj8dABGMKwxLbXrof60AEY4rCUlueyh/rQARjSsOiRg6mH+tABGKGXzOeHiMLx0AEYtbCksNqE/fjQARiRmqDnt/eE8dABGJWU8JvyhLzx0AEY1bD8tMr//PjQARiIlOSNjpiG+9ABGMi04OKr+7nx0AEYrLCUjbmYk4vRARiwt8S61NPwitEBGLSaiPub+YTx0AEYhp2gtMen6PnQARiUuuzX8+WE9NABGJK3rJijsfv80AEYobXcoITvz4HRARjXsOjlnemZ8dABGO2woKGh9L3z0AEY8bnghcTY7PPQARiNloTBspLG89ABGNi7/IjotY2I0QEY5LT8/ufhxvTQARjpmJy659PV9NABGJWxnNTPo6Lz0AEY/pOYxZPTs/PQARi/vLCC+rPL9NABGMW63MbiqJT10AEwATj///////////8B",
-  "source_version": 3,
-  "updated_at": 1796176016
+  "primary_count": 44,
+  "reply_count": 6,
+  "reply_pages": 1,
+  "source": "tikhub",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论共50条，其中正面32条、中性7条、负面11条。正面评论多为表情符号和赞美鼓励；负面评论主要质疑上市进展、嘲讽敲钟未兑现，以及个别恶意诅咒。",
+    "negatives": [
+      {
+        "number": 2,
+        "reason": "嘲讽，暗示像老许一样跑路"
+      },
+      {
+        "number": 3,
+        "reason": "嘲讽上市敲钟未兑现"
+      },
+      {
+        "number": 5,
+        "reason": "质疑上市进展"
+      },
+      {
+        "number": 6,
+        "reason": "质疑上市承诺"
+      },
+      {
+        "number": 19,
+        "reason": "谐音送钟，恶意诅咒"
+      },
+      {
+        "number": 44,
+        "reason": "威胁诅咒入狱"
+      },
+      {
+        "number": 46,
+        "reason": "质疑上市可能性"
+      },
+      {
+        "number": 47,
+        "reason": "质疑敲钟未兑现"
+      },
+      {
+        "number": 48,
+        "reason": "质疑敲钟未兑现"
+      },
+      {
+        "number": 49,
+        "reason": "质疑敲钟未兑现"
+      },
+      {
+        "number": 50,
+        "reason": "质疑敲钟未兑现"
+      }
+    ],
+    "positive_count": 32,
+    "neutral_count": 7,
+    "analyzed_count": 50,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "55岁的万全通，万总带着妻儿老小回肥东老家，回到生他养他的故乡！！！#万全通 #新健康运动 #回家",
+    "create_time": 1794290455,
+    "account_name": "万董健身日记"
+  }
 }
