@@ -1,0 +1,74 @@
+{
+  "status": "complete",
+  "platform": "channels",
+  "content_id": "9595537438060419681842144",
+  "started_at": 1796193729,
+  "completed_at": 1796193744,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15067563252890273953",
+      "parent_comment_id": "",
+      "author": "腊汁肉夹馍油酥烧饼甜咸",
+      "content": "[强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796193510",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067557358074534874",
+      "parent_comment_id": "",
+      "author": "小陈",
+      "content": "周全勇",
+      "likes": 0,
+      "created_at": "1796192807",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067554034966273449",
+      "parent_comment_id": "",
+      "author": "静璟姐",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1796192411",
+      "content_unavailable": false,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "analyzed",
+      "media_reason": "动态表情或图片待补取",
+      "media_description": "红色背景配金色“越来越好”祝福语及铜钱图案，结合视频文案表达积极祝愿",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：红色背景配金色“越来越好”祝福语及铜钱图案，结合视频文案表达积极祝愿"
+    }
+  ],
+  "primary_count": 3,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体偏正面，包含点赞支持与积极祝福，另有一条人名信息含义不明判为中性。共3条，其中正面2条、中性1条、负面0条。",
+    "negatives": [],
+    "positive_count": 2,
+    "neutral_count": 1,
+    "analyzed_count": 3,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "出生于农村的草根，到如今身价过亿的老总，55岁 他还在拼，只为不辜负每一份信任！#万全通 #新健康运动 #健康运动",
+    "create_time": 1796191501,
+    "account_name": "万董健身日记"
+  }
+}
