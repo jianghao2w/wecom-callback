@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15013184144310209040",
-  "started_at": 1796192781,
-  "completed_at": 1796192791,
+  "started_at": 1796198317,
+  "completed_at": 1796198335,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,18 +15,6 @@
       "content": "练好身体继续生娃！",
       "likes": 0,
       "created_at": "1796186723",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067501411768539180",
-      "parent_comment_id": "",
-      "author": "🏓财富盈门[emoji]",
-      "content": "每年都说上市，至今为止都没见[大哭][大哭][大哭]",
-      "likes": 0,
-      "created_at": "1796186138",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -51,18 +39,6 @@
       "content": "[强][强][强][强][强][爱心]",
       "likes": 0,
       "created_at": "1795685909",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059780466065742051",
-      "parent_comment_id": "",
-      "author": "章泽敏",
-      "content": "今天几号了～敲钟了吗",
-      "likes": 2,
-      "created_at": "1795265730",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -155,7 +131,7 @@
       "platform": "channels",
       "comment_id": "15058612934043110719",
       "parent_comment_id": "",
-      "author": "丽萍🌺",
+      "author": "丽萍[emoji]",
       "content": "[合十][合十][合十][强][强][强][爱心][爱心]",
       "likes": 0,
       "created_at": "1795126549",
@@ -195,18 +171,6 @@
       "content": "万董事长量大福大，相信给大家过一个幸福年。2026年11月18号是全球家的人们吉祥如意来到的好日子。新年快乐，万事如意！提早拜一个2027年的新年过一个幸福年！[强][强][强][玫瑰][玫瑰][玫瑰][合十][合十][合十]",
       "likes": 0,
       "created_at": "1795091573",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067042518739523676",
-      "parent_comment_id": "15058319534097304745",
-      "author": "踏浪归来5369",
-      "content": "今天，十二月份了，你的投资股份可以变现暴富了，别墅豪车俱全",
-      "likes": 0,
-      "created_at": "1796131434",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -327,18 +291,6 @@
       "content": "[强][强][强][强]",
       "likes": 0,
       "created_at": "1790510362",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058769600550603275",
-      "parent_comment_id": "15019889548727683997",
-      "author": "杨鑫",
-      "content": "我很想18号分到钱了吗",
-      "likes": 2,
-      "created_at": "1795145225",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -474,52 +426,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067506980648258058",
-      "parent_comment_id": "",
-      "author": "杨连发351",
-      "content": "打造负翁最多的公司",
-      "likes": 0,
-      "created_at": "1796186802",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 37,
-  "reply_count": 3,
+  "primary_count": 34,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量点赞和爱心表情，以及对董事长的赞美和感谢；负面评论主要涉及对上市、分钱等承诺的质疑和嘲讽；中性评论多为普通提问或含义不明。计数：正面29条，中性6条，负面5条。",
-    "negatives": [
-      {
-        "number": 2,
-        "reason": "质疑上市承诺，表达失望"
-      },
-      {
-        "number": 5,
-        "reason": "催促敲钟，质疑进展"
-      },
-      {
-        "number": 17,
-        "reason": "嘲讽投资变现暴富，质疑承诺"
-      },
-      {
-        "number": 28,
-        "reason": "质疑18号分钱，表达催促和失望"
-      },
-      {
-        "number": 40,
-        "reason": "嘲讽公司打造负翁，贬损"
-      }
-    ],
-    "positive_count": 29,
-    "neutral_count": 6,
-    "analyzed_count": 40,
+    "overall": "本批评论整体情绪积极正面，以点赞、爱心、合十等表情及对董事长的慰问祝福为主，仅个别为普通提问或含义不明的中性陈述，无负面评论。分类计数：正面30条，中性5条，负面0条。",
+    "negatives": [],
+    "positive_count": 30,
+    "neutral_count": 5,
+    "analyzed_count": 35,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
