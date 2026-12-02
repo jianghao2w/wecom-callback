@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15011008006342904310",
-  "started_at": 1796192929,
-  "completed_at": 1796192962,
+  "started_at": 1796198617,
+  "completed_at": 1796198636,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,30 +15,6 @@
       "content": "今天是不是18号啊",
       "likes": 18,
       "created_at": "1794974010",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 2
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065453068212640614",
-      "parent_comment_id": "15057333348451486860",
-      "author": "🌖",
-      "content": "下个月18号，哈哈哈哈哈",
-      "likes": 1,
-      "created_at": "1795941957",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15064674371159988783",
-      "parent_comment_id": "15057333348451486860",
-      "author": "👹",
-      "content": "今天28号了[捂脸]",
-      "likes": 0,
-      "created_at": "1795849129",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -53,66 +29,6 @@
       "created_at": "1789580503",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 2
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055808705191152721",
-      "parent_comment_id": "15012089329063824864",
-      "author": "中通快递要东",
-      "content": "马上就要18号了，拭目以待",
-      "likes": 16,
-      "created_at": "1794792259",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060086277331029207",
-      "parent_comment_id": "15012089329063824864",
-      "author": "JQKA",
-      "content": "拭目以待了哦",
-      "likes": 1,
-      "created_at": "1795302185",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061826098577279447",
-      "parent_comment_id": "",
-      "author": "物是人非3328",
-      "content": "一句18号敲钟又收割了一波[偷笑][偷笑][偷笑]，钱又进了口袋",
-      "likes": 4,
-      "created_at": "1795509588",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057255682567769412",
-      "parent_comment_id": "",
-      "author": "柳安南",
-      "content": "今天敲钟怎么不直播啊？",
-      "likes": 4,
-      "created_at": "1794964752",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057218169879988258",
-      "parent_comment_id": "",
-      "author": "天狼",
-      "content": "今天18号了",
-      "likes": 4,
-      "created_at": "1794960280",
-      "content_unavailable": false,
-      "media_only": false,
       "replies": 0
     },
     {
@@ -123,18 +39,6 @@
       "content": "感恩大爱的万董[合十][合十][合十]",
       "likes": 4,
       "created_at": "1789483482",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058891638585624898",
-      "parent_comment_id": "",
-      "author": "白色火神",
-      "content": "还没去纳斯达克敲钟？",
-      "likes": 3,
-      "created_at": "1795159773",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -189,72 +93,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067537014988148056",
+      "comment_id": "15067562583931624778",
       "parent_comment_id": "",
-      "author": "[禮花] 渺[emoji] 缈[禮花]",
-      "content": "18号上市吗？",
+      "author": "彬",
+      "content": "哈哈哈哈，不错不错",
       "likes": 0,
-      "created_at": "1796190382",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067388254548986649",
-      "parent_comment_id": "",
-      "author": "六维空间",
-      "content": "还真是搞cx的[捂脸]",
-      "likes": 1,
-      "created_at": "1796172649",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067112617879670149",
-      "parent_comment_id": "",
-      "author": "财佑9588",
-      "content": "跟着你的人汤都喝不到，你确发了财",
-      "likes": 2,
-      "created_at": "1796139790",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067066833966078937",
-      "parent_comment_id": "",
-      "author": "无争",
-      "content": "现在如果还有人相信直播或者短视频等那真的是该人家收割，怪自己愚蠢",
-      "likes": 0,
-      "created_at": "1796134332",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066663394453556285",
-      "parent_comment_id": "",
-      "author": "老船王-除锈防锈新材料",
-      "content": "哎呀，确实包装得蛮好的。",
-      "likes": 0,
-      "created_at": "1796086239",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065310318710036838",
-      "parent_comment_id": "",
-      "author": "梦如南筏6663",
-      "content": "敲钟没？？",
-      "likes": 0,
-      "created_at": "1795924939",
+      "created_at": "1796193430",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -273,60 +117,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15063984969981167667",
-      "parent_comment_id": "",
-      "author": "金汇镇绿源任俊荣",
-      "content": "今天去敲钟吧",
-      "likes": 0,
-      "created_at": "1795766946",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15062445103736359224",
-      "parent_comment_id": "",
-      "author": "善缘路上",
-      "content": "我就问你真上市了吗？在什么地方上的，能查到吗",
-      "likes": 0,
-      "created_at": "1795583379",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15062276414819666928",
       "parent_comment_id": "",
       "author": "俊杰",
       "content": "百思不解",
       "likes": 0,
       "created_at": "1795563270",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061908294103801083",
-      "parent_comment_id": "",
-      "author": "用户1317359011",
-      "content": "上市了吗",
-      "likes": 0,
-      "created_at": "1795519387",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15064738661039085798",
-      "parent_comment_id": "15061908294103801083",
-      "author": "明月天涯4195",
-      "content": "上少林市。敲钟了",
-      "likes": 2,
-      "created_at": "1795856793",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -363,30 +159,6 @@
       "content": "[捂脸][捂脸][捂脸][捂脸]",
       "likes": 0,
       "created_at": "1795390825",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060240495385647915",
-      "parent_comment_id": "",
-      "author": "素心",
-      "content": "今天22号了敲钟未",
-      "likes": 2,
-      "created_at": "1795320569",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060233098703080722",
-      "parent_comment_id": "",
-      "author": "飞龙掠雪",
-      "content": "没买到机票，敲钟嘛…？",
-      "likes": 1,
-      "created_at": "1795319688",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -441,54 +213,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058316880909896471",
-      "parent_comment_id": "",
-      "author": "健康幸福，郭胜义",
-      "content": "全球家摇身一变成了万全通",
-      "likes": 0,
-      "created_at": "1795091257",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058285914069276750",
-      "parent_comment_id": "",
-      "author": "王建军",
-      "content": "你的企业在什么地方片子",
-      "likes": 0,
-      "created_at": "1795087565",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058267005873883429",
-      "parent_comment_id": "",
-      "author": "十队-曾建辉",
-      "content": "上市了吗",
-      "likes": 0,
-      "created_at": "1795085311",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058143816624639013",
-      "parent_comment_id": "",
-      "author": "真陆先生",
-      "content": "美国时间18日已经过了，有啥消息吗？",
-      "likes": 0,
-      "created_at": "1795070626",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058131035988040225",
       "parent_comment_id": "",
       "author": "悟 文渡",
@@ -537,30 +261,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057529239275642123",
-      "parent_comment_id": "",
-      "author": "好男人专业洗修出售厨卫",
-      "content": "今天敲钟了吗",
-      "likes": 0,
-      "created_at": "1794997363",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057423200974805355",
-      "parent_comment_id": "",
-      "author": "干姐",
-      "content": "今天18号了主播",
-      "likes": 0,
-      "created_at": "1794984722",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057400951172110503",
       "parent_comment_id": "",
       "author": "crazy",
@@ -576,30 +276,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057397139464919534",
-      "parent_comment_id": "",
-      "author": "快乐羊",
-      "content": "今天18号[捂脸]",
-      "likes": 0,
-      "created_at": "1794981615",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057330823366380433",
-      "parent_comment_id": "",
-      "author": "知足常乐[emoji]",
-      "content": "不是今天上市敲钟",
-      "likes": 0,
-      "created_at": "1794973709",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15056797697428363571",
       "parent_comment_id": "",
       "author": "爱拼才会赢",
@@ -612,48 +288,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15056709220247472648",
-      "parent_comment_id": "",
-      "author": "[难受]包代亲[难受]",
-      "content": "明天   敲钟了[呲牙][呲牙][呲牙]",
-      "likes": 1,
-      "created_at": "1794899609",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15056638033085335826",
       "parent_comment_id": "",
       "author": "户黄柳宗",
       "content": "[强]",
       "likes": 0,
       "created_at": "1794891122",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056539516516768129",
-      "parent_comment_id": "",
-      "author": "春雨",
-      "content": "18号上市了？[强][强][强][强][强]∴",
-      "likes": 1,
-      "created_at": "1794879378",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056623016022448989",
-      "parent_comment_id": "15056539516516768129",
-      "author": "Tiger&",
-      "content": "明天就是了，期待[偷笑][偷笑][偷笑]",
-      "likes": 2,
-      "created_at": "1794889332",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -924,72 +564,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15066983712231398114",
+      "comment_id": "15067591102815079409",
       "parent_comment_id": "",
-      "author": "但愿岁月能回首！",
-      "content": "那么多骗人公司呀！胆肥！",
+      "author": "鑫达总",
+      "content": "明天进牢房",
       "likes": 0,
-      "created_at": "1796124424",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066909894643358608",
-      "parent_comment_id": "",
-      "author": "钱颢",
-      "content": "这人还叫万百万吗？",
-      "likes": 0,
-      "created_at": "1796115624",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066660525018254575",
-      "parent_comment_id": "",
-      "author": "浙江辉煌船务",
-      "content": "听听全是好名称！最后多是老板穿的衣服色彩结局[捂脸]",
-      "likes": 0,
-      "created_at": "1796085897",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065748941727336501",
-      "parent_comment_id": "",
-      "author": "W",
-      "content": "电脑算命，高科技。",
-      "likes": 0,
-      "created_at": "1795977227",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059469656872521092",
-      "parent_comment_id": "",
-      "author": "秋风",
-      "content": "美国敲钟了吗[Facepalm][Facepalm][Facepalm][Facepalm][Facepalm][Facepalm][Facepalm][Facepalm]",
-      "likes": 2,
-      "created_at": "1795228678",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056198560149671498",
-      "parent_comment_id": "",
-      "author": "秋实2760",
-      "content": "万董聪明一世，糊涂一时，大健康和保健品，已经过时了，全球家平台，搞好了，就非常好！",
-      "likes": 3,
-      "created_at": "1794838733",
+      "created_at": "1796196830",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1012,166 +592,22 @@
       "analysis_content": "图片或表情描述：红色背景金色祝福文字“顺风顺水顺财神一帆风顺”"
     }
   ],
-  "primary_count": 76,
-  "reply_count": 7,
+  "primary_count": 47,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论围绕“18号敲钟上市”承诺展开，整体情绪偏负面。部分用户对董事长表达强烈支持与感恩，但大量评论质疑、催促并嘲讽承诺未兑现，指出日期已过、讽刺收割钱财，负面声音显著。中性评论多为普通提问或含义不明。支持与质疑两极分化，负面占主导。",
+    "overall": "本批评论整体以正面情绪为主，共30条正面表态，内容多为点赞、感恩及支持万董；中性评论16条，主要为普通询问和表情；另有1条负面评论，含诅咒性内容。",
     "negatives": [
       {
-        "number": 2,
-        "reason": "嘲讽语气，暗示18号承诺未兑现"
-      },
-      {
-        "number": 3,
-        "reason": "指出日期已过，暗示承诺未兑现"
-      },
-      {
-        "number": 5,
-        "reason": "表面期待，实则质疑18号承诺能否兑现"
-      },
-      {
-        "number": 6,
-        "reason": "同上，质疑承诺"
-      },
-      {
-        "number": 7,
-        "reason": "指责利用敲钟承诺收割钱财，质疑欺骗"
-      },
-      {
-        "number": 8,
-        "reason": "质疑敲钟真实性，带有嘲讽"
-      },
-      {
-        "number": 9,
-        "reason": "强调日期已到，暗示承诺未兑现"
-      },
-      {
-        "number": 11,
-        "reason": "质疑为何还没敲钟，嘲讽"
-      },
-      {
-        "number": 16,
-        "reason": "质疑18号是否上市，暗示承诺未兑现"
-      },
-      {
-        "number": 17,
-        "reason": "指责是传销，恶意诽谤"
-      },
-      {
-        "number": 18,
-        "reason": "指责跟随者无收益而自己发财，表达失望和质疑"
-      },
-      {
-        "number": 19,
-        "reason": "嘲讽相信直播短视频的人愚蠢，贬损"
-      },
-      {
-        "number": 20,
-        "reason": "讽刺包装好，暗示虚假"
-      },
-      {
-        "number": 21,
-        "reason": "催促敲钟，质疑承诺"
-      },
-      {
-        "number": 23,
-        "reason": "催促敲钟，带有嘲讽"
-      },
-      {
-        "number": 24,
-        "reason": "质疑上市真实性，要求查证"
-      },
-      {
-        "number": 26,
-        "reason": "质疑是否上市，暗示未兑现"
-      },
-      {
-        "number": 27,
-        "reason": "谐音嘲讽“上少林市”，质疑上市"
-      },
-      {
-        "number": 31,
-        "reason": "指出日期已过，质疑敲钟"
-      },
-      {
-        "number": 32,
-        "reason": "嘲讽没买到机票，质疑敲钟"
-      },
-      {
-        "number": 37,
-        "reason": "暗示换名欺骗，质疑"
-      },
-      {
-        "number": 38,
-        "reason": "指责是片子（骗子），恶意诽谤"
-      },
-      {
-        "number": 39,
-        "reason": "质疑是否上市，暗示未兑现"
-      },
-      {
-        "number": 40,
-        "reason": "指出美国时间18日已过，质疑无消息"
-      },
-      {
-        "number": 45,
-        "reason": "质疑今天是否敲钟，暗示未兑现"
-      },
-      {
-        "number": 46,
-        "reason": "提醒主播今天18号，质疑承诺"
-      },
-      {
-        "number": 48,
-        "reason": "强调今天18号，暗示承诺未兑现"
-      },
-      {
-        "number": 49,
-        "reason": "指出不是今天上市敲钟，质疑"
-      },
-      {
-        "number": 51,
-        "reason": "嘲讽语气期待敲钟，暗示不会发生"
-      },
-      {
-        "number": 53,
-        "reason": "质疑18号是否上市，带有嘲讽"
-      },
-      {
-        "number": 54,
-        "reason": "嘲讽期待明天，暗示不会发生"
-      },
-      {
-        "number": 77,
-        "reason": "指责骗人公司，恶意诽谤"
-      },
-      {
-        "number": 78,
-        "reason": "嘲讽语气提及万百万，质疑"
-      },
-      {
-        "number": 79,
-        "reason": "讽刺名称好听但结局不好，质疑"
-      },
-      {
-        "number": 80,
-        "reason": "嘲讽电脑算命高科技，贬损"
-      },
-      {
-        "number": 81,
-        "reason": "质疑美国敲钟，嘲讽"
-      },
-      {
-        "number": 82,
-        "reason": "批评董事长糊涂，质疑业务过时"
+        "number": 47,
+        "reason": "诅咒明天进牢房"
       }
     ],
-    "positive_count": 29,
+    "positive_count": 30,
     "neutral_count": 16,
-    "analyzed_count": 82,
+    "analyzed_count": 47,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
