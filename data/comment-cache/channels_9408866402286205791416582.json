@@ -1,0 +1,152 @@
+{
+  "status": "complete",
+  "platform": "channels",
+  "content_id": "9408866402286205791416582",
+  "started_at": 1796194208,
+  "completed_at": 1796194248,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15031867548423362610",
+      "parent_comment_id": "",
+      "author": "杨保海国邦饲料",
+      "content": "[动画表情]",
+      "likes": 1,
+      "created_at": "1791938251",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "动态表情或图片待补取"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031826179401256551",
+      "parent_comment_id": "",
+      "author": "百灵鸟",
+      "content": "好期待，好期待",
+      "likes": 1,
+      "created_at": "1791933319",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031535329813208189",
+      "parent_comment_id": "",
+      "author": "李世友2846",
+      "content": "我们期待[合十]",
+      "likes": 1,
+      "created_at": "1791898647",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031422548420467172",
+      "parent_comment_id": "",
+      "author": "暖春",
+      "content": "重承诺！",
+      "likes": 2,
+      "created_at": "1791885202",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031346069255294712",
+      "parent_comment_id": "",
+      "author": "吉祥安康张新",
+      "content": "[动画表情]",
+      "likes": 2,
+      "created_at": "1791876085",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "动态表情或图片待补取"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031345979367689948",
+      "parent_comment_id": "",
+      "author": "吉祥安康张新",
+      "content": "[动画表情]",
+      "likes": 2,
+      "created_at": "1791876075",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "动态表情或图片待补取"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031343077857627472",
+      "parent_comment_id": "",
+      "author": "新媒10",
+      "content": "/:strong",
+      "likes": 2,
+      "created_at": "1791875729",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031335644297234727",
+      "parent_comment_id": "",
+      "author": "户黄柳宗",
+      "content": "[强]",
+      "likes": 2,
+      "created_at": "1791874843",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15031325115026573372",
+      "parent_comment_id": "",
+      "author": "王无敌.",
+      "content": "感觉这个老板刚接触健身..目前正是新手膨胀期[Facepalm][Facepalm]",
+      "likes": 2,
+      "created_at": "1791873587",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 9,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面期待和支持为主，共5条正面、0条中性、1条负面，负面内容为对老板的嘲讽性评论。",
+    "negatives": [
+      {
+        "number": 9,
+        "reason": "嘲讽老板是健身新手膨胀期，含贬损意味"
+      }
+    ],
+    "positive_count": 5,
+    "neutral_count": 0,
+    "analyzed_count": 6,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 3
+  },
+  "video": {
+    "description": "错过我 是你最大的损失，认识我是你辉煌的开始，信任我的人 我绝不辜负，11月18日敲钟启航！！！        #万全通 #新健康运动 #健康运动 #大健康",
+    "create_time": 1791872108,
+    "account_name": "万董健身日记"
+  }
+}
