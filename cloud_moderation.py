@@ -92,7 +92,8 @@ class ChannelsBrowser:
             self.auth = None
             raise LoginRequired
         if result.get('errCode') != 0 or not isinstance(result.get('data'), dict):
-            raise MatchError
+            code = result.get('errCode')
+            raise MatchError(f'视频号助手 {endpoint} 返回错误 {code if isinstance(code, int) else "未知"}')
         return result['data']
 
     def _pages(self, endpoint, args, rows_key, flag, response_cursor, request_cursor):
@@ -102,16 +103,16 @@ class ChannelsBrowser:
             data = self.post(endpoint, {**args, **({request_cursor: cursor} if cursor else {})})
             rows = data.get(rows_key)
             if not isinstance(rows, list) or data.get(flag) not in (0, 1):
-                raise MatchError
+                raise MatchError(f'视频号助手 {endpoint} 缺少有效的 {rows_key} 或 {flag}')
             yield from rows
             if not data[flag]:
                 return
             cursor = data.get(response_cursor)
             key = json.dumps(cursor, sort_keys=True)
             if not cursor or key in seen:
-                raise MatchError
+                raise MatchError(f'视频号助手 {endpoint} 返回缺失或重复的分页游标')
             seen.add(key)
-        raise MatchError
+        raise MatchError(f'视频号助手 {endpoint} 超出分页上限')
 
     def creator_posts(self, refresh=False):
         if not refresh and self.cached_posts is not None:
@@ -133,15 +134,15 @@ class ChannelsBrowser:
         if official_id:
             matches = [post['exportId'] for post in posts if post.get('objectId') == official_id and post.get('exportId')]
             if len(matches) != 1:
-                raise MatchError
+                raise MatchError('作品标识在视频号助手列表中无法唯一匹配')
             return matches[0]
         matches = [post for post in posts if (post.get('desc') or {}).get('description') == video['description']
                    and str(post.get('createTime')) == str(video['create_time']) and post.get('exportId')]
         if len(matches) != 1:
-            raise MatchError
+            raise MatchError('作品标题和发布时间在视频号助手列表中无法唯一匹配')
         official_id = matches[0].get('objectId')
         if isinstance(official_id, str) and official_id.isdigit() and official_id != str(video['id']):
-            raise MatchError
+            raise MatchError('视频号助手作品标识与登记标识不一致')
         return matches[0]['exportId']
 
     def verify_comments(self, export_id, comments):

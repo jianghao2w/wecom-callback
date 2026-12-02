@@ -106,20 +106,39 @@ class ScheduleStore:
             prior = db.execute('SELECT last_slot FROM account_sync WHERE username=?', (username,)).fetchone()
             if prior and prior[0] >= slot:
                 return 0
-            added = 0
-            for work in works:
-                content_id, published_at = work['id'], work['create_time']
-                added += db.execute('''INSERT OR IGNORE INTO monitor_schedule
-                    (platform,content_id,published_at,chat_id,registered_at) VALUES('channels',?,?,?,?)''',
-                    (content_id, published_at, chat_id, now)).rowcount
-                db.execute('''INSERT INTO account_works VALUES(?,?,?) ON CONFLICT(content_id)
-                    DO UPDATE SET metadata=excluded.metadata''',
-                    (content_id, json.dumps(work, ensure_ascii=False), now))
+            added = self._register_account_works(db, works, chat_id, now)
             db.execute('''INSERT INTO account_sync VALUES(?,?) ON CONFLICT(username)
                 DO UPDATE SET last_slot=excluded.last_slot''', (username, slot))
             if added:
                 db.execute('INSERT INTO account_sync_notices VALUES(?,?,?,?)', (username, slot, added, len(works)))
             return added
+
+    @staticmethod
+    def _register_account_works(db, works, chat_id, now):
+        added = 0
+        for work in works:
+            content_id, published_at = work['id'], work['create_time']
+            added += db.execute('''INSERT OR IGNORE INTO monitor_schedule
+                (platform,content_id,published_at,chat_id,registered_at) VALUES('channels',?,?,?,?)''',
+                (content_id, published_at, chat_id, now)).rowcount
+            db.execute('''INSERT INTO account_works VALUES(?,?,?) ON CONFLICT(content_id)
+                DO UPDATE SET metadata=excluded.metadata''',
+                (content_id, json.dumps(work, ensure_ascii=False), now))
+        return added
+
+    def sync_and_queue_missing_official(self, username, works, chat_id, now):
+        with self._connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            if db.execute("SELECT 1 FROM official_rerun WHERE state IN ('queued','running')").fetchone():
+                return None
+            added = self._register_account_works(db, works, chat_id, now)
+            done = {row[0] for row in db.execute("SELECT content_id FROM official_rerun WHERE state='done'")}
+            missing = [(work['id'],) for work in works if work['id'] not in done]
+            db.executemany("""INSERT INTO official_rerun(content_id,state) VALUES(?,'queued')
+                ON CONFLICT(content_id) DO UPDATE SET state='queued',lease_until=0""", missing)
+            if added:
+                db.execute('INSERT INTO account_sync_notices VALUES(?,?,?,?)', (username, now, added, len(works)))
+            return added, len(missing)
 
     def pending_account_notices(self, username):
         with self._connect() as db:

@@ -1238,19 +1238,36 @@ def cloud_login_manage():
         counts = len(cloud_moderation.store.cloud_accounts())
         return jsonify(account=cloud.account, status=cloud.status, enabled=cloud.active, armed=cloud.armed, accounts=counts), 200, cloud_headers()
     action = body.get('action')
-    if action in ('start-official-rerun', 'official-rerun-status') and cloud.account == MONITORED_CHANNEL_NAME:
+    if action in ('start-official-rerun', 'official-rerun-status', 'sync-and-queue-missing') and cloud.account == MONITORED_CHANNEL_NAME:
         store = ScheduleStore(APPROVAL_DB_PATH)
+        counts = store.official_rerun_status()
         if action == 'official-rerun-status':
-            return jsonify(store.official_rerun_status()), 200, cloud_headers()
+            return jsonify(counts), 200, cloud_headers()
+        if counts.get('queued') or counts.get('running'):
+            return jsonify(error='rerun_in_progress', status=counts), 409, cloud_headers()
         tracked = store.account_work_metadata()
+        now = int(time.time())
         try:
-            posts = cloud.read(lambda browser: browser.creator_posts(refresh=True), timeout=50)
-            matched = {item['id'] for item in channels_official_read.catalog(
-                posts, tracked, MONITORED_CHANNEL_NAME, int(time.time()))}
+            posts = cloud.read(lambda browser: browser.creator_posts(refresh=True), timeout=75)
+            works = channels_official_read.catalog(posts, tracked, MONITORED_CHANNEL_NAME, now)
         except LoginRequired:
             return jsonify(error='login_required'), 409, cloud_headers()
         except Exception as error:
             return jsonify(error=type(error).__name__), 503, cloud_headers()
+        if action == 'sync-and-queue-missing':
+            synced = store.sync_and_queue_missing_official(
+                MONITORED_CHANNEL, sorted(works, key=lambda item: item['create_time'], reverse=True),
+                APPROVAL_CHAT_ID, now)
+            if synced is None:
+                return jsonify(error='rerun_in_progress', status=store.official_rerun_status()), 409, cloud_headers()
+            added, queued = synced
+            try:
+                send_account_sync_notices(store)
+            except Exception as error:
+                print(f'视频号账号同步通知发送失败：{type(error).__name__}', flush=True)
+            return jsonify(works=len(works), registered=added, queued=queued,
+                           already_collected=len(works)-queued), 200, cloud_headers()
+        matched = {item['id'] for item in works}
         content_ids = [item['id'] for item in sorted(tracked, key=lambda item: item['create_time'], reverse=True)
                        if item['id'] in matched]
         if not content_ids:

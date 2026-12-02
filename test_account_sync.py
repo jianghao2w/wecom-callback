@@ -73,3 +73,25 @@ class AccountSyncTest(unittest.TestCase):
             self.assertEqual(store.claim_official_rerun(now + 300), 'new')
             store.complete_official_rerun('new', 'done', now + 300)
             self.assertEqual(store.official_rerun_status(), {'done': 2})
+
+    def test_followup_waits_then_registers_and_queues_only_missing_successes(self):
+        now = timestamp(28, '15:00')
+        published = timestamp(28, '08:00')
+        works = [{'id': cid, 'create_time': published} for cid in ('done', 'failed', 'new')]
+        with tempfile.TemporaryDirectory() as folder:
+            store = ScheduleStore(Path(folder) / 'test.db')
+            store.sync_account_works('account', now - 3600, works[:2], 'group', now)
+            store.mark_account_notice_sent('account', now - 3600)
+            store.start_official_rerun(['done', 'failed'])
+            self.assertIsNone(store.sync_and_queue_missing_official('account', works, 'group', now))
+            self.assertEqual(store.account_metadata('new'), {})
+            self.assertEqual(store.claim_official_rerun(now), 'done')
+            store.complete_official_rerun('done', 'done', now)
+            self.assertEqual(store.claim_official_rerun(now), 'failed')
+            store.complete_official_rerun('failed', 'failed', now)
+
+            self.assertEqual(store.sync_and_queue_missing_official('account', works, 'group', now), (1, 2))
+            self.assertEqual(store.official_rerun_status(), {'done': 1, 'queued': 2})
+            self.assertEqual(store.account_metadata('new'), works[2])
+            self.assertEqual(store.last_account_sync('account'), now - 3600)
+            self.assertEqual(store.pending_account_notices('account'), [(now, 1, 3)])
