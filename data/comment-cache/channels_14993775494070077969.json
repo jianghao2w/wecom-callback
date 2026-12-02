@@ -1,7 +1,129 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "14993775494070077969",
-  "started_at": 1796191439,
-  "error": ""
+  "started_at": 1796193564,
+  "completed_at": 1796193565,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "14995257977868847581",
+      "parent_comment_id": "",
+      "author": "朱翠翠5201",
+      "content": "万董了不起[强][强][强][强]",
+      "likes": 0,
+      "created_at": "1787574050",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14995184167010507123",
+      "parent_comment_id": "",
+      "author": "用户0847733791",
+      "content": "/:strong/:strong/:strong",
+      "likes": 0,
+      "created_at": "1787565251",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14995046871362902599",
+      "parent_comment_id": "",
+      "author": "HUANG婉琳",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1787548884",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14994944824737139137",
+      "parent_comment_id": "",
+      "author": "年青到老不是梦",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1787536719",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14994420891368098233",
+      "parent_comment_id": "",
+      "author": "圣内廷，，乔峰",
+      "content": "[强][强][强][强]",
+      "likes": 0,
+      "created_at": "1787474261",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14994112664285223314",
+      "parent_comment_id": "",
+      "author": "安仲平",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1787437518",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14993818229105826356",
+      "parent_comment_id": "",
+      "author": "李会芬7214",
+      "content": "万总最棒[强][强][强][强][强][强]",
+      "likes": 1,
+      "created_at": "1787402418",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14993777314217138527",
+      "parent_comment_id": "",
+      "author": "何玲芳",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1787397541",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 8,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "所有评论均为点赞表情或明确赞美，整体情绪积极正面，无中立或负面内容。",
+    "negatives": [],
+    "positive_count": 8,
+    "neutral_count": 0,
+    "analyzed_count": 8,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "直击wff现场比赛 都是肌肉猛男#wff#健身 #肌肉健身 ",
+    "create_time": 1787397324,
+    "account_name": "万董健身日记"
+  }
 }
