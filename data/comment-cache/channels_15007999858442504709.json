@@ -1,7 +1,153 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15007999858442504709",
-  "started_at": 1796191335,
-  "error": ""
+  "started_at": 1796193077,
+  "completed_at": 1796193109,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15059490797818747655",
+      "parent_comment_id": "",
+      "author": "杜彦荣",
+      "content": "[强][强][强][强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1795231199",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056146161495841408",
+      "parent_comment_id": "",
+      "author": "卫海测控短剧",
+      "content": "[强]",
+      "likes": 0,
+      "created_at": "1794832487",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055978878470790482",
+      "parent_comment_id": "",
+      "author": "一小杯酒",
+      "content": "万哥！加油！[强][强]",
+      "likes": 0,
+      "created_at": "1794812545",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055475034058856843",
+      "parent_comment_id": "",
+      "author": "日月",
+      "content": "不要自己宣传自己，多宣传一下企业！",
+      "likes": 0,
+      "created_at": "1794752482",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055348832752307125",
+      "parent_comment_id": "",
+      "author": "李宝强",
+      "content": "感恩万董",
+      "likes": 0,
+      "created_at": "1794737438",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15054066871022590096",
+      "parent_comment_id": "",
+      "author": "宋桂云",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1794584616",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15010731872460081927",
+      "parent_comment_id": "",
+      "author": "许小豹",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1789418682",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15009788949221478108",
+      "parent_comment_id": "",
+      "author": "祭酒",
+      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1789306276",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15009733158249240631",
+      "parent_comment_id": "",
+      "author": "知心二姐",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1789299626",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15008018883642202773",
+      "parent_comment_id": "",
+      "author": "胜霞数字店",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1789095268",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 10,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体情绪积极正面，以点赞和鼓励表情为主，共9条正面、1条中性、0条负面，仅有一条中性建议。",
+    "negatives": [],
+    "positive_count": 9,
+    "neutral_count": 1,
+    "analyzed_count": 10,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "年龄只是一串数字！55 岁精气神完胜年轻人，感恩一路相伴的贵人#万全通 #新健康#大健康 ",
+    "create_time": 1789093000,
+    "account_name": "万董健身日记"
+  }
 }
