@@ -2,978 +2,1162 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15055041499519846903",
-  "started_at": 1796175891,
-  "completed_at": 1796175918,
-  "pages": 4,
+  "started_at": 1796190883,
+  "completed_at": 1796190907,
+  "pages": 0,
   "page_limit_reached": false,
   "comments": [
     {
+      "platform": "channels",
       "comment_id": "15055056239578912802",
+      "parent_comment_id": "",
       "author": "风之痕彡",
       "content": "还有三天了，还不去敲钟[捂脸][捂脸][捂脸]",
       "likes": 73,
-      "replies": 0,
-      "created_at": 1794702558,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794702558",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
     },
     {
-      "comment_id": "15066716786916662021",
-      "author": "观沧海3645",
-      "content": "[评论内容无法获取]",
+      "platform": "channels",
+      "comment_id": "15067496701751138438",
+      "parent_comment_id": "15055056239578912802",
+      "author": "木随土",
+      "content": "丢了",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1796092604,
-      "platform": "channels",
-      "content_unavailable": true,
-      "media_only": true,
-      "media_status": "unavailable",
-      "media_description": "画面为男子持纸在麦克风前点名，字幕“现在开始点名”，评论为空，无明确情感倾向。",
-      "media_reason": "画面语义不明确"
+      "created_at": "1796185577",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
       "comment_id": "15055286533973216264",
+      "parent_comment_id": "",
       "author": "小把味箱包",
       "content": "哈佛大学博士后，吓到我了[Facepalm]",
       "likes": 35,
-      "replies": 0,
-      "created_at": 1794730011,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794730011",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15055202389923924407",
-      "author": "老至蜀道山",
-      "content": "坐等敲钟的视频",
-      "likes": 5,
-      "replies": 0,
-      "created_at": 1794719980,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15055186414104615146",
+      "parent_comment_id": "",
       "author": "吴炳菊",
       "content": "万总，18号敲钟吗？你以前的视频啊都是18号敲钟，今天15号了。",
       "likes": 27,
-      "replies": 0,
-      "created_at": 1794718076,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794718076",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15055311104771754794",
-      "author": "栩炀",
-      "content": "快 18号了 还能撑得住吗 心疼你",
-      "likes": 6,
-      "replies": 0,
-      "created_at": 1794732940,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055458156190244288",
-      "author": "老方",
-      "content": "十七号美国飞机能赶上敲钟！",
-      "likes": 7,
-      "replies": 0,
-      "created_at": 1794750470,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055230905413601468",
-      "author": "飞翔",
-      "content": "真正有钱人都很低调的",
-      "likes": 14,
-      "replies": 0,
-      "created_at": 1794723380,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055167528421362003",
-      "author": "诚信使者",
-      "content": "两天后敲钟，会员们睁大眼看他敲吗？？？？？？[发怒][发怒][发怒][发怒][发怒][发怒]",
-      "likes": 14,
-      "replies": 1,
-      "created_at": 1794715825,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055194735921011318",
-      "author": "巨口深渊",
-      "content": "还有3天敲钟了，怎么没动静啦[呲牙][呲牙][呲牙]",
-      "likes": 5,
-      "replies": 0,
-      "created_at": 1794719068,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15055265113075681355",
+      "parent_comment_id": "",
       "author": "stanza",
       "content": "怎么还没出发敲钟？只剩三天咯/:strong",
       "likes": 16,
-      "replies": 0,
-      "created_at": 1794727458,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055391899753191741",
-      "author": "易跃进-媒体人",
-      "content": "马上十一月十八号了[打脸]，这个时间他应该在美国",
-      "likes": 11,
-      "replies": 1,
-      "created_at": 1794742572,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055713383784585584",
-      "author": "春雨",
-      "content": "11-18敲钟的视频再发一下吧！",
-      "likes": 8,
-      "replies": 0,
-      "created_at": 1794780896,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055433069346494947",
-      "author": "相濡以沫9431",
-      "content": "11-18敲钟吗",
-      "likes": 7,
-      "replies": 0,
-      "created_at": 1794747480,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055290731591765123",
-      "author": "行者",
-      "content": "还有三天不是要敲钟了嘛",
-      "likes": 8,
-      "replies": 0,
-      "created_at": 1794730512,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055472442780097188",
-      "author": "飘然",
-      "content": "台下有人吗？让大家看看",
-      "likes": 6,
-      "replies": 0,
-      "created_at": 1794752173,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055123866898995888",
-      "author": "CR潮品沙龙工作室",
-      "content": "11月倒计时[Facepalm]还有3天",
-      "likes": 9,
-      "replies": 0,
-      "created_at": 1794710620,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15058705962549513229",
-      "author": "一帆风顺",
-      "content": "万总，去市场买个钟在路口敲一下。让下伙乐喝乐喝[合十][合十][合十][合十][合十]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795137639,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055529473634934151",
-      "author": "胡新红",
-      "content": "万董：睿智的行动，引领伙伴们走进了大健康的光明路程。感恩遇见！！[强][强][强][合十][合十][合十][爱心][爱心][爱心]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794758972,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055530239194307841",
-      "author": "红旗飘飘",
-      "content": "快去了",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794759063,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055804359985273731",
-      "author": "一路向北",
-      "content": "18号敲钟",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794791741,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055631705252109032",
-      "author": "湘玲7366",
-      "content": "后天就18号了",
-      "likes": 4,
-      "replies": 0,
-      "created_at": 1794771159,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055793031940475431",
-      "author": "大鹏展翅5338",
-      "content": "牛逼哄哄的",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794790390,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055341679657950020",
-      "author": "蒋",
-      "content": "18号还能不能敲",
-      "likes": 4,
-      "replies": 0,
-      "created_at": 1794736585,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055270616892775008",
-      "author": "姑苏叶哥",
-      "content": "唉",
-      "likes": 3,
-      "replies": 0,
-      "created_at": 1794728114,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055476221961639941",
-      "author": "广州律师吴培雄",
-      "content": "到底上市没有？",
-      "likes": 2,
-      "replies": 1,
-      "created_at": 1794752624,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15059605504849418833",
-      "author": "谢文波交个朋友",
-      "content": "[捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795244873,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055229778055273836",
-      "author": "一小杯酒",
-      "content": "万哥！加油！[强][强]力挺万哥！",
-      "likes": 3,
-      "replies": 0,
-      "created_at": 1794723245,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056528482235193370",
-      "author": "李文军",
-      "content": "今天17号了，期待明天敲钟",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794878063,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056070491934955596",
-      "author": "福音4573",
-      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794823466,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055472018602854534",
-      "author": "C&M5483",
-      "content": "哈佛大学博士后？[捂脸][捂脸][捂脸]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794752123,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055084777980107395",
-      "author": "卫海测控短剧",
-      "content": "[强]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794705960,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055070990544018887",
-      "author": "知心二姐",
-      "content": "[强][强][强]",
-      "likes": 3,
-      "replies": 0,
-      "created_at": 1794704316,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055362406982291028",
-      "author": "文武",
-      "content": "上市了吗？",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794739056,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057390369988221274",
-      "author": "放眼世界",
-      "content": "今天上市了？？？",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794980808,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055380119652342126",
-      "author": "李",
-      "content": "万总辛苦了[合十][合十][合十]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794741167,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055230725669723287",
-      "author": "老黑",
-      "content": "崔培军的接班人[合十]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794723358,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055202388423018829",
-      "author": "诠释幸福",
-      "content": "成功的路上并不拥挤，吃着不同的饭，干着不同的事万总必须成功[强][强][强][强][强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794719980,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055384724140657024",
-      "author": "飞天侠",
-      "content": "18号在哪个交易所敲钟？",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794741716,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055492013607033339",
-      "author": "合发全球家精选",
-      "content": "跟着这样的万董真是三生有幸，加油，我相信我自己的选择",
-      "likes": 0,
-      "replies": 2,
-      "created_at": 1794754506,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055774935080438237",
-      "author": "敢拼才有未来8086",
-      "content": "万董每天奔赴一线市场，老天不会辜负有心人，大家要多鼓励说好的一定会来好的，看到万做事这么辛苦大家难到都没看到吗[强][强][强][爱心][爱心][爱心][合十][合十][合十]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794788233,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056021263670446103",
-      "author": "八方聚财1629",
-      "content": "怎么样加入你们的队伍呢？",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794817598,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057330801111931744",
-      "author": "一路向北",
-      "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794973707,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055272258815859635",
-      "author": "黄爱子1...",
-      "content": "万董加油！[强][强] 我们想信您[爱心]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794728309,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055073916725697886",
-      "author": "曾祥滔4581",
-      "content": "[强][强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794704665,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055106607252770420",
-      "author": "刘光娟",
-      "content": "[强][强][强][强][强][强][合十][合十][合十][爱心][爱心][爱心][爱心][爱心][爱心]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794708562,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055821971142154739",
-      "author": "年轻人",
-      "content": "有跟我一样的吗，经常能刷到他，但是不知道他干嘛的[破涕为笑]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794793840,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055227230298971059",
-      "author": "颜小平",
-      "content": "万董辛苦了[爱心]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794722942,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057243877646800996",
-      "author": "姣长",
-      "content": "[评论内容无法获取]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794963345,
-      "platform": "channels",
-      "content_unavailable": true,
-      "media_only": true,
-      "media_status": "unavailable",
-      "media_description": "画面为短发幼儿坐婴儿推车，右下角有文字“切”，无评论内容，结合视频文案无法判断明确态度。",
-      "media_reason": "画面语义不明确"
-    },
-    {
-      "comment_id": "15055205853630237831",
-      "author": "雷素群15276186489",
-      "content": "飞机去美国小菜一碟吧",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794720393,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055215398670637443",
-      "author": "干姐",
-      "content": "还有三天主播[强][强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794721531,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055387587764557917",
-      "author": "山峰",
-      "content": "什么产生？？？",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794742058,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055467040676846333",
-      "author": "张建忠",
-      "content": "万董辛苦了！",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794751529,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055264215261383513",
-      "author": "朵儿爸爸4847",
-      "content": "哈哈哈",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794727351,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056709373591686126",
-      "author": "A终是过客4977",
-      "content": "那活着有什么意思",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794899627,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057451836475771302",
-      "author": "王学民",
-      "content": "AoLigei[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794988135,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056989019714887071",
-      "author": "董董6446",
-      "content": "今天中国时间18日",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794932963,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15058633872028862874",
-      "author": "年青到老不是梦",
-      "content": "[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795129045,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15058741858895731618",
-      "author": "潜江邱承刚",
-      "content": "不敲钟了？",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795141918,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055889941550865998",
-      "author": "凤一样的男",
-      "content": "还哈佛大学博士后[捂脸][捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794801943,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055197948713241430",
-      "author": "单行道[咖啡]",
-      "content": "[强][强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794719451,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15058240870560241712",
-      "author": "琶音老大爷",
-      "content": "今天19号了",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795082196,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057260745676098419",
-      "author": "刘尊海",
-      "content": "今天18号了[捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794965356,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057424488035653672",
-      "author": "华姐沉默是金",
-      "content": "[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794984875,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056312875089529586",
-      "author": "李东英",
-      "content": "[强][强][强][爱心][爱心][爱心]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794852361,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055323511504575986",
-      "author": "万炁堂四川",
-      "content": "[强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794734419,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055260056864104036",
-      "author": "胥荣增",
-      "content": "万总辛苦了[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794726855,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055830103449017233",
-      "author": "于荣珍",
-      "content": "[强][强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794794810,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055246540318972140",
-      "author": "朵拉",
-      "content": "[庆祝][庆祝]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794725244,
-      "platform": "channels",
+      "created_at": "1794727458",
       "content_unavailable": false,
       "media_only": false,
-      "media_status": "unavailable",
-      "media_description": "评论用庆祝表情回应视频中展示的忙碌日常，未表达明确态度",
-      "media_reason": "画面语义不明确"
+      "replies": 0
     },
     {
-      "comment_id": "15057424834818285138",
-      "author": "何玲芳",
-      "content": "[强][强][强][爱心][爱心][爱心][福][福][福]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794984917,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15055230905413601468",
+      "parent_comment_id": "",
+      "author": "飞翔",
+      "content": "真正有钱人都很低调的",
+      "likes": 14,
+      "created_at": "1794723380",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15055216024627910946",
-      "author": "孤鹰",
-      "content": "相信可总，[强][强][强][强]",
-      "likes": 0,
-      "replies": 1,
-      "created_at": 1794721606,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15055167528421362003",
+      "parent_comment_id": "",
+      "author": "诚信使者",
+      "content": "两天后敲钟，会员们睁大眼看他敲吗？？？？？？[发怒][发怒][发怒][发怒][发怒][发怒]",
+      "likes": 14,
+      "created_at": "1794715825",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
     },
     {
-      "comment_id": "15055811914572635540",
-      "author": "幸福",
-      "content": "[强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794792641,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055468212537526800",
-      "author": "盗龄医生万炁堂南澳总店",
-      "content": "[强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794751669,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055169347787823978",
-      "author": "黄堇贻",
-      "content": "[强][强][强][爱心][爱心][爱心]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794716042,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056556792940595611",
-      "author": "Sube524",
-      "content": "[同款音乐的视频]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794881438,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15067076699272059863",
-      "author": "无争",
-      "content": "象这类人都是那些异想天开，愚蠢的人拿钱喂出来了",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1796135508,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056636678296178005",
-      "author": "尹连强",
-      "content": "万董事长威武雄壮[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794890961,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055381928933329835",
-      "author": "漫度朝夕¹⁹⁸⁵",
-      "content": "这董事长真高调啊，总刷到他[发呆][发呆][发呆][发呆]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794741383,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055195441640704549",
-      "author": "风凌",
-      "content": "公司就董事长一人吗，什么都要做，",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794719152,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055078426335643663",
-      "author": "袁袁",
-      "content": "辛苦了，董事长。[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794705203,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15066210296712994156",
-      "author": "隔壁老王",
-      "content": "许家印的派头。",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1796032225,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055284478029072700",
-      "author": "此号停用",
-      "content": "你怎么证明台下有人？",
-      "likes": 23,
-      "replies": 1,
-      "created_at": 1794729766,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15055245296494385436",
-      "author": "AAAAA00000高新创新",
-      "content": "吹牛不收税[捂脸][捂脸]",
-      "likes": 5,
-      "replies": 0,
-      "created_at": 1794725095,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15055836387151321384",
+      "parent_comment_id": "15055167528421362003",
       "author": "乾佳量植萃精华乳",
       "content": "哈哈哈哈哈哈",
       "likes": 1,
-      "replies": 0,
-      "created_at": 1794795559,
-      "platform": "channels",
+      "created_at": "1794795559",
       "content_unavailable": false,
-      "parent_comment_id": "15055167528421362003"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15055391899753191741",
+      "parent_comment_id": "",
+      "author": "易跃进-媒体人",
+      "content": "马上十一月十八号了[打脸]，这个时间他应该在美国",
+      "likes": 11,
+      "created_at": "1794742572",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
       "comment_id": "15056546485282151725",
+      "parent_comment_id": "15055391899753191741",
       "author": "辉哥光芒万丈",
       "content": "有说是今年么？",
       "likes": 1,
-      "replies": 0,
-      "created_at": 1794880209,
-      "platform": "channels",
+      "created_at": "1794880209",
       "content_unavailable": false,
-      "parent_comment_id": "15055391899753191741"
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15059133826930055621",
-      "author": "李晓鹏2098",
-      "content": "怎么可能上市",
+      "platform": "channels",
+      "comment_id": "15055123866898995888",
+      "parent_comment_id": "",
+      "author": "CR潮品沙龙工作室",
+      "content": "11月倒计时[Facepalm]还有3天",
+      "likes": 9,
+      "created_at": "1794710620",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055713383784585584",
+      "parent_comment_id": "",
+      "author": "春雨",
+      "content": "11-18敲钟的视频再发一下吧！",
+      "likes": 8,
+      "created_at": "1794780896",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055290731591765123",
+      "parent_comment_id": "",
+      "author": "行者",
+      "content": "还有三天不是要敲钟了嘛",
+      "likes": 8,
+      "created_at": "1794730512",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055458156190244288",
+      "parent_comment_id": "",
+      "author": "老方",
+      "content": "十七号美国飞机能赶上敲钟！",
+      "likes": 7,
+      "created_at": "1794750470",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055433069346494947",
+      "parent_comment_id": "",
+      "author": "相濡以沫9431",
+      "content": "11-18敲钟吗",
+      "likes": 7,
+      "created_at": "1794747480",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055472442780097188",
+      "parent_comment_id": "",
+      "author": "飘然",
+      "content": "台下有人吗？让大家看看",
+      "likes": 6,
+      "created_at": "1794752173",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055311104771754794",
+      "parent_comment_id": "",
+      "author": "栩炀",
+      "content": "快 18号了 还能撑得住吗 心疼你",
+      "likes": 6,
+      "created_at": "1794732940",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055202389923924407",
+      "parent_comment_id": "",
+      "author": "老至蜀道山",
+      "content": "坐等敲钟的视频",
+      "likes": 5,
+      "created_at": "1794719980",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067076699272059863",
+      "parent_comment_id": "",
+      "author": "无争",
+      "content": "象这类人都是那些异想天开，愚蠢的人拿钱喂出来了",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1795188644,
-      "platform": "channels",
+      "created_at": "1796135508",
       "content_unavailable": false,
-      "parent_comment_id": "15055476221961639941"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15066716786916662021",
+      "parent_comment_id": "",
+      "author": "观沧海3645",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1796092604",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "画面语义不明确",
+      "media_description": "画面为男子坐在桌前，字幕“现在开始点名”，评论为空，无明确情感表达"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15059605504849418833",
+      "parent_comment_id": "",
+      "author": "谢文波交个朋友",
+      "content": "[捂脸]",
+      "likes": 0,
+      "created_at": "1795244873",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058741858895731618",
+      "parent_comment_id": "",
+      "author": "潜江邱承刚",
+      "content": "不敲钟了？",
+      "likes": 0,
+      "created_at": "1795141918",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058705962549513229",
+      "parent_comment_id": "",
+      "author": "一帆风顺",
+      "content": "万总，去市场买个钟在路口敲一下。让下伙乐喝乐喝[合十][合十][合十][合十][合十]",
+      "likes": 1,
+      "created_at": "1795137639",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058633872028862874",
+      "parent_comment_id": "",
+      "author": "年青到老不是梦",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1795129045",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058240870560241712",
+      "parent_comment_id": "",
+      "author": "琶音老大爷",
+      "content": "今天19号了",
+      "likes": 0,
+      "created_at": "1795082196",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057451836475771302",
+      "parent_comment_id": "",
+      "author": "王学民",
+      "content": "AoLigei[强]",
+      "likes": 0,
+      "created_at": "1794988135",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057424834818285138",
+      "parent_comment_id": "",
+      "author": "何玲芳",
+      "content": "[强][强][强][爱心][爱心][爱心][福][福][福]",
+      "likes": 0,
+      "created_at": "1794984917",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057424488035653672",
+      "parent_comment_id": "",
+      "author": "华姐沉默是金",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794984875",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057390369988221274",
+      "parent_comment_id": "",
+      "author": "放眼世界",
+      "content": "今天上市了？？？",
+      "likes": 1,
+      "created_at": "1794980808",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057330801111931744",
+      "parent_comment_id": "",
+      "author": "一路向北",
+      "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
+      "likes": 0,
+      "created_at": "1794973707",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057260745676098419",
+      "parent_comment_id": "",
+      "author": "刘尊海",
+      "content": "今天18号了[捂脸][捂脸][捂脸]",
+      "likes": 0,
+      "created_at": "1794965356",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057243877646800996",
+      "parent_comment_id": "",
+      "author": "姣长",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1794963345",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "画面语义不明确",
+      "media_description": "视频展示幼儿在推车中转头眨眼，画面文字为“切”，评论为空，无明确讽刺或祝福语境。"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056989019714887071",
+      "parent_comment_id": "",
+      "author": "董董6446",
+      "content": "今天中国时间18日",
+      "likes": 0,
+      "created_at": "1794932963",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056709373591686126",
+      "parent_comment_id": "",
+      "author": "A终是过客4977",
+      "content": "那活着有什么意思",
+      "likes": 0,
+      "created_at": "1794899627",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056636678296178005",
+      "parent_comment_id": "",
+      "author": "尹连强",
+      "content": "万董事长威武雄壮[强][强][强]",
+      "likes": 0,
+      "created_at": "1794890961",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056556792940595611",
+      "parent_comment_id": "",
+      "author": "Sube524",
+      "content": "[同款音乐的视频]",
+      "likes": 0,
+      "created_at": "1794881438",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056528482235193370",
+      "parent_comment_id": "",
+      "author": "李文军",
+      "content": "今天17号了，期待明天敲钟",
+      "likes": 1,
+      "created_at": "1794878063",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056312875089529586",
+      "parent_comment_id": "",
+      "author": "李东英",
+      "content": "[强][强][强][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1794852361",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056070491934955596",
+      "parent_comment_id": "",
+      "author": "福音4573",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 0,
+      "created_at": "1794823466",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056021263670446103",
+      "parent_comment_id": "",
+      "author": "八方聚财1629",
+      "content": "怎么样加入你们的队伍呢？",
+      "likes": 0,
+      "created_at": "1794817598",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055889941550865998",
+      "parent_comment_id": "",
+      "author": "凤一样的男",
+      "content": "还哈佛大学博士后[捂脸][捂脸][捂脸][捂脸]",
+      "likes": 0,
+      "created_at": "1794801943",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055830103449017233",
+      "parent_comment_id": "",
+      "author": "于荣珍",
+      "content": "[强][强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794794810",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055821971142154739",
+      "parent_comment_id": "",
+      "author": "年轻人",
+      "content": "有跟我一样的吗，经常能刷到他，但是不知道他干嘛的[破涕为笑]",
+      "likes": 0,
+      "created_at": "1794793840",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055811914572635540",
+      "parent_comment_id": "",
+      "author": "幸福",
+      "content": "[强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794792641",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055804359985273731",
+      "parent_comment_id": "",
+      "author": "一路向北",
+      "content": "18号敲钟",
+      "likes": 2,
+      "created_at": "1794791741",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055793031940475431",
+      "parent_comment_id": "",
+      "author": "大鹏展翅5338",
+      "content": "牛逼哄哄的",
+      "likes": 2,
+      "created_at": "1794790390",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055774935080438237",
+      "parent_comment_id": "",
+      "author": "敢拼才有未来8086",
+      "content": "万董每天奔赴一线市场，老天不会辜负有心人，大家要多鼓励说好的一定会来好的，看到万做事这么辛苦大家难到都没看到吗[强][强][强][爱心][爱心][爱心][合十][合十][合十]",
+      "likes": 0,
+      "created_at": "1794788233",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055631705252109032",
+      "parent_comment_id": "",
+      "author": "湘玲7366",
+      "content": "后天就18号了",
+      "likes": 4,
+      "created_at": "1794771159",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055530239194307841",
+      "parent_comment_id": "",
+      "author": "红旗飘飘",
+      "content": "快去了",
+      "likes": 2,
+      "created_at": "1794759063",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055529473634934151",
+      "parent_comment_id": "",
+      "author": "胡新红",
+      "content": "万董：睿智的行动，引领伙伴们走进了大健康的光明路程。感恩遇见！！[强][强][强][合十][合十][合十][爱心][爱心][爱心]",
+      "likes": 2,
+      "created_at": "1794758972",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055492013607033339",
+      "parent_comment_id": "",
+      "author": "合发全球家精选",
+      "content": "跟着这样的万董真是三生有幸，加油，我相信我自己的选择",
+      "likes": 0,
+      "created_at": "1794754506",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 2
+    },
+    {
+      "platform": "channels",
       "comment_id": "15062627951688162004",
+      "parent_comment_id": "15055492013607033339",
       "author": "时间会飞...",
       "content": "恭喜你即将暴富了！",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1795605176,
-      "platform": "channels",
+      "created_at": "1795605176",
       "content_unavailable": false,
-      "parent_comment_id": "15055492013607033339"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
       "comment_id": "15063739595275180533",
+      "parent_comment_id": "15055492013607033339",
       "author": "合发全球家精选",
       "content": "必须的",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1795737695,
-      "platform": "channels",
+      "created_at": "1795737695",
       "content_unavailable": false,
-      "parent_comment_id": "15055492013607033339"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15055476221961639941",
+      "parent_comment_id": "",
+      "author": "广州律师吴培雄",
+      "content": "到底上市没有？",
+      "likes": 2,
+      "created_at": "1794752624",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15059133826930055621",
+      "parent_comment_id": "15055476221961639941",
+      "author": "李晓鹏2098",
+      "content": "怎么可能上市",
+      "likes": 0,
+      "created_at": "1795188644",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055472018602854534",
+      "parent_comment_id": "",
+      "author": "C&M5483",
+      "content": "哈佛大学博士后？[捂脸][捂脸][捂脸]",
+      "likes": 1,
+      "created_at": "1794752123",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055468212537526800",
+      "parent_comment_id": "",
+      "author": "盗龄医生万炁堂南澳总店",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794751669",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055467040676846333",
+      "parent_comment_id": "",
+      "author": "张建忠",
+      "content": "万董辛苦了！",
+      "likes": 0,
+      "created_at": "1794751529",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055387587764557917",
+      "parent_comment_id": "",
+      "author": "山峰",
+      "content": "什么产生？？？",
+      "likes": 1,
+      "created_at": "1794742058",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055384724140657024",
+      "parent_comment_id": "",
+      "author": "飞天侠",
+      "content": "18号在哪个交易所敲钟？",
+      "likes": 1,
+      "created_at": "1794741716",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055381928933329835",
+      "parent_comment_id": "",
+      "author": "漫度朝夕¹⁹⁸⁵",
+      "content": "这董事长真高调啊，总刷到他[发呆][发呆][发呆][发呆]",
+      "likes": 0,
+      "created_at": "1794741383",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055380119652342126",
+      "parent_comment_id": "",
+      "author": "李",
+      "content": "万总辛苦了[合十][合十][合十]",
+      "likes": 1,
+      "created_at": "1794741167",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055362406982291028",
+      "parent_comment_id": "",
+      "author": "文武",
+      "content": "上市了吗？",
+      "likes": 1,
+      "created_at": "1794739056",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055341679657950020",
+      "parent_comment_id": "",
+      "author": "蒋",
+      "content": "18号还能不能敲",
+      "likes": 4,
+      "created_at": "1794736585",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055323511504575986",
+      "parent_comment_id": "",
+      "author": "万炁堂四川",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794734419",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055272258815859635",
+      "parent_comment_id": "",
+      "author": "黄爱子1...",
+      "content": "万董加油！[强][强] 我们想信您[爱心]",
+      "likes": 1,
+      "created_at": "1794728309",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055270616892775008",
+      "parent_comment_id": "",
+      "author": "姑苏叶哥",
+      "content": "唉",
+      "likes": 3,
+      "created_at": "1794728114",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055264215261383513",
+      "parent_comment_id": "",
+      "author": "朵儿爸爸4847",
+      "content": "哈哈哈",
+      "likes": 0,
+      "created_at": "1794727351",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055260056864104036",
+      "parent_comment_id": "",
+      "author": "胥荣增",
+      "content": "万总辛苦了[强][强][强]",
+      "likes": 0,
+      "created_at": "1794726855",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055246540318972140",
+      "parent_comment_id": "",
+      "author": "朵拉",
+      "content": "[庆祝][庆祝][动画表情]",
+      "likes": 0,
+      "created_at": "1794725244",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0,
+      "media_status": "analyzed",
+      "media_reason": "动态表情或图片待补取",
+      "media_description": "评论用庆祝表情回应视频中展示的忙碌日常，表达鼓励与积极情绪。",
+      "visual_sentiment": "positive",
+      "analysis_content": "[庆祝][庆祝][动画表情]；图片或表情描述：评论用庆祝表情回应视频中展示的忙碌日常，表达鼓励与积极情绪。"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055230725669723287",
+      "parent_comment_id": "",
+      "author": "老黑",
+      "content": "崔培军的接班人[合十]",
+      "likes": 1,
+      "created_at": "1794723358",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055229778055273836",
+      "parent_comment_id": "",
+      "author": "一小杯酒",
+      "content": "万哥！加油！[强][强]力挺万哥！",
+      "likes": 3,
+      "created_at": "1794723245",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055227230298971059",
+      "parent_comment_id": "",
+      "author": "颜小平",
+      "content": "万董辛苦了[爱心]",
+      "likes": 0,
+      "created_at": "1794722942",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055216024627910946",
+      "parent_comment_id": "",
+      "author": "孤鹰",
+      "content": "相信可总，[强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794721606",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
       "comment_id": "15055219086483589136",
+      "parent_comment_id": "15055216024627910946",
       "author": "薇姐（沈阳丰赢商贸）",
       "content": "可总是谁？",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794721971,
-      "platform": "channels",
+      "created_at": "1794721971",
       "content_unavailable": false,
-      "parent_comment_id": "15055216024627910946"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15055215398670637443",
+      "parent_comment_id": "",
+      "author": "干姐",
+      "content": "还有三天主播[强][强][强]",
+      "likes": 1,
+      "created_at": "1794721531",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055205853630237831",
+      "parent_comment_id": "",
+      "author": "雷素群15276186489",
+      "content": "飞机去美国小菜一碟吧",
+      "likes": 0,
+      "created_at": "1794720393",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055202388423018829",
+      "parent_comment_id": "",
+      "author": "诠释幸福",
+      "content": "成功的路上并不拥挤，吃着不同的饭，干着不同的事万总必须成功[强][强][强][强][强][强]",
+      "likes": 1,
+      "created_at": "1794719980",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055197948713241430",
+      "parent_comment_id": "",
+      "author": "单行道[咖啡]",
+      "content": "[强][强][强]",
+      "likes": 1,
+      "created_at": "1794719451",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055195441640704549",
+      "parent_comment_id": "",
+      "author": "风凌",
+      "content": "公司就董事长一人吗，什么都要做，",
+      "likes": 2,
+      "created_at": "1794719152",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055194735921011318",
+      "parent_comment_id": "",
+      "author": "巨口深渊",
+      "content": "还有3天敲钟了，怎么没动静啦[呲牙][呲牙][呲牙]",
+      "likes": 5,
+      "created_at": "1794719068",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055169347787823978",
+      "parent_comment_id": "",
+      "author": "黄堇贻",
+      "content": "[强][强][强][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1794716042",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055106607252770420",
+      "parent_comment_id": "",
+      "author": "刘光娟",
+      "content": "[强][强][强][强][强][强][合十][合十][合十][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 1,
+      "created_at": "1794708562",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055084777980107395",
+      "parent_comment_id": "",
+      "author": "卫海测控短剧",
+      "content": "[强]",
+      "likes": 2,
+      "created_at": "1794705960",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055078426335643663",
+      "parent_comment_id": "",
+      "author": "袁袁",
+      "content": "辛苦了，董事长。[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794705203",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055073916725697886",
+      "parent_comment_id": "",
+      "author": "曾祥滔4581",
+      "content": "[强][强][强]",
+      "likes": 1,
+      "created_at": "1794704665",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055070990544018887",
+      "parent_comment_id": "",
+      "author": "知心二姐",
+      "content": "[强][强][强]",
+      "likes": 3,
+      "created_at": "1794704316",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15066210296712994156",
+      "parent_comment_id": "",
+      "author": "隔壁老王",
+      "content": "许家印的派头。",
+      "likes": 0,
+      "created_at": "1796032225",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055284478029072700",
+      "parent_comment_id": "",
+      "author": "此号停用",
+      "content": "你怎么证明台下有人？",
+      "likes": 23,
+      "created_at": "1794729766",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
       "comment_id": "15055806467029606010",
+      "parent_comment_id": "15055284478029072700",
       "author": "Sean",
       "content": "同问[Facepalm]",
       "likes": 2,
-      "replies": 0,
-      "created_at": 1794791992,
-      "platform": "channels",
+      "created_at": "1794791992",
       "content_unavailable": false,
-      "parent_comment_id": "15055284478029072700"
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15055245296494385436",
+      "parent_comment_id": "",
+      "author": "AAAAA00000高新创新",
+      "content": "吹牛不收税[捂脸][捂脸]",
+      "likes": 5,
+      "created_at": "1794725095",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
   "primary_count": 83,
-  "reply_count": 7,
-  "reply_pages": 1,
-  "source": "tikhub",
+  "reply_count": 8,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论主要围绕万总承诺的11月18日敲钟上市事件，大量评论为质疑、催促和嘲讽，负面情绪突出；部分评论表达支持和鼓励，也有少量普通提问和含义不明。分类计数显示负面评论37条、正面评论32条、中性评论19条。",
+    "overall": "本批评论主要围绕万总承诺的11月18日敲钟上市事件，整体情绪偏负面，负面评论46条，表现为质疑、催促、嘲讽和失望；正面评论31条，以鼓励和支持为主；中性评论12条，多为提问或含义不明。",
     "negatives": [
       {
         "number": 1,
-        "reason": "催促敲钟，暗示未兑现承诺"
+        "reason": "催促敲钟，含嘲讽意味"
       },
       {
         "number": 3,
-        "reason": "嘲讽哈佛博士后身份"
+        "reason": "对哈佛博士后头衔的嘲讽"
       },
       {
-        "number": 5,
+        "number": 4,
         "reason": "质疑敲钟承诺，催促"
       },
       {
-        "number": 6,
-        "reason": "质疑能否撑住，带嘲讽"
+        "number": 5,
+        "reason": "催促敲钟，含嘲讽"
       },
       {
         "number": 7,
-        "reason": "嘲讽飞机赶敲钟"
+        "reason": "嘲讽敲钟，表达愤怒"
       },
       {
         "number": 9,
-        "reason": "愤怒表情，质疑敲钟"
-      },
-      {
-        "number": 10,
-        "reason": "嘲讽没动静"
+        "reason": "嘲讽敲钟时间，暗示人在美国"
       },
       {
         "number": 11,
-        "reason": "催促出发敲钟"
+        "reason": "倒计时催促，含嘲讽"
       },
       {
         "number": 12,
-        "reason": "打脸表情，暗示未在美国"
+        "reason": "要求再发敲钟视频，含质疑"
       },
       {
         "number": 13,
-        "reason": "要求重发敲钟视频，质疑"
+        "reason": "催促敲钟，含质疑"
+      },
+      {
+        "number": 14,
+        "reason": "嘲讽赶飞机敲钟"
       },
       {
         "number": 15,
@@ -985,108 +1169,144 @@
       },
       {
         "number": 17,
-        "reason": "倒计时加表情，嘲讽"
+        "reason": "嘲讽撑不住，假心疼"
       },
       {
         "number": 18,
-        "reason": "嘲讽建议买钟敲"
+        "reason": "坐等敲钟视频，含嘲讽"
+      },
+      {
+        "number": 19,
+        "reason": "贬损投资者愚蠢"
+      },
+      {
+        "number": 22,
+        "reason": "质疑不敲钟了"
       },
       {
         "number": 23,
-        "reason": "嘲讽牛逼哄哄"
-      },
-      {
-        "number": 24,
-        "reason": "质疑能否敲钟"
+        "reason": "嘲讽建议买钟敲"
       },
       {
         "number": 25,
-        "reason": "叹气表达失望"
+        "reason": "强调日期，暗示未敲钟"
       },
       {
-        "number": 26,
-        "reason": "质疑上市"
+        "number": 29,
+        "reason": "质疑是否上市"
       },
       {
-        "number": 31,
-        "reason": "嘲讽哈佛博士后"
-      },
-      {
-        "number": 34,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 35,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 43,
+        "number": 30,
         "reason": "嘲讽敲钟上市"
       },
       {
+        "number": 31,
+        "reason": "强调日期，暗示未敲钟"
+      },
+      {
+        "number": 33,
+        "reason": "强调日期，暗示未敲钟"
+      },
+      {
+        "number": 34,
+        "reason": "贬损性言论"
+      },
+      {
+        "number": 37,
+        "reason": "期待敲钟，含嘲讽"
+      },
+      {
+        "number": 41,
+        "reason": "嘲讽哈佛博士后头衔"
+      },
+      {
+        "number": 45,
+        "reason": "提及敲钟，含质疑"
+      },
+      {
+        "number": 46,
+        "reason": "嘲讽牛逼哄哄"
+      },
+      {
+        "number": 48,
+        "reason": "强调日期，暗示未敲钟"
+      },
+      {
+        "number": 49,
+        "reason": "催促去敲钟"
+      },
+      {
+        "number": 52,
+        "reason": "嘲讽即将暴富"
+      },
+      {
+        "number": 54,
+        "reason": "质疑是否上市"
+      },
+      {
         "number": 55,
-        "reason": "嘲讽活着没意思"
+        "reason": "质疑不可能上市"
       },
       {
-        "number": 59,
-        "reason": "质疑不敲钟"
-      },
-      {
-        "number": 60,
+        "number": 56,
         "reason": "嘲讽哈佛博士后"
       },
       {
-        "number": 62,
-        "reason": "暗示敲钟未发生"
+        "number": 60,
+        "reason": "质疑敲钟交易所"
+      },
+      {
+        "number": 61,
+        "reason": "嘲讽董事长高调"
       },
       {
         "number": 63,
-        "reason": "捂脸表情，嘲讽"
+        "reason": "质疑是否上市"
+      },
+      {
+        "number": 64,
+        "reason": "质疑能否敲钟"
+      },
+      {
+        "number": 67,
+        "reason": "叹气，表达失望"
       },
       {
         "number": 76,
-        "reason": "贬损愚蠢"
+        "reason": "提及三天，含催促嘲讽"
       },
       {
-        "number": 78,
-        "reason": "嘲讽高调"
+        "number": 77,
+        "reason": "嘲讽去美国容易"
       },
       {
-        "number": 79,
-        "reason": "质疑公司只有董事长"
+        "number": 80,
+        "reason": "质疑公司只有董事长一人"
       },
       {
         "number": 81,
-        "reason": "嘲讽像许家印"
+        "reason": "催促敲钟，含嘲讽"
       },
       {
-        "number": 82,
+        "number": 88,
+        "reason": "类比许家印，贬损"
+      },
+      {
+        "number": 89,
         "reason": "质疑台下有人"
       },
       {
-        "number": 83,
+        "number": 90,
+        "reason": "同问质疑台下有人"
+      },
+      {
+        "number": 91,
         "reason": "嘲讽吹牛"
-      },
-      {
-        "number": 84,
-        "reason": "嘲笑质疑敲钟的评论"
-      },
-      {
-        "number": 85,
-        "reason": "反问嘲讽"
-      },
-      {
-        "number": 86,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 87,
-        "reason": "嘲讽即将暴富"
       }
     ],
-    "positive_count": 32,
-    "neutral_count": 19,
-    "analyzed_count": 88,
+    "positive_count": 31,
+    "neutral_count": 12,
+    "analyzed_count": 89,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
