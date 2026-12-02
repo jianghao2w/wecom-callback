@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15002073477082122779",
-  "started_at": 1796193366,
-  "completed_at": 1796193400,
+  "started_at": 1796199397,
+  "completed_at": 1796199416,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -27,18 +27,6 @@
       "content": "[强][强][强]",
       "likes": 4,
       "created_at": "1788409484",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15063913175382694553",
-      "parent_comment_id": "",
-      "author": "CR潮品沙龙工作室",
-      "content": "11月18敲钟了[Facepalm]",
-      "likes": 0,
-      "created_at": "1795758387",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -99,90 +87,6 @@
       "content": "万董事长你辛苦啦注意安全[强][强][强][强][强][合十][合十][合十][合十][合十][爱心][爱心][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1795152113",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058806806534162469",
-      "parent_comment_id": "",
-      "author": "天狼",
-      "content": "合发的盆友们，你们选对了吗？[捂脸]",
-      "likes": 0,
-      "created_at": "1795149660",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058261348207889497",
-      "parent_comment_id": "",
-      "author": "德",
-      "content": "钟敲响了没有？",
-      "likes": 0,
-      "created_at": "1795084637",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058082401306745089",
-      "parent_comment_id": "",
-      "author": "好心情",
-      "content": "上市了吗",
-      "likes": 0,
-      "created_at": "1795063305",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058060174667487317",
-      "parent_comment_id": "",
-      "author": "金鑫507",
-      "content": "我就选择了不知道啥时候能够让我见到效宜",
-      "likes": 0,
-      "created_at": "1795060655",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057577218280983476",
-      "parent_comment_id": "",
-      "author": "老张9977",
-      "content": "18号敲钟了吗",
-      "likes": 0,
-      "created_at": "1795003082",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057520603195645152",
-      "parent_comment_id": "",
-      "author": "林心",
-      "content": "好消息！好消息！好消息在哪里？今天十八号！在等好消息！[合十][合十][合十][爱心][爱心][爱心]",
-      "likes": 2,
-      "created_at": "1794996333",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057413484421322994",
-      "parent_comment_id": "",
-      "author": "小芳",
-      "content": "不是今天去美国去上市了吗",
-      "likes": 1,
-      "created_at": "1794983563",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -472,18 +376,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15016242811631770306",
-      "parent_comment_id": "",
-      "author": "美香",
-      "content": "我们十年前选你，不知道是否选对了万懂！",
-      "likes": 2,
-      "created_at": "1790075637",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15015124173967726812",
       "parent_comment_id": "",
       "author": "紫枫[emoji]",
@@ -529,18 +421,6 @@
       "content": "选择大于努力[强][强][强]",
       "likes": 0,
       "created_at": "1788680886",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004359183583288204",
-      "parent_comment_id": "",
-      "author": "无纺布徐",
-      "content": "健身不等于长寿，活到130岁？儿女孙子都没了活着干啥？[呲牙]",
-      "likes": 0,
-      "created_at": "1788658998",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -858,58 +738,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 69,
+  "primary_count": 59,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，多数用点赞、合十、爱心等表情表达支持鼓励；少数评论追问敲钟、上市进展或质疑选择是否正确，带有质疑、催促和失望情绪，判为负面。计数：正面50条、中性8条、负面10条。",
-    "negatives": [
-      {
-        "number": 3,
-        "reason": "以捂脸表情提及敲钟，含质疑嘲讽意味"
-      },
-      {
-        "number": 9,
-        "reason": "以捂脸反问是否选对，含质疑嘲讽"
-      },
-      {
-        "number": 10,
-        "reason": "追问敲钟是否兑现，质疑进展"
-      },
-      {
-        "number": 11,
-        "reason": "追问是否上市，质疑承诺"
-      },
-      {
-        "number": 12,
-        "reason": "表达选择后迟迟未见效的失望"
-      },
-      {
-        "number": 13,
-        "reason": "追问18号敲钟，质疑进展"
-      },
-      {
-        "number": 14,
-        "reason": "反复催问好消息，含催促失望"
-      },
-      {
-        "number": 15,
-        "reason": "质疑去美国上市的说法"
-      },
-      {
-        "number": 39,
-        "reason": "质疑十年前的选择是否正确"
-      },
-      {
-        "number": 44,
-        "reason": "以呲牙表情嘲讽长寿说法"
-      }
-    ],
-    "positive_count": 50,
-    "neutral_count": 8,
-    "analyzed_count": 68,
+    "overall": "本批评论整体情绪积极，以点赞、合十、爱心等表情及赞美董事长、认同“选择大于努力”的正面内容为主，共52条正面评论；另有6条为普通提问或含义不明的中性评论，无负面评论。",
+    "negatives": [],
+    "positive_count": 52,
+    "neutral_count": 6,
+    "analyzed_count": 58,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
