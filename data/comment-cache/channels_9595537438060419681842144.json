@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9595537438060419681842144",
-  "started_at": 1796216880,
-  "completed_at": 1796216911,
+  "started_at": 1796220540,
+  "completed_at": 1796220560,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -13,7 +13,7 @@
       "parent_comment_id": "",
       "author": "艮古万象",
       "content": "发税票让大家核查一下",
-      "likes": 19,
+      "likes": 20,
       "created_at": "1796200588",
       "content_unavailable": false,
       "media_only": false,
@@ -25,7 +25,7 @@
       "parent_comment_id": "",
       "author": "站直了别趴下6990",
       "content": "三个亿，失忆，回忆，记忆！",
-      "likes": 5,
+      "likes": 7,
       "created_at": "1796215040",
       "content_unavailable": false,
       "media_only": false,
@@ -39,18 +39,6 @@
       "content": "周全勇",
       "likes": 5,
       "created_at": "1796192807",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067730605585336601",
-      "parent_comment_id": "",
-      "author": "十队-曾建辉",
-      "content": "上市了没有",
-      "likes": 4,
-      "created_at": "1796213460",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -108,6 +96,66 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15067789463044491780",
+      "parent_comment_id": "",
+      "author": "盗龄医生万炁堂南澳总店",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796220476",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067786875305200943",
+      "parent_comment_id": "",
+      "author": "吕君",
+      "content": "哈哈",
+      "likes": 0,
+      "created_at": "1796220168",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067769921010731440",
+      "parent_comment_id": "",
+      "author": "坚持坚持再坚持",
+      "content": "如果是上亿也有我的上万元投资呢",
+      "likes": 1,
+      "created_at": "1796218147",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067767553363679261",
+      "parent_comment_id": "",
+      "author": "樂",
+      "content": "旁边的人都交钱入会了吗",
+      "likes": 0,
+      "created_at": "1796217865",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067761921733041017",
+      "parent_comment_id": "",
+      "author": "咖啡",
+      "content": "看着这群人，突然我不骂人了[捂脸][捂脸][捂脸]",
+      "likes": 0,
+      "created_at": "1796217193",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15067756283625081415",
       "parent_comment_id": "",
       "author": "鲤鱼跳龙门",
@@ -136,7 +184,7 @@
       "parent_comment_id": "",
       "author": "阿文",
       "content": "[捂脸][动画表情]",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1796214270",
       "content_unavailable": false,
       "media_only": false,
@@ -390,12 +438,24 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067739907814919336",
+      "comment_id": "15067779144444287047",
       "parent_comment_id": "",
-      "author": "坤哥哥2912",
-      "content": "走路外八字，专克韭菜[捂脸]",
+      "author": "A协立数控(协力)-刘宁3913",
+      "content": "都55岁，才上亿身价就这么大逼格[呲牙][呲牙][呲牙]",
       "likes": 0,
-      "created_at": "1796214569",
+      "created_at": "1796219246",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067765047615495556",
+      "parent_comment_id": "",
+      "author": "好运连连",
+      "content": "韭菜们心甘情愿的",
+      "likes": 0,
+      "created_at": "1796217566",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -416,26 +476,26 @@
       "media_description": "画面为多人室内行走，无文字与评论，文案讲述草根奋斗故事，无讽刺或负面表达。"
     }
   ],
-  "primary_count": 32,
+  "primary_count": 37,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量点赞和感恩表达；少数负面评论涉及质疑上市进展和嘲讽；中性评论多为普通提问或含义不明。分类计数：正面17条，中性9条，负面2条。",
+    "overall": "本批评论整体以正面支持为主，包含大量点赞和感恩表达；少数负面评论涉及嘲讽和贬损；中性评论多为普通提问或含义不明。分类计数：正面18条、中性13条、负面2条。",
     "negatives": [
       {
-        "number": 4,
-        "reason": "质疑上市进展，隐含催促和失望"
+        "number": 35,
+        "reason": "嘲讽身价和逼格，含贬损"
       },
       {
-        "number": 31,
-        "reason": "嘲讽“专克韭菜”，贬损意味明显"
+        "number": 36,
+        "reason": "讽刺投资者为韭菜，含贬损"
       }
     ],
-    "positive_count": 17,
-    "neutral_count": 9,
-    "analyzed_count": 28,
+    "positive_count": 18,
+    "neutral_count": 13,
+    "analyzed_count": 33,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
