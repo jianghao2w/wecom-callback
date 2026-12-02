@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15050939675710130699",
+  "started_at": 1796176071,
+  "completed_at": 1796176090,
+  "pages": 3,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15051180240521725994",
@@ -11,9 +15,7 @@
       "replies": 0,
       "created_at": 1794240503,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15057332262525934432",
@@ -23,9 +25,7 @@
       "replies": 0,
       "created_at": 1794973881,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051259448818273849",
@@ -35,21 +35,7 @@
       "replies": 3,
       "created_at": 1794249945,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15051457788973025827",
-          "author": "万董健身日记",
-          "content": "还是得控制饮食 没有三高是最好的/:strong",
-          "likes": 0,
-          "replies": 0,
-          "created_at": 1794273589,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15051259448818273849"
-        }
-      ],
-      "_fetch_replies": true
+      "content_unavailable": false
     },
     {
       "comment_id": "15051184362111835734",
@@ -59,21 +45,7 @@
       "replies": 1,
       "created_at": 1794240994,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15051463127746944276",
-          "author": "青松",
-          "content": "你这话对的[强]反之亦然，陪酒都没有机会[捂脸]",
-          "likes": 1,
-          "replies": 0,
-          "created_at": 1794274226,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15051184362111835734"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051321254991633379",
@@ -83,21 +55,7 @@
       "replies": 2,
       "created_at": 1794257313,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15051458097095707162",
-          "author": "万董健身日记",
-          "content": "还是有的",
-          "likes": 0,
-          "replies": 0,
-          "created_at": 1794273626,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15051321254991633379"
-        }
-      ],
-      "_fetch_replies": true
+      "content_unavailable": false
     },
     {
       "comment_id": "15050980302744132970",
@@ -107,9 +65,7 @@
       "replies": 0,
       "created_at": 1794216668,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051066680549772599",
@@ -119,9 +75,7 @@
       "replies": 0,
       "created_at": 1794226965,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051220866065046420",
@@ -131,9 +85,7 @@
       "replies": 0,
       "created_at": 1794245346,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051512074910439885",
@@ -143,9 +95,7 @@
       "replies": 0,
       "created_at": 1794280061,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051477781011766664",
@@ -155,9 +105,7 @@
       "replies": 0,
       "created_at": 1794275972,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056305682908843246",
@@ -171,9 +119,7 @@
       "media_only": true,
       "media_status": "unavailable",
       "media_description": "男子抬手遮眼露齿，画面无文字，评论为空，无法判断态度",
-      "media_reason": "画面语义不明确",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "media_reason": "画面语义不明确"
     },
     {
       "comment_id": "15051441306366844225",
@@ -183,9 +129,7 @@
       "replies": 0,
       "created_at": 1794271624,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051482283532945638",
@@ -195,9 +139,7 @@
       "replies": 0,
       "created_at": 1794276509,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051409595637369594",
@@ -207,9 +149,7 @@
       "replies": 0,
       "created_at": 1794267844,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051606312741571028",
@@ -219,9 +159,7 @@
       "replies": 0,
       "created_at": 1794291295,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051407755094788168",
@@ -231,9 +169,7 @@
       "replies": 0,
       "created_at": 1794267625,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051396664394975497",
@@ -243,9 +179,7 @@
       "replies": 0,
       "created_at": 1794266303,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051380010708438113",
@@ -255,9 +189,7 @@
       "replies": 0,
       "created_at": 1794264317,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051273321950747511",
@@ -267,9 +199,7 @@
       "replies": 0,
       "created_at": 1794251599,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051281479178001667",
@@ -279,9 +209,7 @@
       "replies": 0,
       "created_at": 1794252571,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051270167897972343",
@@ -291,9 +219,7 @@
       "replies": 1,
       "created_at": 1794251223,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": true
+      "content_unavailable": false
     },
     {
       "comment_id": "15051228812447910990",
@@ -303,9 +229,7 @@
       "replies": 0,
       "created_at": 1794246293,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051150699725855234",
@@ -315,9 +239,7 @@
       "replies": 0,
       "created_at": 1794236981,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051013053947714442",
@@ -327,9 +249,7 @@
       "replies": 0,
       "created_at": 1794220573,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15050981392973564663",
@@ -339,9 +259,7 @@
       "replies": 0,
       "created_at": 1794216798,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051470193456647059",
@@ -351,9 +269,7 @@
       "replies": 0,
       "created_at": 1794275068,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051134223669725725",
@@ -363,9 +279,7 @@
       "replies": 0,
       "created_at": 1794235017,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051191630500600614",
@@ -375,9 +289,7 @@
       "replies": 0,
       "created_at": 1794241861,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051211649533676547",
@@ -387,9 +299,7 @@
       "replies": 0,
       "created_at": 1794244247,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051215131149405076",
@@ -399,9 +309,7 @@
       "replies": 0,
       "created_at": 1794244662,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051466279318259982",
@@ -411,9 +319,7 @@
       "replies": 0,
       "created_at": 1794274601,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051449557964032438",
@@ -423,9 +329,7 @@
       "replies": 0,
       "created_at": 1794272608,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15051265982239742729",
@@ -435,14 +339,193 @@
       "replies": 0,
       "created_at": 1794250724,
       "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15051199583259068714",
+      "author": "刘俊郎！",
+      "content": "每个菜都有筷子[强][强]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794242809,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15051457788973025827",
+      "author": "万董健身日记",
+      "content": "还是得控制饮食 没有三高是最好的/:strong",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794273589,
+      "platform": "channels",
       "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "parent_comment_id": "15051259448818273849"
+    },
+    {
+      "comment_id": "15051553058660617784",
+      "author": "胥光天",
+      "content": "我爷爷从不健身，一天天吃肥肉，今年已经97了[捂脸][捂脸]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794284946,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051259448818273849"
+    },
+    {
+      "comment_id": "15051451994695404005",
+      "author": "秃成一个奔儿头",
+      "content": "呵呵",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794272898,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051259448818273849"
+    },
+    {
+      "comment_id": "15051463127746944276",
+      "author": "青松",
+      "content": "你这话对的[强]反之亦然，陪酒都没有机会[捂脸]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794274226,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051184362111835734"
+    },
+    {
+      "comment_id": "15051458097095707162",
+      "author": "万董健身日记",
+      "content": "还是有的",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794273626,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051321254991633379"
+    },
+    {
+      "comment_id": "15051501968024012886",
+      "author": "一",
+      "content": "我们村几个百岁左右老人，都抽烟，也不做体检，也不健身，家常便饭，就是长寿了，有专家们解释一下吗？",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794278856,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051321254991633379"
+    },
+    {
+      "comment_id": "15051512655779076244",
+      "author": "乓，旁，庞，胖。",
+      "content": "怕嘎[捂脸][捂脸][捂脸]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794280130,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15051270167897972343"
     }
   ],
-  "pages": 2,
-  "cursor": 0,
-  "last_buffer": "CpkDCP///////////wEYqpC0tfKVovDQARjgtoynpv2Y+9ABGLmcuKiUl7Tw0AEY1rzcxOyNo/DQARjjt8Cg+p3C8NABGOq63JP42vTv0AEYt5qMx+6siPDQARiUt4SuoLSr8NABGM2zqOzFz+3w0AEYiLuQj7vp5fDQARjumeib88ev+dABGMG6jL30w93w0AEY5pHEqMDs5vDQARj6lfzmgKnW8NABGNST9I+dhoPx0AEYyJDwn7jz1fDQARiJkoyW1LDT8NABGOGYxK38y8/w0AEY97bA4fWqt/DQARiDusjmqZi58NABGPe8+P+Pz7bw0AEYzpjU+MKbrfDQARiCtKCwkrqb8NABGIq3yPKPlPzv0AEY95XQydX69O/QARiTl/Si0Yzk8NABGJ2UvKTQ2pfw0AEYprbIsrHhpPDQARiDmLSNgqip8NABGJSXlJGsjarw0AEYjpKk/Nua4/DQARi2k6CJiLTf8NABGIm2yJqn1bXw0AEY4LaMp6b9mPvQARjumeib88ev+dABMAE4////////////AQ==",
-  "source_version": 3,
-  "updated_at": 1796176079
+  "primary_count": 34,
+  "reply_count": 7,
+  "reply_pages": 3,
+  "source": "tikhub",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论情绪多样，整体以负面为主（19条），中性次之（12条），正面较少（9条）。内容涉及对老板自律的赞美和支持，也有对有钱人、上市敲钟、健身长寿等话题的质疑、嘲讽和贬损，部分评论含义不明。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "贬损他人，暗示看不起人"
+      },
+      {
+        "number": 2,
+        "reason": "嘲讽上市敲钟，语气戏谑"
+      },
+      {
+        "number": 3,
+        "reason": "否定健身价值，含贬损意味"
+      },
+      {
+        "number": 5,
+        "reason": "否定锻炼和控制饮食的作用，含质疑"
+      },
+      {
+        "number": 10,
+        "reason": "嘲讽上市，语气戏谑"
+      },
+      {
+        "number": 13,
+        "reason": "贬损有钱人怕死"
+      },
+      {
+        "number": 14,
+        "reason": "贬损有钱人怕死"
+      },
+      {
+        "number": 15,
+        "reason": "暗示怕下毒，含贬损"
+      },
+      {
+        "number": 17,
+        "reason": "催促敲钟，质疑进展"
+      },
+      {
+        "number": 18,
+        "reason": "暗指对方不低调，含贬损"
+      },
+      {
+        "number": 20,
+        "reason": "嘲讽语气，贬损对方"
+      },
+      {
+        "number": 22,
+        "reason": "嘲讽健身长寿说法"
+      },
+      {
+        "number": 23,
+        "reason": "质疑必要性，含贬损"
+      },
+      {
+        "number": 25,
+        "reason": "抱怨做人辛苦，含负面情绪"
+      },
+      {
+        "number": 26,
+        "reason": "质疑真实性，含贬损"
+      },
+      {
+        "number": 28,
+        "reason": "嘲讽有钱人小心翼翼"
+      },
+      {
+        "number": 32,
+        "reason": "质疑并嘲讽对有钱人的想象"
+      },
+      {
+        "number": 37,
+        "reason": "呵呵含嘲讽意味"
+      },
+      {
+        "number": 41,
+        "reason": "嘲讽怕死"
+      }
+    ],
+    "positive_count": 9,
+    "neutral_count": 12,
+    "analyzed_count": 40,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 1
+  },
+  "video": {
+    "description": "身价上亿的董事长，出差饭局应酬不碰酒杯，只吃自带的减脂餐！！！#万全通 #新健康运动 #健康运动",
+    "create_time": 1794211825,
+    "account_name": "万董健身日记"
+  }
 }
