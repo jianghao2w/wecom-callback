@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15036384775673022969",
-  "started_at": 1796192133,
-  "completed_at": 1796192136,
+  "started_at": 1796197596,
+  "completed_at": 1796197615,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -254,10 +254,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以正面祝福、点赞和支持为主，多为对万董及其家人的美好祝愿与信任鼓励；另有少数中性观察或含义不明的内容，未出现负面评论。",
-    "negatives": [],
+    "overall": "本批评论以正面祝福、点赞和支持为主，夹杂少量负面评价和中性陈述。共20条评论，其中正面17条、中性2条、负面1条。",
+    "negatives": [
+      {
+        "number": 2,
+        "reason": "评价走路无力，含贬损意味"
+      }
+    ],
     "positive_count": 17,
-    "neutral_count": 3,
+    "neutral_count": 2,
     "analyzed_count": 20,
     "classification_valid": true,
     "themes": [],
