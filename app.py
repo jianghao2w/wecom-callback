@@ -413,8 +413,8 @@ REVIEW_MEDIA = threading.local()
 SCHEDULE_TICK_LOCK = threading.Lock()
 MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6ec0edfd6525f7eb260e6@finder'
 MONITORED_CHANNEL_NAME = '万董健身日记'
-CHANNELS_OFFICIAL_READ = os.environ.get('CHANNELS_OFFICIAL_READ', '') == '1'
-MONITORING_PAUSED = os.environ.get('MONITORING_PAUSED', '1') != '0'
+CHANNELS_OFFICIAL_READ = os.environ.get('CHANNELS_OFFICIAL_READ', '1') == '1'
+MONITORING_PAUSED = os.environ.get('MONITORING_PAUSED', '0') != '0'
 
 
 def monitored_channel_browser():
@@ -1034,12 +1034,13 @@ def run_monitor_tick():
             if COLLECTING:
                 return
         store = ScheduleStore(APPROVAL_DB_PATH)
-        for item in store.claim_due(limit=1):
+        for item in store.claim_due(limit=1, account_managed_only=CHANNELS_OFFICIAL_READ):
             platform, cid, chat = item['platform'], item['content_id'], item['chat_id']
             def completed(success, platform=platform, cid=cid, slot=item['scheduled_at']):
                 ScheduleStore(APPROVAL_DB_PATH).complete(platform, cid, success, scheduled_at=slot)
             first_run = item['last_success'] is None and not item['account_managed']
-            if not collect_target(platform, cid, chat, on_complete=completed, first_run=first_run):
+            if not collect_target(platform, cid, chat, on_complete=completed, first_run=first_run,
+                                  official_only=CHANNELS_OFFICIAL_READ):
                 store.complete(platform, cid, False)
     finally:
         SCHEDULE_TICK_LOCK.release()
@@ -1113,7 +1114,7 @@ def reply_to_group(message):
 @app.route('/healthz', methods=['GET'])
 def health():
     return jsonify({"ok": True, "service": "wecom-callback", "targets": len(load_targets()),
-                    "monitoring_paused": MONITORING_PAUSED})
+                    "monitoring_paused": MONITORING_PAUSED, "channels_official_read": CHANNELS_OFFICIAL_READ})
 
 @app.route('/targets', methods=['GET'])
 def targets_api():
@@ -1736,10 +1737,6 @@ if __name__ == '__main__':
     print(f"端口: {port}")
     print(f"Webhook: {'已配置' if WECOM_BOT_WEBHOOK else '未配置'}")
     print(f"Dify API: {'已配置' if DIFY_API_URL else '未配置'}")
-    if not MONITORING_PAUSED:
-        threading.Thread(target=monitor_loop, daemon=True).start()
-    if not MONITORING_PAUSED and APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
-        threading.Thread(target=channel_sync_loop, daemon=True, name='channel-account-sync').start()
     if APPROVAL_DB_PATH and APPROVAL_API_TOKEN and APPROVAL_CHAT_ID and WECOM_BOT_WEBHOOK and os.environ.get('RAILWAY_PUBLIC_DOMAIN'):
         cloud_moderation = CloudAccounts(APPROVAL_DB_PATH,
             os.environ.get('CHANNELS_CLOUD_ACCOUNT', '万董健身日记'),
@@ -1748,4 +1745,8 @@ if __name__ == '__main__':
         print(f'已清理积压的旧待确认批次: {cloud_moderation.store.prune_old_unconfirmed()}', flush=True)
         threading.Thread(target=cloud_moderation.loop, daemon=True).start()
         threading.Thread(target=official_rerun_loop, daemon=True, name='official-rerun').start()
+    if not MONITORING_PAUSED:
+        threading.Thread(target=monitor_loop, daemon=True).start()
+        if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
+            threading.Thread(target=channel_sync_loop, daemon=True, name='channel-account-sync').start()
     app.run(host='0.0.0.0', port=port, debug=False)

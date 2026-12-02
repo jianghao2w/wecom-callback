@@ -11,6 +11,18 @@ def timestamp(day, clock):
 
 
 class QuietHoursTest(unittest.TestCase):
+    def test_official_scheduling_claims_only_synced_account_works(self):
+        now = timestamp(28, '12:00')
+        published = timestamp(25, '08:00')
+        with tempfile.TemporaryDirectory() as folder:
+            store = ScheduleStore(Path(folder) / 'test.db')
+            store.register('channels', 'other-account', published, 'group', published)
+            store.sync_account_works('account', now - 3600,
+                                     [{'id': 'official-work', 'create_time': published}], 'group', now - 3600)
+            self.assertEqual([row['content_id'] for row in store.claim_due(now, account_managed_only=True)],
+                             ['official-work'])
+            self.assertEqual([row['content_id'] for row in store.claim_due(now)], ['other-account'])
+
     def test_next_run_defers_midnight_through_eight(self):
         self.assertEqual(next_monitor_time(timestamp(27, '18:00')), timestamp(28, '09:00'))
         self.assertEqual(next_monitor_time(timestamp(28, '02:59')), timestamp(28, '09:00'))

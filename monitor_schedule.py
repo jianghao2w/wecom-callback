@@ -206,7 +206,7 @@ class ScheduleStore:
             db.execute("UPDATE official_rerun SET state=?,lease_until=? WHERE content_id=? AND state='running'",
                        (state, now + 300 if state == 'queued' else 0, content_id))
 
-    def claim_due(self, now=None, *, limit=None):
+    def claim_due(self, now=None, *, limit=None, account_managed_only=False):
         now=int(time.time() if now is None else now)
         if now != resume_after_quiet_hours(now):
             return []
@@ -215,7 +215,8 @@ class ScheduleStore:
             db.execute('BEGIN IMMEDIATE')
             rows=db.execute('''SELECT s.*, a.content_id IS NOT NULL AS account_managed FROM monitor_schedule s
                 LEFT JOIN account_works a ON s.platform='channels' AND a.content_id=s.content_id
-                WHERE s.lease_until<=? ORDER BY s.last_success, s.published_at DESC''',(now,)).fetchall()
+                WHERE s.lease_until<=? AND (NOT ? OR a.content_id IS NOT NULL)
+                ORDER BY s.last_success, s.published_at DESC''', (now, account_managed_only)).fetchall()
             selected=[]
             for row in rows:
                 mature = row['platform'] == 'channels' and now >= row['published_at'] + MATURE_AGE
