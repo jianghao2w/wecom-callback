@@ -21,7 +21,7 @@ from approval_store import ApprovalStore
 from approval_coordinator import execute_confirmed_batch
 from channels_delete import delete_verified_batch
 from channels_session_probe import check_session
-from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, ScheduleStore
+from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, ScheduleStore, resume_after_quiet_hours
 import channels_official_read
 from channels_moderation_policy import moderation_candidates
 from deepseek_batch import DeepSeekBatch
@@ -841,8 +841,8 @@ def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
                 raise RuntimeError('图片补取分页游标异常')
             seen.add(cursor)
 
-def collect_target(platform, content_id, chat_id="", on_complete=None, first_run=False):
-    if MONITORING_PAUSED:
+def collect_target(platform, content_id, chat_id="", on_complete=None, first_run=False, *, official_only=False, on_error=None):
+    if MONITORING_PAUSED and not official_only:
         return False
     key = (str(platform), str(content_id))
     with COLLECTION_LOCK:
@@ -865,8 +865,10 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
                     print(f"读取作品信息失败: {type(error).__name__}")
             video_context = str(metadata.get('description') or '') if str(metadata.get('id') or '') == str(content_id) else ''
             reply_pages = 0
-            official = (CHANNELS_OFFICIAL_READ and platform == 'channels' and
+            official = ((official_only or CHANNELS_OFFICIAL_READ) and platform == 'channels' and
                         metadata.get('account_name') == MONITORED_CHANNEL_NAME)
+            if official_only and not official:
+                raise ValueError('作品没有匹配获授权的云端视频号')
             if official:
                 comments, export_id = monitored_channel_browser().read(
                     lambda browser: channels_official_read.comments(browser, metadata))
@@ -926,7 +928,11 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
             print(f"✅ 全量评论采集完成: {platform} {content_id}, {len(comments)} 条, {pages} 页")
             success = platform == 'channels' or trigger_dify(f"{platform} {content_id}", "collected_first" if first_run else "collected", chat_id)
         except Exception as e:
+            if on_error:
+                on_error(e)
             print(f"❌ 全量评论采集失败: {e}")
+            if official_only and isinstance(e, LoginRequired):
+                return
             try:
                 saved = load_comment_cache(platform, content_id)
                 saved.update({"status": "failed", "platform": platform, "content_id": content_id,
@@ -1008,6 +1014,42 @@ def monitor_loop():
         except Exception as error:
             print(f"监控调度失败: {type(error).__name__}")
         time.sleep(60)
+
+
+def official_rerun_loop():
+    store = ScheduleStore(APPROVAL_DB_PATH)
+    while True:
+        try:
+            now = int(time.time())
+            if now == resume_after_quiet_hours(now):
+                with COLLECTION_LOCK:
+                    busy = bool(COLLECTING)
+                cid = None if busy else store.claim_official_rerun(now)
+                if cid:
+                    finished = threading.Event()
+                    state = 'failed'
+
+                    def handle_error(error):
+                        nonlocal state
+                        if isinstance(error, LoginRequired):
+                            state = 'queued'
+
+                    def complete(success):
+                        try:
+                            store.complete_official_rerun(cid, 'done' if success else state)
+                        finally:
+                            finished.set()
+
+                    if collect_target('channels', cid, APPROVAL_CHAT_ID, on_complete=complete,
+                                      official_only=True, on_error=handle_error):
+                        finished.wait()
+                    else:
+                        store.complete_official_rerun(cid, 'queued')
+                    if state == 'queued':
+                        time.sleep(300)
+        except Exception as error:
+            print(f'官方采集重跑调度失败：{type(error).__name__}', flush=True)
+        time.sleep(3)
 
 # ===== 回复群消息 =====
 def reply_to_group(message):
@@ -1196,6 +1238,26 @@ def cloud_login_manage():
         counts = len(cloud_moderation.store.cloud_accounts())
         return jsonify(account=cloud.account, status=cloud.status, enabled=cloud.active, armed=cloud.armed, accounts=counts), 200, cloud_headers()
     action = body.get('action')
+    if action in ('start-official-rerun', 'official-rerun-status') and cloud.account == MONITORED_CHANNEL_NAME:
+        store = ScheduleStore(APPROVAL_DB_PATH)
+        if action == 'official-rerun-status':
+            return jsonify(store.official_rerun_status()), 200, cloud_headers()
+        tracked = store.account_work_metadata()
+        try:
+            posts = cloud.read(lambda browser: browser.creator_posts(refresh=True), timeout=50)
+            matched = {item['id'] for item in channels_official_read.catalog(
+                posts, tracked, MONITORED_CHANNEL_NAME, int(time.time()))}
+        except LoginRequired:
+            return jsonify(error='login_required'), 409, cloud_headers()
+        except Exception as error:
+            return jsonify(error=type(error).__name__), 503, cloud_headers()
+        content_ids = [item['id'] for item in sorted(tracked, key=lambda item: item['create_time'], reverse=True)
+                       if item['id'] in matched]
+        if not content_ids:
+            return jsonify(error='no_registered_works_matched'), 409, cloud_headers()
+        started = store.start_official_rerun(content_ids)
+        return jsonify(started=started, matched=len(content_ids), unmatched=len(tracked)-len(content_ids),
+                       status=store.official_rerun_status()), 202 if started else 409, cloud_headers()
     if action == 'read-probe' and cloud.account == MONITORED_CHANNEL_NAME:
         try:
             def probe(browser):
@@ -1631,4 +1693,5 @@ if __name__ == '__main__':
             'https://' + os.environ['RAILWAY_PUBLIC_DOMAIN'], load_video_metadata, send_approval_message)
         print(f'已清理积压的旧待确认批次: {cloud_moderation.store.prune_old_unconfirmed()}', flush=True)
         threading.Thread(target=cloud_moderation.loop, daemon=True).start()
+        threading.Thread(target=official_rerun_loop, daemon=True, name='official-rerun').start()
     app.run(host='0.0.0.0', port=port, debug=False)

@@ -72,6 +72,8 @@ class ScheduleStore:
             db.execute('''CREATE TABLE IF NOT EXISTS account_comment_media (
                 content_id TEXT NOT NULL, comment_id TEXT NOT NULL, analysis TEXT NOT NULL,
                 PRIMARY KEY(content_id,comment_id))''')
+            db.execute('''CREATE TABLE IF NOT EXISTS official_rerun (
+                content_id TEXT PRIMARY KEY, state TEXT NOT NULL, lease_until INTEGER NOT NULL DEFAULT 0)''')
 
     @contextmanager
     def _connect(self):
@@ -151,6 +153,40 @@ class ScheduleStore:
         with self._connect() as db:
             db.executemany('''INSERT OR REPLACE INTO account_comment_media VALUES(?,?,?)''',
                            [(content_id, cid, json.dumps(record, ensure_ascii=False)) for cid, record in records.items()])
+
+    def start_official_rerun(self, content_ids):
+        with self._connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            if db.execute("SELECT 1 FROM official_rerun WHERE state IN ('queued','running')").fetchone():
+                return False
+            db.execute('DELETE FROM official_rerun')
+            db.executemany("INSERT INTO official_rerun(content_id,state) VALUES(?,'queued')",
+                           [(cid,) for cid in content_ids])
+            return True
+
+    def official_rerun_status(self):
+        with self._connect() as db:
+            return dict(db.execute('SELECT state,COUNT(*) FROM official_rerun GROUP BY state'))
+
+    def claim_official_rerun(self, now):
+        with self._connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            if db.execute("SELECT 1 FROM official_rerun WHERE state='running' AND lease_until>?", (now,)).fetchone():
+                return None
+            db.execute("UPDATE official_rerun SET state='queued' WHERE state='running' AND lease_until<=?", (now,))
+            row = db.execute("SELECT content_id FROM official_rerun WHERE state='queued' AND lease_until<=? ORDER BY rowid LIMIT 1", (now,)).fetchone()
+            if row is None:
+                return None
+            db.execute("UPDATE official_rerun SET state='running',lease_until=? WHERE content_id=?", (now + HOUR, row[0]))
+            return row[0]
+
+    def complete_official_rerun(self, content_id, state, now=None):
+        if state not in ('done', 'failed', 'queued'):
+            raise ValueError('invalid rerun state')
+        now = int(time.time() if now is None else now)
+        with self._connect() as db:
+            db.execute("UPDATE official_rerun SET state=?,lease_until=? WHERE content_id=? AND state='running'",
+                       (state, now + 300 if state == 'queued' else 0, content_id))
 
     def claim_due(self, now=None, *, limit=None):
         now=int(time.time() if now is None else now)

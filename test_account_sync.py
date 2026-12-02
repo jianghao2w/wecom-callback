@@ -55,3 +55,21 @@ class AccountSyncTest(unittest.TestCase):
         self.assertIsNone(app.channel_sync_slot(timestamp(28, '08:59')))
         self.assertEqual(app.channel_sync_slot(timestamp(28, '17:59')), timestamp(28, '09:00'))
         self.assertEqual(app.channel_sync_slot(timestamp(28, '18:00')), timestamp(28, '18:00'))
+
+    def test_full_rerun_resumes_after_a_cloud_login_failure(self):
+        now = timestamp(28, '09:00')
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'test.db'
+            store = ScheduleStore(path)
+            self.assertTrue(store.start_official_rerun(['new', 'old']))
+            self.assertEqual(store.claim_official_rerun(now), 'new')
+            self.assertFalse(store.start_official_rerun(['other']))
+            store = ScheduleStore(path)
+            self.assertIsNone(store.claim_official_rerun(now))
+            store.complete_official_rerun('new', 'queued', now)
+            self.assertEqual(store.claim_official_rerun(now), 'old')
+            store.complete_official_rerun('old', 'done', now)
+            self.assertIsNone(store.claim_official_rerun(now + 299))
+            self.assertEqual(store.claim_official_rerun(now + 300), 'new')
+            store.complete_official_rerun('new', 'done', now + 300)
+            self.assertEqual(store.official_rerun_status(), {'done': 2})
