@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14993679873004276261",
-  "started_at": 1796193571,
-  "completed_at": 1796193603,
+  "started_at": 1796199997,
+  "completed_at": 1796200020,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -743,30 +743,6 @@
       "content": "牛逼！",
       "likes": 0,
       "created_at": "1787421611",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14993942169771706898",
-      "parent_comment_id": "",
-      "author": "艾健康净水可以",
-      "content": "这也行，那我也可以[抠鼻][社会社会]",
-      "likes": 0,
-      "created_at": "1787417193",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14993915186298489244",
-      "parent_comment_id": "",
-      "author": "财韵9013",
-      "content": "马总太极无敌[捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1787413976",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1778,26 +1754,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 142,
+  "primary_count": 140,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "两批评论整体情绪高度正面，绝大多数为对万董获得WFF健身大赛冠军的祝贺、赞美、感谢与点赞支持，表达钦佩与支持；少数中性评论为普通陈述、提问或外貌陈述；个别负面评论含嘲讽语气。",
-    "negatives": [
-      {
-        "number": 62,
-        "reason": "嘲讽语气，表示不屑"
-      },
-      {
-        "number": 63,
-        "reason": "提及马总太极无敌，含嘲讽"
-      }
-    ],
-    "positive_count": 137,
-    "neutral_count": 6,
-    "analyzed_count": 145,
+    "overall": "两批评论整体情绪高度正面，绝大多数为对万董获得WFF健身大赛冠军的祝贺、赞美、感谢与点赞支持，表达钦佩和祝福；少数为中性普通陈述、提问或外貌陈述，无任何负面评论。分类计数显示正面138条、中性5条、负面0条。",
+    "negatives": [],
+    "positive_count": 138,
+    "neutral_count": 5,
+    "analyzed_count": 143,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
