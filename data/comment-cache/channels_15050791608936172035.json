@@ -2,7 +2,7 @@
   "status": "failed",
   "platform": "channels",
   "content_id": "15050791608936172035",
-  "started_at": 1796191204,
+  "started_at": 1796191791,
   "completed_at": 1796176252,
   "pages": 18,
   "page_limit_reached": false,
@@ -4384,5 +4384,5 @@
     "create_time": 1794194174,
     "account_name": "万董健身日记"
   },
-  "error": ""
+  "error": "评论分类编号或类型错误"
 }
