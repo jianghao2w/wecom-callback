@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14993103085922224664",
-  "started_at": 1796193663,
-  "completed_at": 1796193685,
+  "started_at": 1796200177,
+  "completed_at": 1796200196,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "14993761774079515169",
-      "parent_comment_id": "",
-      "author": "A钟哥安家、上善若水 13559218161",
-      "content": "万董不要让你的会员失望了",
-      "likes": 20,
-      "created_at": "1787395688",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "14993439210538736194",
@@ -153,120 +141,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067369514342354203",
-      "parent_comment_id": "",
-      "author": "麟寅竹",
-      "content": "敲钟了吗",
-      "likes": 1,
-      "created_at": "1796170415",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067033424841738608",
-      "parent_comment_id": "",
-      "author": "妙吉祥",
-      "content": "钟敲哪去了？",
-      "likes": 0,
-      "created_at": "1796130350",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066750920561335914",
-      "parent_comment_id": "",
-      "author": "悦悦",
-      "content": "11月18号过了12天了，敲的钟呢",
-      "likes": 0,
-      "created_at": "1796096673",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066281425324148820",
-      "parent_comment_id": "",
-      "author": "W",
-      "content": "高科技。电脑算命",
-      "likes": 0,
-      "created_at": "1796040704",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065434779820689488",
-      "parent_comment_id": "",
-      "author": "丁邦国[emoji]道医同修",
-      "content": "外强中干，我看到的不是肌肉强壮而是内心深处的脆弱无力[呲牙]",
-      "likes": 0,
-      "created_at": "1795939776",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15062511298035456646",
       "parent_comment_id": "",
       "author": "卫海测控短剧",
       "content": "[合十]",
       "likes": 0,
       "created_at": "1795591270",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15062289969017985130",
-      "parent_comment_id": "",
-      "author": "姣长",
-      "content": "18号上市时间呢？",
-      "likes": 0,
-      "created_at": "1795564886",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059095010808760325",
-      "parent_comment_id": "",
-      "author": "封岗",
-      "content": "敲钟没",
-      "likes": 0,
-      "created_at": "1795184017",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059089685714963401",
-      "parent_comment_id": "",
-      "author": "狂笑一君",
-      "content": "唉，，，，",
-      "likes": 0,
-      "created_at": "1795183382",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058175482719049801",
-      "parent_comment_id": "",
-      "author": "金鑫507",
-      "content": "万董只要不让我们跟着你快十年的人不失望，就是众多人的心愿",
-      "likes": 0,
-      "created_at": "1795074401",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -786,18 +666,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "14993767878299486811",
-      "parent_comment_id": "",
-      "author": "邢科英",
-      "content": "不要表白了",
-      "likes": 6,
-      "created_at": "1787396416",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "14993740302800324920",
       "parent_comment_id": "",
       "author": "大连李英子",
@@ -953,62 +821,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 76,
+  "primary_count": 65,
   "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，多数表达对万董的赞美、鼓励和感恩；少数负面评论集中质疑敲钟上市进展和嘲讽个人表现；中性评论多为普通陈述或含义不明。分类计数为正面60条、中性5条、负面11条。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "对万董提出要求，隐含失望和催促"
-      },
-      {
-        "number": 13,
-        "reason": "用户指定的负面评论"
-      },
-      {
-        "number": 14,
-        "reason": "质疑敲钟进展，带嘲讽"
-      },
-      {
-        "number": 15,
-        "reason": "质疑敲钟承诺未兑现"
-      },
-      {
-        "number": 16,
-        "reason": "嘲讽电脑算命"
-      },
-      {
-        "number": 17,
-        "reason": "贬损外强中干、内心脆弱"
-      },
-      {
-        "number": 19,
-        "reason": "质疑上市时间"
-      },
-      {
-        "number": 20,
-        "reason": "质疑敲钟进展"
-      },
-      {
-        "number": 21,
-        "reason": "叹气表达失望"
-      },
-      {
-        "number": 22,
-        "reason": "表达失望和催促"
-      },
-      {
-        "number": 65,
-        "reason": "嘲讽表白行为"
-      }
-    ],
-    "positive_count": 60,
-    "neutral_count": 5,
-    "analyzed_count": 76,
+    "overall": "本批评论整体情感倾向正面，绝大多数评论表达对万董的赞美、支持和鼓励；少数为中性，主要是纯表情符号或普通陈述；无负面评论。分类计数显示正面35条、中性30条、负面0条。",
+    "negatives": [],
+    "positive_count": 35,
+    "neutral_count": 30,
+    "analyzed_count": 65,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
