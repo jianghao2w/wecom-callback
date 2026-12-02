@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15061651107639527972",
+  "started_at": 1796173268,
+  "completed_at": 1796173305,
+  "pages": 3,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15065173750165479058",
@@ -11,9 +15,7 @@
       "replies": 0,
       "created_at": 1795908659,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15066322726639243543",
@@ -23,9 +25,7 @@
       "replies": 0,
       "created_at": 1796045628,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064566617077587332",
@@ -39,9 +39,7 @@
       "media_only": true,
       "media_status": "unavailable",
       "media_description": "男子表情从平静扭曲为痛苦状，配文强调坚持与不受杂音干扰，画面与文案形成反差，可能暗示坚持过程中的艰难或讽刺外界干扰。",
-      "media_reason": "画面语义不明确",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "media_reason": "画面语义不明确"
     },
     {
       "comment_id": "15062128828754299853",
@@ -51,9 +49,7 @@
       "replies": 0,
       "created_at": 1795545676,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061733339413617500",
@@ -63,9 +59,7 @@
       "replies": 0,
       "created_at": 1795498530,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062684668400114650",
@@ -75,9 +69,7 @@
       "replies": 0,
       "created_at": 1795611938,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061810730173139215",
@@ -87,9 +79,7 @@
       "replies": 0,
       "created_at": 1795507756,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062045499127499270",
@@ -99,9 +89,7 @@
       "replies": 0,
       "created_at": 1795535743,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064009842535893315",
@@ -115,9 +103,7 @@
       "media_only": true,
       "media_status": "unavailable",
       "media_description": "男子从面无表情转为仰头大笑，无评论文字，结合励志文案无法判断明确态度",
-      "media_reason": "画面语义不明确",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "media_reason": "画面语义不明确"
     },
     {
       "comment_id": "15065332261292285186",
@@ -132,9 +118,7 @@
       "media_status": "analyzed",
       "media_description": "评论询问股份能否兑现并配祈祷表情，表达对承诺兑现的疑虑，属于质疑",
       "visual_sentiment": "negative",
-      "analysis_content": "什么是股份能兑现？[合十][合十][合十]；图片或表情描述：评论询问股份能否兑现并配祈祷表情，表达对承诺兑现的疑虑，属于质疑",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "analysis_content": "什么是股份能兑现？[合十][合十][合十]；图片或表情描述：评论询问股份能否兑现并配祈祷表情，表达对承诺兑现的疑虑，属于质疑"
     },
     {
       "comment_id": "15061780197544303196",
@@ -144,9 +128,7 @@
       "replies": 0,
       "created_at": 1795504116,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061793435153669516",
@@ -156,9 +138,7 @@
       "replies": 0,
       "created_at": 1795505694,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061825505247305157",
@@ -168,9 +148,7 @@
       "replies": 0,
       "created_at": 1795509517,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061812589928848908",
@@ -180,9 +158,7 @@
       "replies": 0,
       "created_at": 1795507978,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061953710393137625",
@@ -197,9 +173,7 @@
       "media_status": "analyzed",
       "media_description": "两幅金色大拇指点赞图配竖排文字“黄金赞 榜样 盘锦”，无评论，结合视频文案表达坚持与健康运动，整体为正面点赞鼓励。",
       "visual_sentiment": "positive",
-      "analysis_content": "图片或表情描述：两幅金色大拇指点赞图配竖排文字“黄金赞 榜样 盘锦”，无评论，结合视频文案表达坚持与健康运动，整体为正面点赞鼓励。",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "analysis_content": "图片或表情描述：两幅金色大拇指点赞图配竖排文字“黄金赞 榜样 盘锦”，无评论，结合视频文案表达坚持与健康运动，整体为正面点赞鼓励。"
     },
     {
       "comment_id": "15061825846406290320",
@@ -209,9 +183,7 @@
       "replies": 0,
       "created_at": 1795509558,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062336831506487963",
@@ -221,9 +193,7 @@
       "replies": 0,
       "created_at": 1795570472,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064688271831010322",
@@ -233,9 +203,7 @@
       "replies": 0,
       "created_at": 1795850786,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062425762817247721",
@@ -245,9 +213,7 @@
       "replies": 0,
       "created_at": 1795581074,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15066982858922920060",
@@ -257,9 +223,7 @@
       "replies": 0,
       "created_at": 1796124322,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064162880206674820",
@@ -269,9 +233,7 @@
       "replies": 0,
       "created_at": 1795788154,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064861031859751019",
@@ -286,9 +248,7 @@
       "media_status": "analyzed",
       "media_description": "财神骑马卡通图配“马上成功”祝福语，评论为空，整体为吉祥祝福内容",
       "visual_sentiment": "positive",
-      "analysis_content": "图片或表情描述：财神骑马卡通图配“马上成功”祝福语，评论为空，整体为吉祥祝福内容",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "analysis_content": "图片或表情描述：财神骑马卡通图配“马上成功”祝福语，评论为空，整体为吉祥祝福内容"
     },
     {
       "comment_id": "15064182887529520530",
@@ -298,9 +258,7 @@
       "replies": 0,
       "created_at": 1795790539,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062474491604900750",
@@ -310,9 +268,7 @@
       "replies": 0,
       "created_at": 1795586883,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061960352670550548",
@@ -322,9 +278,7 @@
       "replies": 0,
       "created_at": 1795525592,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061678124563897710",
@@ -334,9 +288,7 @@
       "replies": 0,
       "created_at": 1795491948,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064412833371659096",
@@ -346,9 +298,7 @@
       "replies": 0,
       "created_at": 1795817951,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062374618778441961",
@@ -358,9 +308,7 @@
       "replies": 0,
       "created_at": 1795574977,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15063928528443410715",
@@ -370,9 +318,7 @@
       "replies": 0,
       "created_at": 1795760217,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061893825870764221",
@@ -382,9 +328,7 @@
       "replies": 0,
       "created_at": 1795517662,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064101836752096790",
@@ -394,9 +338,7 @@
       "replies": 0,
       "created_at": 1795780877,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062236746699577655",
@@ -406,9 +348,7 @@
       "replies": 0,
       "created_at": 1795558541,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062412781303897655",
@@ -418,9 +358,7 @@
       "replies": 0,
       "created_at": 1795579526,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061849862235494458",
@@ -430,9 +368,7 @@
       "replies": 0,
       "created_at": 1795512421,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15063936213301665310",
@@ -442,9 +378,7 @@
       "replies": 0,
       "created_at": 1795761133,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15063006940701854506",
@@ -454,9 +388,7 @@
       "replies": 0,
       "created_at": 1795650355,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15062358180883471275",
@@ -466,14 +398,75 @@
       "replies": 0,
       "created_at": 1795573017,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15065485712197097647",
+      "author": "HistrongPanelFrank",
+      "content": "股票代码？",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795945848,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15064132734706912548",
+      "author": "zergling",
+      "content": "上次组织传销缓刑期满了吗",
+      "likes": 5,
+      "replies": 0,
+      "created_at": 1795784561,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15061948089580521566",
+      "author": "谷子",
+      "content": "吹",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795524131,
+      "platform": "channels",
+      "content_unavailable": false
     }
   ],
-  "pages": 2,
-  "cursor": 0,
-  "last_buffer": "Cq8DCP///////////wEYkr2ckdD2j4nRARiXouiFn5aVi9EBGIS7+JDd8IWI0QEYzZfI+N/L24PRARjctqCrv9WBg9EBGNq32P3n/NmE0QEYj5KMse6hk4PRARiGlJDyxNLIg9EBGMOS3Kq6pIeH0QEYgrq8jPT7s4nRARjctJC9n6mMg9EBGIy7lLXBqo+D0QEYxbu86e/PloPRARiMvNzB/teTg9EBGNmz8JqR47OD0QEYkLfg3ubZloPRARibtejJtvGKhNEBGJKY7LOsxaGI0QEY6ZOow9WNn4TRARj8kIC4z6KrjNEBGIS34Iq4iqqH0QEY65CA1anpyIjRARiSu9yV3dCuh9EBGI63+LPul6qE0QEYlJTIz7mktYPRARjuupz/w471gtEBGNi20JeE9eKH0QEY6bGYkZe9k4TRARibkvjd8+X0htEBGL2xtP2hlKaD0QEYlpysv+uZnIfRARi3svTOyZD0g9EBGLe8sM/tk5yE0QEYurDA1uCUnIPRARievPSHyMX2htEBGKqWnO6VoKOF0QEYq7eImuPej4TRATABOP///////////wE=",
-  "source_version": 3,
-  "updated_at": 1796173301
+  "primary_count": 40,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面为主，共28条正面、6条中性、4条负面；内容多为点赞表情和鼓励加油，少数涉及对上市、股份兑现及恶意诽谤的质疑，判为负面。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "质疑上市进展，含催促失望意味"
+      },
+      {
+        "number": 10,
+        "reason": "质疑股份兑现承诺"
+      },
+      {
+        "number": 39,
+        "reason": "恶意诽谤，提及传销缓刑"
+      },
+      {
+        "number": 40,
+        "reason": "嘲讽吹嘘"
+      }
+    ],
+    "positive_count": 28,
+    "neutral_count": 6,
+    "analyzed_count": 38,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 2
+  },
+  "video": {
+    "description": "大道之行 贵在坚持，心有方向 不惧外界杂音，根基扎得越深，后面走得才会越稳！！#万全通 #新健康运动 #健康运动 #健康",
+    "create_time": 1795488728,
+    "account_name": "万董健身日记"
+  }
 }
