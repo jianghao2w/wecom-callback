@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15053763208703380001",
-  "started_at": 1796191012,
-  "completed_at": 1796191035,
+  "started_at": 1796197356,
+  "completed_at": 1796197375,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15057258446304385307",
-      "parent_comment_id": "",
-      "author": "好心情",
-      "content": "上市了吗[捂脸][捂脸][捂脸]",
-      "likes": 6,
-      "created_at": "1794965081",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15058198876663848349",
@@ -69,48 +57,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058217416119028705",
-      "parent_comment_id": "",
-      "author": "只爱自己",
-      "content": "今天19号怎么没上市",
-      "likes": 3,
-      "created_at": "1795079400",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057432215110686905",
       "parent_comment_id": "",
       "author": "好客山东",
       "content": "去美国上市今天回到国内。历害了万总",
       "likes": 3,
       "created_at": "1794985796",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057330941822638957",
-      "parent_comment_id": "",
-      "author": "一路向北",
-      "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
-      "likes": 3,
-      "created_at": "1794973724",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056710743734225414",
-      "parent_comment_id": "",
-      "author": "[难受]包代亲[难受]",
-      "content": "[强][强][强]明天就敲钟了唉等十年了[捂脸][捂脸][捂脸]",
-      "likes": 3,
-      "created_at": "1794899790",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -296,30 +248,6 @@
       "content": "啥情况？敲钟了吗？",
       "likes": 0,
       "created_at": "1795071780",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058099972368832986",
-      "parent_comment_id": "",
-      "author": "宁静致远",
-      "content": "是庆祝上市吗？真的吗？是真的吗？应该是真的吧？这次肯定是真的？………等等，在看看，这怎么回事？这不就原来的视频反复播放吗？结果就是依然没有结果[Doge][Doge]",
-      "likes": 0,
-      "created_at": "1795065399",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058087894687090804",
-      "parent_comment_id": "",
-      "author": "一转身，一辈子",
-      "content": "今天十九号了哟",
-      "likes": 1,
-      "created_at": "1795063959",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -541,18 +469,6 @@
       "created_at": "1794801310",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057447999903046510",
-      "parent_comment_id": "15055884632993569114",
-      "author": "一路向北",
-      "content": "今天上市哦[捂脸]",
-      "likes": 0,
-      "created_at": "1794987678",
-      "content_unavailable": false,
-      "media_only": false,
       "replies": 0
     },
     {
@@ -623,18 +539,6 @@
       "content": "合发呢，",
       "likes": 1,
       "created_at": "1794631177",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15054447825713961865",
-      "parent_comment_id": "",
-      "author": "美丽幽雅",
-      "content": "上市了吗",
-      "likes": 1,
-      "created_at": "1794630029",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -844,50 +748,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 64,
-  "reply_count": 4,
+  "primary_count": 57,
+  "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论主要围绕公司上市进展，多数为正面支持与期待，部分评论对上市承诺表示质疑和嘲讽，整体情绪以正面为主但存在负面声音。分类计数显示正面47条、中性12条、负面8条。",
+    "overall": "本批评论整体以正面支持为主，共46条正面评论，多数表达对万总和公司上市的期待与鼓励；中性评论12条，多为提问或陈述；负面评论1条，质疑敲钟进展。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "质疑上市进展，带嘲讽表情"
-      },
-      {
-        "number": 6,
-        "reason": "质疑为何没上市，催促"
-      },
-      {
-        "number": 8,
-        "reason": "嘲讽上市敲钟说法"
-      },
-      {
-        "number": 9,
-        "reason": "嘲讽等待十年，质疑敲钟"
-      },
-      {
-        "number": 25,
-        "reason": "质疑视频重复，嘲讽没有结果"
-      },
-      {
-        "number": 26,
-        "reason": "暗示日期已过，质疑进展"
-      },
-      {
-        "number": 45,
-        "reason": "嘲讽今天上市说法"
-      },
-      {
-        "number": 52,
-        "reason": "质疑上市进展"
+        "number": 20,
+        "reason": "质疑敲钟进展"
       }
     ],
-    "positive_count": 47,
+    "positive_count": 46,
     "neutral_count": 12,
-    "analyzed_count": 67,
+    "analyzed_count": 59,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
