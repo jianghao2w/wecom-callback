@@ -9,7 +9,7 @@ DAY = 24 * HOUR
 BEIJING_OFFSET = 8 * HOUR
 QUIET_END = 9 * HOUR
 MATURE_AGE = 48 * HOUR
-MATURITY_SLOTS = (9 * HOUR, 15 * HOUR)
+MATURE_RUN_HOUR = 12
 
 
 def resume_after_quiet_hours(timestamp):
@@ -40,13 +40,12 @@ def due_for_monitoring(published_at, now, last_run_at=None):
 
 
 def mature_monitor_slot(published_at, registered_at, now, last_run_at=None):
-    """Return today's latest eligible slot, collapsing missed slots into one run."""
+    """Return today's noon slot if the work was eligible and has not finished it."""
     local_midnight = now - (now + BEIJING_OFFSET) % DAY
     earliest = max(published_at + MATURE_AGE, registered_at)
-    for hour in reversed(MATURITY_SLOTS):
-        slot = local_midnight + hour
-        if earliest <= slot <= now and (last_run_at is None or last_run_at < slot):
-            return slot
+    slot = local_midnight + MATURE_RUN_HOUR * HOUR
+    if earliest <= slot <= now and (last_run_at is None or last_run_at < slot):
+        return slot
     return None
 
 

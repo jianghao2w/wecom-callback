@@ -1,3 +1,5 @@
+import io
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -5,6 +7,8 @@ from unittest.mock import Mock, patch
 
 import app
 import channels_official_read as official
+from media_comment_analysis import MediaDownloadError, analyze_image
+from monitor_schedule import ScheduleStore
 
 
 class OfficialReadTest(unittest.TestCase):
@@ -47,3 +51,44 @@ class OfficialReadTest(unittest.TestCase):
             app.hydrate_channel_pages('post', [new], {'123': new}, attempts, 'Title')
         self.assertEqual(paid.call_count, 1)
         self.assertEqual(attempts['123']['visual_sentiment'], 'positive')
+
+    def test_failed_media_is_not_fetched_again(self):
+        media = {'comment_id': '123', 'parent_comment_id': '', 'content': '[图片]',
+                 'media_status': 'unavailable', 'media_reason': '动态表情或图片待补取'}
+        metadata = {'id': '15063123456789000003', 'description': 'Title'}
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'test.db'
+            with patch.object(app, 'APPROVAL_DB_PATH', path), patch.object(app, 'TIKHUB_TOKEN', 'configured'), \
+                 patch.object(app, 'FULL_ANALYSIS_ENABLED', True), patch.object(app, 'tikhub_json', side_effect=RuntimeError) as fetch:
+                app.hydrate_official_media([dict(media)], 'export', metadata, {}, 100)
+                self.assertEqual(ScheduleStore(path).account_media(metadata['id'])['123']['attempted_at'], 100)
+                current = dict(media)
+                app.hydrate_official_media([current], 'export', metadata, {}, 100 + 3 * 86400)
+                self.assertEqual(fetch.call_count, 1)
+                self.assertEqual(current['media_reason'], 'TikHub 未能补取图片或表情')
+                ScheduleStore(path).save_account_media(metadata['id'], {'123': {'attempted_at': 100}})
+                current = dict(media)
+                app.hydrate_official_media([current], 'export', metadata, {}, 100 + 3 * 86400)
+                self.assertEqual(fetch.call_count, 1)
+                self.assertEqual(current['media_reason'], '已尝试补取，图片或表情无法读取')
+
+    def test_image_preview_fallback_and_preservation_of_observed_description(self):
+        raw = {'contentInfo': {'imageInfos': [{'url': 'https://mmbiz.qpic.cn/original',
+                                              'thumbUrl': 'https://mmbiz.qpic.cn/preview'}]}}
+        item = {'comment_id': '123', 'content': '[图片]', 'content_unavailable': True}
+        result = {'description': '一张写着谢谢的图片', 'sentiment': 'unknown', 'interpretation_failed': True}
+        with patch.object(app, 'FULL_ANALYSIS_ENABLED', True), patch.object(
+                app, 'analyze_image', side_effect=[MediaDownloadError('HTTP 400'), result]) as analyze:
+            app.add_media_analysis(item, raw)
+        self.assertEqual([call.args[0].rsplit('/', 1)[-1] for call in analyze.call_args_list], ['original', 'preview'])
+        self.assertEqual(item['media_description'], result['description'])
+        self.assertEqual(item['media_reason'], '画面含义待确认')
+
+    def test_observed_picture_and_text_survive_interpretation_failure(self):
+        observed = {'description': '一只挥手的猫', 'text': '再见', 'text_unclear': False}
+        response = io.BytesIO(json.dumps({'choices': [{'message': {'content': json.dumps(observed)}}]}).encode())
+        request = Mock(side_effect=[response, ValueError('bad response')])
+        with patch('media_comment_analysis.download_frames', return_value=([b'frame'], 'fingerprint')):
+            result = analyze_image('https://mmbiz.qpic.cn/picture', 'https://example.com/model', 'key', opener=request)
+        self.assertEqual(result['sentiment'], 'unknown')
+        self.assertEqual(result['description'], '一只挥手的猫。图中文字：再见')

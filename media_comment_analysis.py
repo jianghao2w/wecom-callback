@@ -59,7 +59,11 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
         return None
 
-def media_urls(raw):
+class MediaDownloadError(RuntimeError):
+    """The media URL did not provide a decodable image."""
+
+
+def media_url_candidates(raw):
     info = raw.get('contentInfo') if isinstance(raw, dict) else None
     if not isinstance(info, dict): return []
     urls=[]
@@ -85,7 +89,10 @@ def media_urls(raw):
     groups=[v for v in (info.get('emoticonInfos'), info.get('imageInfos')) if isinstance(v,list)]
     for asset in (item for group in groups for item in group):
         urls.clear();scan(asset)
-        if urls and urls[0] not in selected:selected.append(urls[0])
+        if urls:
+            candidates = tuple(urls)
+            if candidates not in selected:
+                selected.append(candidates)
     return selected[:8]
 
 def download_frames(url, opener=None, include_fingerprint=False):
@@ -110,7 +117,12 @@ def download_frames(url, opener=None, include_fingerprint=False):
 
 def analyze_image(url, api_url, api_key, model='deepseek-flash', context='', parent='', opener=urllib.request.urlopen, *, video_context=''):
     if not api_url.startswith('https://') or not api_key or not model:raise ValueError('视觉模型配置不完整')
-    frames,fingerprint=download_frames(url,include_fingerprint=True)
+    try:
+        frames,fingerprint=download_frames(url,include_fingerprint=True)
+    except Exception as error:
+        status = getattr(error, 'code', None)
+        detail = f'HTTP {status}' if type(status) is int else type(error).__name__
+        raise MediaDownloadError(detail) from error
     if fingerprint in EXACT_MEDIA_RULES:
         description,sentiment=EXACT_MEDIA_RULES[fingerprint]
         return {'description':description,'sentiment':sentiment,'frame_count':len(frames)}
@@ -141,9 +153,17 @@ def analyze_image(url, api_url, api_key, model='deepseek-flash', context='', par
     if not unclear and is_big_promise_meme(scene, text, context_text):
         return {'description':'用“你看这饼，它大不大”反讽画大饼，质疑承诺能否兑现。',
                 'sentiment':'negative','frame_count':len(frames)}
-    parsed=request(PROMPT,json.dumps(evidence,ensure_ascii=False))
-    sentiment=parsed.get('sentiment');description=parsed.get('description')
-    if sentiment not in ('positive','neutral','negative','unknown') or not isinstance(description,str) or not description.strip():raise ValueError('视觉模型结果无效')
+    try:
+        parsed=request(PROMPT,json.dumps(evidence,ensure_ascii=False))
+        sentiment=parsed.get('sentiment');description=parsed.get('description')
+        if sentiment not in ('positive','neutral','negative','unknown') or not isinstance(description,str) or not description.strip():
+            raise ValueError('视觉模型结果无效')
+    except Exception:
+        description = scene.strip()
+        if text.strip() and text.strip() not in description:
+            description += f'。图中文字：{text.strip()}'
+        return {'description': description[:300], 'sentiment': 'unknown',
+                'frame_count': len(frames), 'interpretation_failed': True}
     evidence_text=description+' '+scene+' '+text
     if '韭菜' in evidence_text and any(word in evidence_text for word in ('割', '切', '收割', '收获')):
         description, sentiment = '割韭菜', 'negative'

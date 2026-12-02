@@ -21,11 +21,11 @@ from approval_store import ApprovalStore
 from approval_coordinator import execute_confirmed_batch
 from channels_delete import delete_verified_batch
 from channels_session_probe import check_session
-from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, ScheduleStore, resume_after_quiet_hours
+from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, MATURE_RUN_HOUR, ScheduleStore, resume_after_quiet_hours
 import channels_official_read
 from channels_moderation_policy import moderation_candidates
 from deepseek_batch import DeepSeekBatch
-from media_comment_analysis import media_urls, analyze_image, download_frames
+from media_comment_analysis import MediaDownloadError, media_url_candidates, analyze_image, download_frames
 from cloud_moderation import LOGIN_PAGE, LoginRequired
 from cloud_accounts import CloudAccounts
 import secrets
@@ -579,22 +579,37 @@ def channel_page(data):
 def add_media_analysis(item, raw, parent='', video_context=''):
     info=raw.get('contentInfo') if isinstance(raw,dict) else None
     if not isinstance(info,dict) or not (info.get('emoticonInfos') or info.get('imageInfos')): return item
-    urls=media_urls(raw);results=[]
-    if urls and getattr(REVIEW_MEDIA, 'sources', None) is not None and item.get('comment_id'):
-        REVIEW_MEDIA.sources[item['comment_id']] = urls[0]
+    candidates=media_url_candidates(raw);results=[]
     assets = [x for group in (info.get('emoticonInfos'),info.get('imageInfos')) if isinstance(group,list) for x in group]
-    failed = len(assets) > 8 or len(urls) < min(len(assets), 8)
+    failed = len(assets) > 8 or len(candidates) < min(len(assets), 8)
     item['media_only']=bool(item.get('content_unavailable'))
-    if not urls or not FULL_ANALYSIS_ENABLED:
+    item['media_reason']='部分图片或表情缺少可用地址' if failed else ''
+    if not candidates or not FULL_ANALYSIS_ENABLED:
         failed=True
-        item['media_reason']='资源地址不可用' if not urls else '视觉分析未启用'
-    for url in urls:
-        try:
-            results.append(analyze_image(url,LLM_API_URL,LLM_API_KEY,LLM_VISION_MODEL,
-                                         '' if item['media_only'] else item['content'],parent,
-                                         video_context=video_context))
-        except Exception as error:
-            failed=True;item['media_reason']='图片获取或视觉分析失败';print(f'表情图片分析失败: {type(error).__name__}')
+        item['media_reason']='资源地址不可用' if not candidates else '视觉分析未启用'
+    for urls in candidates if FULL_ANALYSIS_ENABLED else ():
+        for url in urls[:4]:
+            try:
+                result = analyze_image(url,LLM_API_URL,LLM_API_KEY,LLM_VISION_MODEL,
+                                       '' if item['media_only'] else item['content'],parent,
+                                       video_context=video_context)
+            except MediaDownloadError as error:
+                print(f'评论图片读取失败: {error}', flush=True)
+                continue
+            except Exception as error:
+                result = None
+                print(f'评论图片观察失败: {type(error).__name__}', flush=True)
+            if getattr(REVIEW_MEDIA, 'sources', None) is not None and item.get('comment_id'):
+                REVIEW_MEDIA.sources.setdefault(item['comment_id'], url)
+            if result is not None:
+                results.append(result)
+            if result is None or result.get('interpretation_failed'):
+                failed=True
+                item['media_reason']='画面含义待确认' if result is not None else '已取到图片，无法识别画面'
+            break
+        else:
+            failed=True
+            item['media_reason']='原图和可用预览均无法读取'
     # Multiple candidate URLs can be different variants of one image; deduplicate descriptions.
     recognized=[r for r in results if r.get('sentiment')!='unknown']
     if not recognized:
@@ -783,6 +798,13 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
     for item in previous.get('comments') or []:
         if item.get('media_status') in ('analyzed', 'partial') and item.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
             saved.setdefault(item['comment_id'], {key: item[key] for key in MEDIA_CACHE_FIELDS if key in item})
+        elif item.get('media_status') in ('partial', 'unavailable') and item.get('media_reason') in (
+                '资源地址不可用', '画面语义不明确', '部分画面语义不明确', '图片获取或视觉分析失败',
+                '原图和可用预览均无法读取', '已取到图片，无法识别画面', '画面含义待确认',
+                'TikHub 未能补取图片或表情', 'TikHub 未返回此图片或表情', '已尝试补取，图片或表情无法读取',
+                '部分图片或表情缺少可用地址'):
+            saved.setdefault(item['comment_id'], {**{key: item[key] for key in MEDIA_CACHE_FIELDS if key in item},
+                                                  'attempted_at': started})
     wanted = {}
     for item in comments:
         if item.get('media_reason') != '动态表情或图片待补取':
@@ -791,10 +813,16 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
         item.update({key: cached[key] for key in MEDIA_CACHE_FIELDS if key in cached})
         if cached.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
             item['content_unavailable'] = False
-        elif cached.get('attempted_at', 0) <= started - DAY:
+        elif cached.get('attempted_at'):
+            if item['media_reason'] == '动态表情或图片待补取':
+                item['media_reason'] = '已尝试补取，图片或表情无法读取'
+        else:
             wanted[item['comment_id']] = item
-    attempts = {cid: {**saved.get(cid, {}), 'attempted_at': started} for cid in wanted}
     if wanted and TIKHUB_TOKEN and FULL_ANALYSIS_ENABLED:
+        attempts = {cid: {**saved.get(cid, {}), 'attempted_at': started, 'media_status': 'unavailable',
+                         'media_reason': 'TikHub 未能补取图片或表情'} for cid in wanted}
+        store.save_account_media(content_id, attempts)
+        pending = dict(wanted)
         try:
             native_id = metadata.get('tikhub_id') or (content_id if len(content_id) < 25 else '')
             if not native_id:
@@ -805,11 +833,18 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
                 native_id = str(detail.get('id') or '')
                 if not re.fullmatch(r'\d{15,25}', native_id):
                     raise ValueError('补取图片缺少作品编号')
-            hydrate_channel_pages(native_id, comments, wanted, attempts, metadata['description'])
+            hydrate_channel_pages(native_id, comments, pending, attempts, metadata['description'])
+            for cid in pending:
+                attempts[cid]['media_reason'] = 'TikHub 未返回此图片或表情'
         except Exception as error:
             print(f'官方评论图片补取失败: {type(error).__name__}', flush=True)
-    if attempts:
+        for cid in pending:
+            pending[cid]['media_reason'] = attempts[cid]['media_reason']
         store.save_account_media(content_id, attempts)
+    elif wanted:
+        reason = '图片补取未配置' if not TIKHUB_TOKEN else '视觉分析未启用'
+        for item in wanted.values():
+            item['media_reason'] = reason
 
 
 def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
@@ -833,6 +868,8 @@ def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
                 if item is None or item['parent_comment_id'] != root:
                     continue
                 add_media_analysis(item, row, parents.get(root, ''), video_context)
+                if item.get('media_reason') == '动态表情或图片待补取':
+                    item['media_reason'] = 'TikHub 未返回此图片或表情'
                 attempts[cid].update({key: item[key] for key in MEDIA_CACHE_FIELDS if key in item})
                 wanted.pop(cid)
             if not more:
@@ -1680,7 +1717,7 @@ def handle_registration(content, chat_id):
         if time.time() - int(metadata['create_time']) < 6*3600:
             reply_to_group(f'✅ {name}作品已加入评论监控，发布满 6 小时后开始采集。')
         elif platform == 'channels' and time.time() - int(metadata['create_time']) >= MATURE_AGE:
-            reply_to_group(f'✅ {name}作品已加入评论监控，每天北京时间 09:00 和 15:00 采集。')
+            reply_to_group(f'✅ {name}作品已加入评论监控，每天北京时间 {MATURE_RUN_HOUR:02d}:00 采集一次。')
         else:
             reply_to_group(f'✅ {name}作品已加入评论监控，正在安排采集评论。')
         run_monitor_tick()
