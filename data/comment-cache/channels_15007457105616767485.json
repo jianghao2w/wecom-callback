@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15007457105616767485",
-  "started_at": 1796193179,
-  "completed_at": 1796193199,
+  "started_at": 1796198917,
+  "completed_at": 1796198935,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -75,18 +75,6 @@
       "content": "[强][强][强][强][强]",
       "likes": 0,
       "created_at": "1795147531",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058755017404390579",
-      "parent_comment_id": "",
-      "author": "顺亓自然",
-      "content": "光会说",
-      "likes": 0,
-      "created_at": "1795143487",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -337,22 +325,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 27,
+  "primary_count": 26,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞、爱心等表情和正面鼓励为主，共24条正面、2条中性、1条负面；其中第7条为贬损性负面评论，第4、25条含义不明判为中性。",
-    "negatives": [
-      {
-        "number": 7,
-        "reason": "贬损对方只会说空话"
-      }
-    ],
+    "overall": "本批评论整体情绪积极，以点赞、爱心等表情和正面鼓励为主，仅有个别含义不明或中性陈述；分类计数为正面24条、中性2条、负面0条。",
+    "negatives": [],
     "positive_count": 24,
     "neutral_count": 2,
-    "analyzed_count": 27,
+    "analyzed_count": 26,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
