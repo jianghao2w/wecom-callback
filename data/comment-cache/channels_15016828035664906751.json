@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15016828035664906751",
-  "started_at": 1796192340,
-  "completed_at": 1796192357,
+  "started_at": 1796197956,
+  "completed_at": 1796197975,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -237,18 +237,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15053765173568084055",
-      "parent_comment_id": "",
-      "author": "孙行者",
-      "content": "11月18号马上就到了！真的假不了看结果",
-      "likes": 0,
-      "created_at": "1794548651",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15053765074128083848",
       "parent_comment_id": "",
       "author": "蓉蓉0257",
@@ -467,7 +455,7 @@
       "platform": "channels",
       "comment_id": "15018229311924935024",
       "parent_comment_id": "",
-      "author": "20[钱]04-98李明银\n19921098812",
+      "author": "200...",
       "content": "[强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1790312446",
@@ -536,22 +524,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 40,
+  "primary_count": 39,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，共44条，其中正面38条、中性5条、负面1条；内容多为点赞表情及对万总的赞美、感谢和鼓励，仅有一条对上市时间节点提出质疑，判为负面。",
-    "negatives": [
-      {
-        "number": 20,
-        "reason": "对11月18日节点提出质疑，强调看结果，含催促质疑"
-      }
-    ],
+    "overall": "本批评论整体情绪积极正面，以点赞表情、赞美、感谢和鼓励为主，共38条正面评论；另有5条中性评论，多为含义不明的提问和调侃；无负面评论。",
+    "negatives": [],
     "positive_count": 38,
     "neutral_count": 5,
-    "analyzed_count": 44,
+    "analyzed_count": 43,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
