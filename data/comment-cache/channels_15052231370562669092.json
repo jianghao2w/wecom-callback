@@ -2,532 +2,610 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15052231370562669092",
-  "started_at": 1796175771,
-  "completed_at": 1796175788,
-  "pages": 3,
+  "started_at": 1796191098,
+  "completed_at": 1796191146,
+  "pages": 0,
   "page_limit_reached": false,
   "comments": [
     {
+      "platform": "channels",
       "comment_id": "15052598047709399262",
+      "parent_comment_id": "",
       "author": "invisible4286",
       "content": "啥时候敲钟[捂脸]",
       "likes": 30,
-      "replies": 4,
-      "created_at": 1794409519,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794409519",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 4
     },
     {
-      "comment_id": "15057292268710269219",
-      "author": "9k 在大马🇲🇾",
-      "content": "18 号了 [捂脸]",
-      "likes": 5,
-      "replies": 1,
-      "created_at": 1794969113,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15052928224453528834",
+      "parent_comment_id": "15052598047709399262",
+      "author": "蒙牛爽爽奶",
+      "content": "十一月十八号",
+      "likes": 11,
+      "created_at": "1794448879",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15056673937373862497",
+      "parent_comment_id": "15052598047709399262",
+      "author": "蒋生",
+      "content": "期待明天如何应对[捂脸]",
+      "likes": 1,
+      "created_at": "1794895403",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058337049923750439",
+      "parent_comment_id": "15052598047709399262",
+      "author": "-王-松-",
+      "content": "十八号了",
+      "likes": 1,
+      "created_at": "1795093661",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067064292856503748",
+      "parent_comment_id": "15052598047709399262",
+      "author": "半山",
+      "content": "今天1号",
+      "likes": 0,
+      "created_at": "1796134029",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15052930625352113478",
+      "parent_comment_id": "",
       "author": "A000木杉",
       "content": "上市又不是上菜市场，老板能有个好身体才是担当责任[强]，很多企业家都si在了成功的路上",
       "likes": 7,
-      "replies": 0,
-      "created_at": 1794449165,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794449165",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15057292268710269219",
+      "parent_comment_id": "",
+      "author": "9k 在大马🇲🇾",
+      "content": "18 号了 [捂脸]",
+      "likes": 5,
+      "created_at": "1794969113",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067064529180827089",
+      "parent_comment_id": "15057292268710269219",
+      "author": "半山",
+      "content": "美国时间还是17号",
+      "likes": 0,
+      "created_at": "1796134058",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15054429018062920348",
+      "parent_comment_id": "",
       "author": "梦鹿得鱼",
       "content": "要是这个月，那么上市辅导？卷商，包销的合作伙伴在哪？说什么上市，直接把上市辅助材料发出来真实点",
       "likes": 3,
-      "replies": 0,
-      "created_at": 1794627787,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794627787",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15052931408952691443",
-      "author": "淳安梓桐：王林法",
-      "content": "[强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794449258,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15064880692972293377",
-      "author": "666587488",
-      "content": "在你来之前，咱们厂都没有播音室",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795873724,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15053011858154064240",
-      "author": "诠释幸福",
-      "content": "祝万总健美创研，冠军赛第一名你是最棒的最牛逼克拉斯赢[强][强][强][强][强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794458849,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15058818829960088802",
-      "author": "匣与桔",
-      "content": "所以他到底是干啥的？",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795151094,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15052259923163684380",
+      "parent_comment_id": "",
       "author": "夏末花开",
       "content": "[强]万总值得我们学习[拳头]",
       "likes": 3,
-      "replies": 0,
-      "created_at": 1794369211,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794369211",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15052291823904754825",
-      "author": "滑杨烘炒机械（前幼师）",
-      "content": "55岁状态正好[强]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794373014,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15066863558153083868",
+      "parent_comment_id": "",
       "author": "AndyMcad",
       "content": "他还说他比马云更厉害[Doge][Doge][Doge]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1796110100,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1796110100",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15053906106098583652",
-      "author": "莉莉2396",
-      "content": "[评论内容无法获取]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794565451,
       "platform": "channels",
+      "comment_id": "15064880692972293377",
+      "parent_comment_id": "",
+      "author": "666587488",
+      "content": "在你来之前，咱们厂都没有播音室",
+      "likes": 2,
+      "created_at": "1795873724",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15061044018716219946",
+      "parent_comment_id": "",
+      "author": "A0陈祖继",
+      "content": "18号的钟没敲响吗",
+      "likes": 0,
+      "created_at": "1795416357",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058818829960088802",
+      "parent_comment_id": "",
+      "author": "匣与桔",
+      "content": "所以他到底是干啥的？",
+      "likes": 1,
+      "created_at": "1795151094",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058025949893102516",
+      "parent_comment_id": "",
+      "author": "时代之虎",
+      "content": "今天敲钟，谢谢各位关注",
+      "likes": 0,
+      "created_at": "1795056575",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057268754126806537",
+      "parent_comment_id": "",
+      "author": "方圆88里",
+      "content": "今天敲钟吗？",
+      "likes": 0,
+      "created_at": "1794966310",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15057007243638479518",
+      "parent_comment_id": "",
+      "author": "CR潮品沙龙工作室",
+      "content": "明天18号了敲钟了没",
+      "likes": 0,
+      "created_at": "1794935136",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056898196239228287",
+      "parent_comment_id": "",
+      "author": "好好先生",
+      "content": "呵呵/::)",
+      "likes": 0,
+      "created_at": "1794922136",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15054581501393701105",
+      "parent_comment_id": "",
+      "author": "阿静8280",
+      "content": "[抠鼻][抠鼻][抠鼻]",
+      "likes": 0,
+      "created_at": "1794645965",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15054444932322560794",
+      "parent_comment_id": "",
+      "author": "庄翔6789",
+      "content": "@元宝",
+      "likes": 0,
+      "created_at": "1794629684",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15054444998140233966",
+      "parent_comment_id": "15054444932322560794",
+      "author": "元宝",
+      "content": "55岁还能有这身肌肉线条，背后多年的自律真的藏不住，脱下西装站上舞台那一刻太有说服力了。",
+      "likes": 0,
+      "created_at": "1794629692",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15054077887215967133",
+      "parent_comment_id": "",
+      "author": "蓉蓉0257",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1794585929",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15053906106098583652",
+      "parent_comment_id": "",
+      "author": "莉莉2396",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1794565451",
       "content_unavailable": false,
       "media_only": true,
+      "replies": 0,
       "media_status": "analyzed",
+      "media_reason": "动态表情或图片待补取",
       "media_description": "卡通财神骑马图配“马上成功”祝福语，评论为空，结合视频语境为正面展示董事长健美状态，整体为积极祝福。",
       "visual_sentiment": "positive",
       "analysis_content": "图片或表情描述：卡通财神骑马图配“马上成功”祝福语，评论为空，结合视频语境为正面展示董事长健美状态，整体为积极祝福。"
     },
     {
-      "comment_id": "15054444932322560794",
-      "author": "庄翔6789",
-      "content": "@元宝",
-      "likes": 0,
-      "replies": 1,
-      "created_at": 1794629684,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15053747960861628556",
+      "parent_comment_id": "",
+      "author": "闫小风",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1794546599",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15056898196239228287",
-      "author": "好好先生",
-      "content": "呵呵/::)",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794922136,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15053549733584309050",
+      "parent_comment_id": "",
+      "author": "健康福",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1794522968",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15057007243638479518",
-      "author": "CR潮品沙龙工作室",
-      "content": "明天18号了敲钟了没",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794935136,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15053300821311817742",
+      "parent_comment_id": "",
+      "author": "袁袁",
+      "content": "厉害的董事长。[强][强][强][强][强][合十]",
+      "likes": 0,
+      "created_at": "1794493296",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15061044018716219946",
-      "author": "A0陈祖继",
-      "content": "18号的钟没敲响吗",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795416357,
       "platform": "channels",
-      "content_unavailable": false
+      "comment_id": "15053011858154064240",
+      "parent_comment_id": "",
+      "author": "诠释幸福",
+      "content": "祝万总健美创研，冠军赛第一名你是最棒的最牛逼克拉斯赢[强][强][强][强][强][强]",
+      "likes": 1,
+      "created_at": "1794458849",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15058025949893102516",
-      "author": "时代之虎",
-      "content": "今天敲钟，谢谢各位关注",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795056575,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15057268754126806537",
-      "author": "方圆88里",
-      "content": "今天敲钟吗？",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794966310,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052847739903412746",
-      "author": "祭酒",
-      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794439284,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15052984274773482746",
+      "parent_comment_id": "",
       "author": "bg8hhg ",
       "content": "赛道多啊",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794455561,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794455561",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15052842359593246156",
-      "author": "知心二姐",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794438643,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052692148198578260",
-      "author": "继武",
-      "content": "什么时候敲钟[呲牙]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794420736,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15054581501393701105",
-      "author": "阿静8280",
-      "content": "[抠鼻][抠鼻][抠鼻]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794645965,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052897705606257281",
-      "author": "卫海测控短剧",
-      "content": "[强]点赞赞赞赞[合十]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794445241,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052518145271011796",
-      "author": "人只要努力什么都会有的",
-      "content": "万董威武[玫瑰][玫瑰][玫瑰][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794399994,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052437402466261040",
-      "author": "卢金莲",
-      "content": "什么时候上市哈？",
+      "comment_id": "15052931408952691443",
+      "parent_comment_id": "",
+      "author": "淳安梓桐：王林法",
+      "content": "[强][强]",
       "likes": 1,
-      "replies": 0,
-      "created_at": 1794390368,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794449258",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15052378523863158063",
-      "author": "我们身边的健康小故事",
-      "content": "上市又不是上菜市场，老板能有个好身体才是担当责任[强]，很多企业家都si在了成功的路上",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794383349,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15054077887215967133",
-      "author": "蓉蓉0257",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794585929,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052837963300542607",
-      "author": "宋桂云",
-      "content": "[强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794438119,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15052926137418914249",
+      "parent_comment_id": "",
       "author": "龙怡山庄...",
-      "content": "[评论内容无法获取]",
+      "content": "[动画表情]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794448630,
-      "platform": "channels",
+      "created_at": "1794448630",
       "content_unavailable": false,
       "media_only": true,
+      "replies": 0,
       "media_status": "analyzed",
+      "media_reason": "动态表情或图片待补取",
       "media_description": "黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，表达赞赏与肯定。",
       "visual_sentiment": "positive",
       "analysis_content": "图片或表情描述：黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，表达赞赏与肯定。"
     },
     {
-      "comment_id": "15053747960861628556",
-      "author": "闫小风",
+      "platform": "channels",
+      "comment_id": "15052897705606257281",
+      "parent_comment_id": "",
+      "author": "卫海测控短剧",
+      "content": "[强]点赞赞赞赞[合十]",
+      "likes": 0,
+      "created_at": "1794445241",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052847739903412746",
+      "parent_comment_id": "",
+      "author": "祭酒",
+      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1794439284",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052842359593246156",
+      "parent_comment_id": "",
+      "author": "知心二姐",
       "content": "[强][强][强]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794546599,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794438643",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15053549733584309050",
-      "author": "健康福",
-      "content": "[强][强][强]",
+      "platform": "channels",
+      "comment_id": "15052837963300542607",
+      "parent_comment_id": "",
+      "author": "宋桂云",
+      "content": "[强][强][强][强]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794522968,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794438119",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15053300821311817742",
-      "author": "袁袁",
-      "content": "厉害的董事长。[强][强][强][强][强][合十]",
+      "platform": "channels",
+      "comment_id": "15052692148198578260",
+      "parent_comment_id": "",
+      "author": "继武",
+      "content": "什么时候敲钟[呲牙]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794493296,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794420736",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15052518145271011796",
+      "parent_comment_id": "",
+      "author": "人只要努力什么都会有的",
+      "content": "万董威武[玫瑰][玫瑰][玫瑰][强][强][强]",
+      "likes": 0,
+      "created_at": "1794399994",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052437402466261040",
+      "parent_comment_id": "",
+      "author": "卢金莲",
+      "content": "什么时候上市哈？",
+      "likes": 1,
+      "created_at": "1794390368",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052378523863158063",
+      "parent_comment_id": "",
+      "author": "我们身边的健康小故事",
+      "content": "上市又不是上菜市场，老板能有个好身体才是担当责任[强]，很多企业家都si在了成功的路上",
+      "likes": 1,
+      "created_at": "1794383349",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052291823904754825",
+      "parent_comment_id": "",
+      "author": "滑杨烘炒机械（前幼师）",
+      "content": "55岁状态正好[强]",
+      "likes": 2,
+      "created_at": "1794373014",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067470536137116151",
+      "parent_comment_id": "",
+      "author": "东哥有言",
+      "content": "自己叫自己董事长[呲牙]",
+      "likes": 0,
+      "created_at": "1796182457",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15052387052020108282",
+      "parent_comment_id": "",
       "author": "YJT1210",
       "content": "18号别忘了",
       "likes": 2,
-      "replies": 2,
-      "created_at": 1794384366,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15052343107065547955",
-      "author": "。",
-      "content": "钟还敲不敲了？",
-      "likes": 6,
-      "replies": 0,
-      "created_at": 1794379127,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056673937373862497",
-      "author": "蒋生",
-      "content": "期待明天如何应对[捂脸]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794895403,
-      "platform": "channels",
+      "created_at": "1794384366",
       "content_unavailable": false,
-      "parent_comment_id": "15052598047709399262"
+      "media_only": false,
+      "replies": 2
     },
     {
-      "comment_id": "15052928224453528834",
-      "author": "蒙牛爽爽奶",
-      "content": "十一月十八号",
-      "likes": 11,
-      "replies": 0,
-      "created_at": 1794448879,
       "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15052598047709399262"
-    },
-    {
-      "comment_id": "15058337049923750439",
-      "author": "-王-松-",
-      "content": "十八号了",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795093661,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15052598047709399262"
-    },
-    {
-      "comment_id": "15067064292856503748",
-      "author": "半山",
-      "content": "今天1号",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1796134029,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15052598047709399262"
-    },
-    {
-      "comment_id": "15067064529180827089",
-      "author": "半山",
-      "content": "美国时间还是17号",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1796134058,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15057292268710269219"
-    },
-    {
-      "comment_id": "15054444998140233966",
-      "author": "元宝",
-      "content": "55岁还能有这身肌肉线条，背后多年的自律真的藏不住，脱下西装站上舞台那一刻太有说服力了。",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794629692,
-      "platform": "channels",
-      "content_unavailable": false,
-      "parent_comment_id": "15054444932322560794"
-    },
-    {
       "comment_id": "15052990522223827494",
+      "parent_comment_id": "15052387052020108282",
       "author": "松竹含韵",
       "content": "[捂脸]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794456305,
-      "platform": "channels",
+      "created_at": "1794456305",
       "content_unavailable": false,
-      "parent_comment_id": "15052387052020108282"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
       "comment_id": "15052944570628311041",
+      "parent_comment_id": "15052387052020108282",
       "author": "封岗",
       "content": "[呲牙][呲牙][呲牙]",
       "likes": 1,
-      "replies": 0,
-      "created_at": 1794450827,
-      "platform": "channels",
+      "created_at": "1794450827",
       "content_unavailable": false,
-      "parent_comment_id": "15052387052020108282"
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052343107065547955",
+      "parent_comment_id": "",
+      "author": "。",
+      "content": "钟还敲不敲了？",
+      "likes": 6,
+      "created_at": "1794379127",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
-  "primary_count": 35,
+  "primary_count": 36,
   "reply_count": 8,
-  "reply_pages": 1,
-  "source": "tikhub",
+  "reply_pages": 0,
+  "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体呈现正面、中性、负面并存的态势，其中正面评论18条、中性10条、负面15条。正面评论多表达对董事长健康、自律的赞美和支持；负面评论集中在对上市敲钟的催促、质疑和嘲讽；中性评论多为普通提问或含义不明的表情。",
+    "overall": "本批评论中，部分用户对董事长健美状态表达赞美和支持，但多条评论围绕敲钟上市进行催促和质疑，整体情绪偏负面。分类计数显示正面18条、中性14条、负面12条。",
     "negatives": [
       {
         "number": 1,
-        "reason": "询问敲钟时间，结合语境隐含催促和质疑上市进展"
-      },
-      {
-        "number": 2,
-        "reason": "强调18号，暗示承诺未兑现，表达催促和失望"
+        "reason": "催促敲钟，隐含质疑"
       },
       {
         "number": 4,
-        "reason": "质疑上市真实性，要求提供材料，表达不信任"
+        "reason": "强调日期，暗示未敲钟，质疑"
+      },
+      {
+        "number": 7,
+        "reason": "强调18号，暗示未敲钟，质疑"
+      },
+      {
+        "number": 9,
+        "reason": "质疑上市准备，要求材料"
       },
       {
         "number": 11,
-        "reason": "引用他人吹嘘言论，带有嘲讽意味"
+        "reason": "嘲讽自比马云"
       },
       {
-        "number": 14,
-        "reason": "呵呵表情，表达嘲讽或不满"
+        "number": 13,
+        "reason": "质疑敲钟未响"
       },
       {
-        "number": 15,
-        "reason": "催促敲钟，质疑进展"
-      },
-      {
-        "number": 16,
-        "reason": "质疑18号未敲钟，表达失望和嘲讽"
+        "number": 17,
+        "reason": "催促敲钟，质疑"
       },
       {
         "number": 18,
-        "reason": "询问今天是否敲钟，隐含催促和质疑"
-      },
-      {
-        "number": 22,
-        "reason": "询问敲钟时间，隐含催促和质疑"
-      },
-      {
-        "number": 23,
-        "reason": "抠鼻表情，表达嘲讽或不屑"
-      },
-      {
-        "number": 26,
-        "reason": "询问上市时间，隐含催促和质疑"
-      },
-      {
-        "number": 34,
-        "reason": "提醒18号别忘了，隐含催促和质疑"
+        "reason": "呵呵表达嘲讽"
       },
       {
         "number": 35,
-        "reason": "质问是否敲钟，表达催促和失望"
+        "reason": "催促敲钟，质疑"
       },
       {
-        "number": 36,
-        "reason": "期待如何应对，带有嘲讽和看戏意味"
+        "number": 40,
+        "reason": "嘲讽自称董事长"
       },
       {
-        "number": 38,
-        "reason": "强调18号了，暗示承诺未兑现，表达催促"
+        "number": 41,
+        "reason": "提醒18号，隐含催促质疑"
+      },
+      {
+        "number": 44,
+        "reason": "质疑敲钟是否进行"
       }
     ],
     "positive_count": 18,
-    "neutral_count": 10,
-    "analyzed_count": 43,
+    "neutral_count": 14,
+    "analyzed_count": 44,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
