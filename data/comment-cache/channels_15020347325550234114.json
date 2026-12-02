@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15020347325550234114",
-  "started_at": 1796192250,
-  "completed_at": 1796192332,
+  "started_at": 1796197896,
+  "completed_at": 1796197914,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -33,36 +33,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15020424318273391044",
-      "parent_comment_id": "",
-      "author": "转身已陌路1735",
-      "content": "不知道这饼吃的到吗",
-      "likes": 15,
-      "created_at": "1790574111",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15020409296503512143",
       "parent_comment_id": "",
       "author": "无敌飞鹰",
       "content": "大，大，大，很大的！！！",
       "likes": 6,
       "created_at": "1790572321",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15020619920005733744",
-      "parent_comment_id": "",
-      "author": "青哥[礼物]",
-      "content": "财富断路，伙伴难过[捂脸]",
-      "likes": 5,
-      "created_at": "1790597429",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -110,36 +86,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15020595556484058685",
-      "parent_comment_id": "",
-      "author": "顺风顺水",
-      "content": "不让伙伴幸福了",
-      "likes": 3,
-      "created_at": "1790594524",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15020523394684886465",
       "parent_comment_id": "",
       "author": "知心二姐",
       "content": "[强][强][强]",
       "likes": 3,
       "created_at": "1790585922",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030814661608475819",
-      "parent_comment_id": "",
-      "author": "A汉腾塑...",
-      "content": "做点实事吧，把我们投资的本钱还给我们吧，10年了",
-      "likes": 0,
-      "created_at": "1791812737",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -218,18 +170,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15020981094987864928",
-      "parent_comment_id": "",
-      "author": "一一",
-      "content": "不知道这饼吃的到吗？",
-      "likes": 1,
-      "created_at": "1790640484",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15020759723016133672",
       "parent_comment_id": "",
       "author": "李世友2846",
@@ -263,23 +203,6 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15020624226469087312",
-      "parent_comment_id": "",
-      "author": "啊老憨",
-      "content": "[动画表情]",
-      "likes": 2,
-      "created_at": "1790597942",
-      "content_unavailable": false,
-      "media_only": true,
-      "replies": 0,
-      "media_status": "analyzed",
-      "media_reason": "动态表情或图片待补取",
-      "media_description": "人物面部特写连续帧，底部文字“切~”配合视频文案中“信任他的人从未失望”的夸张承诺，表达不屑与质疑，属于反讽。",
-      "visual_sentiment": "negative",
-      "analysis_content": "图片或表情描述：人物面部特写连续帧，底部文字“切~”配合视频文案中“信任他的人从未失望”的夸张承诺，表达不屑与质疑，属于反讽。"
     },
     {
       "platform": "channels",
@@ -342,42 +265,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 26,
+  "primary_count": 20,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，多为点赞表情和祝福语；少数评论质疑承诺兑现、催促还钱，属负面；个别表情或短句含义不明，判为中性。计数：正面17条，中性4条，负面6条。",
-    "negatives": [
-      {
-        "number": 3,
-        "reason": "质疑承诺能否兑现，含嘲讽"
-      },
-      {
-        "number": 5,
-        "reason": "反讽公司承诺，表达不满"
-      },
-      {
-        "number": 9,
-        "reason": "反讽公司承诺，表达不满"
-      },
-      {
-        "number": 11,
-        "reason": "催促还钱，质疑公司十年未兑现"
-      },
-      {
-        "number": 18,
-        "reason": "质疑承诺能否兑现，含嘲讽"
-      },
-      {
-        "number": 22,
-        "reason": "表情图片分析"
-      }
-    ],
+    "overall": "本批评论整体氛围积极支持，以正面表情和祝福为主，无明显负面内容；其中正面17条、中性4条、负面0条。",
+    "negatives": [],
     "positive_count": 17,
     "neutral_count": 4,
-    "analyzed_count": 27,
+    "analyzed_count": 21,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
