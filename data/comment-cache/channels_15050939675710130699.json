@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15050939675710130699",
-  "started_at": 1796191771,
-  "completed_at": 1796191780,
+  "started_at": 1796201257,
+  "completed_at": 1796201278,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -129,18 +129,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057332262525934432",
-      "parent_comment_id": "",
-      "author": "一路向北",
-      "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
-      "likes": 0,
-      "created_at": "1794973881",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15056305682908843246",
       "parent_comment_id": "",
       "author": "刘振国7777",
@@ -186,18 +174,6 @@
       "content": "当然了   有钱人都怕死",
       "likes": 0,
       "created_at": "1794276509",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051477781011766664",
-      "parent_comment_id": "",
-      "author": "梦非1235",
-      "content": "还有七天就上市了，厉害了[Doge][Doge][Doge]",
-      "likes": 0,
-      "created_at": "1794275972",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -276,18 +252,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15051396664394975497",
-      "parent_comment_id": "",
-      "author": "狮子座小夏夏",
-      "content": "啥时候敲钟",
-      "likes": 0,
-      "created_at": "1794266303",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15051380010708438113",
       "parent_comment_id": "",
       "author": "狗学猫叫",
@@ -354,18 +318,6 @@
       "content": "不想说太多了",
       "likes": 0,
       "created_at": "1794250724",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051228812447910990",
-      "parent_comment_id": "",
-      "author": "李猛17604109094",
-      "content": "后来呢？还不是七八十岁就死了？还能活一百二十岁啊？",
-      "likes": 0,
-      "created_at": "1794246293",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -503,34 +455,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 34,
+  "primary_count": 30,
   "reply_count": 7,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以中性为主（27条），多为陈述或提问；正面评论9条，主要表达支持、赞美和鼓励；负面评论4条，主要涉及对公司上市进展的质疑、催促和嘲讽。",
+    "overall": "本批评论整体情绪偏中性，包含部分正面支持与鼓励，负面评论较少，主要为对健身的贬损。",
     "negatives": [
       {
-        "number": 11,
-        "reason": "对公司上市进展的质疑和嘲讽"
-      },
-      {
-        "number": 16,
-        "reason": "对上市进展的嘲讽"
-      },
-      {
-        "number": 23,
-        "reason": "对公司上市进展的催促和质疑"
-      },
-      {
-        "number": 30,
-        "reason": "带有嘲讽和贬损语气"
+        "number": 2,
+        "reason": "贬损健身，含嘲讽意味"
       }
     ],
     "positive_count": 9,
-    "neutral_count": 27,
-    "analyzed_count": 40,
+    "neutral_count": 26,
+    "analyzed_count": 36,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
