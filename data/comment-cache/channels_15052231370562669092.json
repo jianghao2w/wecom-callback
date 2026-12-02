@@ -1,7 +1,11 @@
 {
-  "status": "collecting",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15052231370562669092",
+  "started_at": 1796175771,
+  "completed_at": 1796175788,
+  "pages": 3,
+  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15052598047709399262",
@@ -11,9 +15,7 @@
       "replies": 4,
       "created_at": 1794409519,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": true
+      "content_unavailable": false
     },
     {
       "comment_id": "15057292268710269219",
@@ -23,21 +25,7 @@
       "replies": 1,
       "created_at": 1794969113,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15067064529180827089",
-          "author": "半山",
-          "content": "美国时间还是17号",
-          "likes": 0,
-          "replies": 0,
-          "created_at": 1796134058,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15057292268710269219"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052930625352113478",
@@ -47,9 +35,7 @@
       "replies": 0,
       "created_at": 1794449165,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15054429018062920348",
@@ -59,9 +45,7 @@
       "replies": 0,
       "created_at": 1794627787,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052931408952691443",
@@ -71,9 +55,7 @@
       "replies": 0,
       "created_at": 1794449258,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15064880692972293377",
@@ -83,9 +65,7 @@
       "replies": 0,
       "created_at": 1795873724,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053011858154064240",
@@ -95,9 +75,7 @@
       "replies": 0,
       "created_at": 1794458849,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15058818829960088802",
@@ -107,9 +85,7 @@
       "replies": 0,
       "created_at": 1795151094,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052259923163684380",
@@ -119,9 +95,7 @@
       "replies": 0,
       "created_at": 1794369211,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052291823904754825",
@@ -131,9 +105,7 @@
       "replies": 0,
       "created_at": 1794373014,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15066863558153083868",
@@ -143,9 +115,7 @@
       "replies": 0,
       "created_at": 1796110100,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053906106098583652",
@@ -160,9 +130,7 @@
       "media_status": "analyzed",
       "media_description": "卡通财神骑马图配“马上成功”祝福语，评论为空，结合视频语境为正面展示董事长健美状态，整体为积极祝福。",
       "visual_sentiment": "positive",
-      "analysis_content": "图片或表情描述：卡通财神骑马图配“马上成功”祝福语，评论为空，结合视频语境为正面展示董事长健美状态，整体为积极祝福。",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "analysis_content": "图片或表情描述：卡通财神骑马图配“马上成功”祝福语，评论为空，结合视频语境为正面展示董事长健美状态，整体为积极祝福。"
     },
     {
       "comment_id": "15054444932322560794",
@@ -172,21 +140,7 @@
       "replies": 1,
       "created_at": 1794629684,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [
-        {
-          "comment_id": "15054444998140233966",
-          "author": "元宝",
-          "content": "55岁还能有这身肌肉线条，背后多年的自律真的藏不住，脱下西装站上舞台那一刻太有说服力了。",
-          "likes": 0,
-          "replies": 0,
-          "created_at": 1794629692,
-          "platform": "channels",
-          "content_unavailable": false,
-          "parent_comment_id": "15054444932322560794"
-        }
-      ],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15056898196239228287",
@@ -196,9 +150,7 @@
       "replies": 0,
       "created_at": 1794922136,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15057007243638479518",
@@ -208,9 +160,7 @@
       "replies": 0,
       "created_at": 1794935136,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15061044018716219946",
@@ -220,9 +170,7 @@
       "replies": 0,
       "created_at": 1795416357,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15058025949893102516",
@@ -232,9 +180,7 @@
       "replies": 0,
       "created_at": 1795056575,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15057268754126806537",
@@ -244,9 +190,7 @@
       "replies": 0,
       "created_at": 1794966310,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052847739903412746",
@@ -256,9 +200,7 @@
       "replies": 0,
       "created_at": 1794439284,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052984274773482746",
@@ -268,9 +210,7 @@
       "replies": 0,
       "created_at": 1794455561,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052842359593246156",
@@ -280,9 +220,7 @@
       "replies": 0,
       "created_at": 1794438643,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052692148198578260",
@@ -292,9 +230,7 @@
       "replies": 0,
       "created_at": 1794420736,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15054581501393701105",
@@ -304,9 +240,7 @@
       "replies": 0,
       "created_at": 1794645965,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052897705606257281",
@@ -316,9 +250,7 @@
       "replies": 0,
       "created_at": 1794445241,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052518145271011796",
@@ -328,9 +260,7 @@
       "replies": 0,
       "created_at": 1794399994,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052437402466261040",
@@ -340,9 +270,7 @@
       "replies": 0,
       "created_at": 1794390368,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052378523863158063",
@@ -352,9 +280,7 @@
       "replies": 0,
       "created_at": 1794383349,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15054077887215967133",
@@ -364,9 +290,7 @@
       "replies": 0,
       "created_at": 1794585929,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052837963300542607",
@@ -376,9 +300,7 @@
       "replies": 0,
       "created_at": 1794438119,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15052926137418914249",
@@ -393,9 +315,7 @@
       "media_status": "analyzed",
       "media_description": "黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，表达赞赏与肯定。",
       "visual_sentiment": "positive",
-      "analysis_content": "图片或表情描述：黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，表达赞赏与肯定。",
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "analysis_content": "图片或表情描述：黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，表达赞赏与肯定。"
     },
     {
       "comment_id": "15053747960861628556",
@@ -405,9 +325,7 @@
       "replies": 0,
       "created_at": 1794546599,
       "platform": "channels",
-      "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "content_unavailable": false
     },
     {
       "comment_id": "15053549733584309050",
@@ -417,14 +335,208 @@
       "replies": 0,
       "created_at": 1794522968,
       "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15053300821311817742",
+      "author": "袁袁",
+      "content": "厉害的董事长。[强][强][强][强][强][合十]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794493296,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15052387052020108282",
+      "author": "YJT1210",
+      "content": "18号别忘了",
+      "likes": 2,
+      "replies": 2,
+      "created_at": 1794384366,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15052343107065547955",
+      "author": "。",
+      "content": "钟还敲不敲了？",
+      "likes": 6,
+      "replies": 0,
+      "created_at": 1794379127,
+      "platform": "channels",
+      "content_unavailable": false
+    },
+    {
+      "comment_id": "15056673937373862497",
+      "author": "蒋生",
+      "content": "期待明天如何应对[捂脸]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794895403,
+      "platform": "channels",
       "content_unavailable": false,
-      "_inline_replies": [],
-      "_fetch_replies": false
+      "parent_comment_id": "15052598047709399262"
+    },
+    {
+      "comment_id": "15052928224453528834",
+      "author": "蒙牛爽爽奶",
+      "content": "十一月十八号",
+      "likes": 11,
+      "replies": 0,
+      "created_at": 1794448879,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15052598047709399262"
+    },
+    {
+      "comment_id": "15058337049923750439",
+      "author": "-王-松-",
+      "content": "十八号了",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795093661,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15052598047709399262"
+    },
+    {
+      "comment_id": "15067064292856503748",
+      "author": "半山",
+      "content": "今天1号",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796134029,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15052598047709399262"
+    },
+    {
+      "comment_id": "15067064529180827089",
+      "author": "半山",
+      "content": "美国时间还是17号",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1796134058,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15057292268710269219"
+    },
+    {
+      "comment_id": "15054444998140233966",
+      "author": "元宝",
+      "content": "55岁还能有这身肌肉线条，背后多年的自律真的藏不住，脱下西装站上舞台那一刻太有说服力了。",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794629692,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15054444932322560794"
+    },
+    {
+      "comment_id": "15052990522223827494",
+      "author": "松竹含韵",
+      "content": "[捂脸]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1794456305,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15052387052020108282"
+    },
+    {
+      "comment_id": "15052944570628311041",
+      "author": "封岗",
+      "content": "[呲牙][呲牙][呲牙]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1794450827,
+      "platform": "channels",
+      "content_unavailable": false,
+      "parent_comment_id": "15052387052020108282"
     }
   ],
-  "pages": 2,
-  "cursor": 0,
-  "last_buffer": "CpkDCP///////////wEY3pHU48HF5PLQARijotjdqfGP+9ABGMa62IXmlLDz0AEYnLXk7+HthPbQARjzlciXzauw89ABGIGahILFpc2I0QEY8JKQ6P3QwvPQARjimfDFjf7q/dABGJy8lNjl1Jfy0AEYiZnwmp31nvLQARjct/i3wZKQjNEBGOSQ3ICD+4310AEYmpaQjve8iPbQARj/urywp6S2+tABGJ61uMyAis/60AEYqrTo0M/35IHRARi0l/iPodq2/NABGIm8xIr7xIr70AEYipTw18GonfPQARj6uajbma6889ABGMy7iLz2i5zz0AEY1LDAtZn4+fLQARjxkfTFzsOn9tABGIG10Lfa1qjz0AEY1LOAgIaw0vLQARiwsLjOj4LA8tABGK+a1NzD0LLy0AEYnbfIxMGCtfXQARiPsayA/Yub89ABGMmzsJiXkq/z0AEYjLGsi7KA6vTQARi6luD3m/e89NABGNy3+LfBkpCM0QEYgZqEgsWlzYjRARiqtOjQz/fkgdEBMAE4////////////AQ==",
-  "source_version": 3,
-  "updated_at": 1796175782
+  "primary_count": 35,
+  "reply_count": 8,
+  "reply_pages": 1,
+  "source": "tikhub",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体呈现正面、中性、负面并存的态势，其中正面评论18条、中性10条、负面15条。正面评论多表达对董事长健康、自律的赞美和支持；负面评论集中在对上市敲钟的催促、质疑和嘲讽；中性评论多为普通提问或含义不明的表情。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "询问敲钟时间，结合语境隐含催促和质疑上市进展"
+      },
+      {
+        "number": 2,
+        "reason": "强调18号，暗示承诺未兑现，表达催促和失望"
+      },
+      {
+        "number": 4,
+        "reason": "质疑上市真实性，要求提供材料，表达不信任"
+      },
+      {
+        "number": 11,
+        "reason": "引用他人吹嘘言论，带有嘲讽意味"
+      },
+      {
+        "number": 14,
+        "reason": "呵呵表情，表达嘲讽或不满"
+      },
+      {
+        "number": 15,
+        "reason": "催促敲钟，质疑进展"
+      },
+      {
+        "number": 16,
+        "reason": "质疑18号未敲钟，表达失望和嘲讽"
+      },
+      {
+        "number": 18,
+        "reason": "询问今天是否敲钟，隐含催促和质疑"
+      },
+      {
+        "number": 22,
+        "reason": "询问敲钟时间，隐含催促和质疑"
+      },
+      {
+        "number": 23,
+        "reason": "抠鼻表情，表达嘲讽或不屑"
+      },
+      {
+        "number": 26,
+        "reason": "询问上市时间，隐含催促和质疑"
+      },
+      {
+        "number": 34,
+        "reason": "提醒18号别忘了，隐含催促和质疑"
+      },
+      {
+        "number": 35,
+        "reason": "质问是否敲钟，表达催促和失望"
+      },
+      {
+        "number": 36,
+        "reason": "期待如何应对，带有嘲讽和看戏意味"
+      },
+      {
+        "number": 38,
+        "reason": "强调18号了，暗示承诺未兑现，表达催促"
+      }
+    ],
+    "positive_count": 18,
+    "neutral_count": 10,
+    "analyzed_count": 43,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "真的不可思议？这个是我们的55岁的董事长，脱下西装就是健美冠军，状态碾压一众年轻人！！！#万全通 #新健康运动 #健康运动 ",
+    "create_time": 1794365807,
+    "account_name": "万董健身日记"
+  }
 }
