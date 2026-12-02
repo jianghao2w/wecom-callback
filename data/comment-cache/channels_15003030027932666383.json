@@ -1,7 +1,211 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15003030027932666383",
-  "started_at": 1796191379,
-  "error": ""
+  "started_at": 1796193311,
+  "completed_at": 1796193332,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15060674984895711398",
+      "parent_comment_id": "",
+      "author": "笑口常开",
+      "content": "[爱心][爱心][爱心][爱心][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1795372365",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15059495810265258608",
+      "parent_comment_id": "",
+      "author": "卫海测控短剧",
+      "content": "[合十]",
+      "likes": 0,
+      "created_at": "1795231796",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15030006725602515041",
+      "parent_comment_id": "",
+      "author": "杨保海国邦饲料",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1791716423",
+      "content_unavailable": false,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "analyzed",
+      "media_reason": "动态表情或图片待补取",
+      "media_description": "黄色描边大拇指点赞图案，配文“黄金赞 榜样 盘锦”，结合运动拼搏文案，表达点赞与鼓励。",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：黄色描边大拇指点赞图案，配文“黄金赞 榜样 盘锦”，结合运动拼搏文案，表达点赞与鼓励。"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15018983454486568264",
+      "parent_comment_id": "",
+      "author": "朱君",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1790402347",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15008628204763355291",
+      "parent_comment_id": "",
+      "author": "[emoji]天使的翅膀[emoji]",
+      "content": "爱拼才会赢/:strong/:strong/:strong/:strong/:strong",
+      "likes": 0,
+      "created_at": "1789167905",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15006578621769979957",
+      "parent_comment_id": "",
+      "author": "知心二姐",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1788923576",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15005015118255753531",
+      "parent_comment_id": "",
+      "author": "谭翠兰",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1788737191",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15003930544251738765",
+      "parent_comment_id": "",
+      "author": "胜霞数字店",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1788607900",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15003241018877680972",
+      "parent_comment_id": "",
+      "author": "闫小风",
+      "content": "[爱心][爱心][爱心][强][强][强]",
+      "likes": 0,
+      "created_at": "1788525702",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15003225320402590206",
+      "parent_comment_id": "",
+      "author": "振良",
+      "content": "三大项是多少？",
+      "likes": 0,
+      "created_at": "1788523831",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15003200564010027975",
+      "parent_comment_id": "",
+      "author": "李靖春1丨",
+      "content": "[强][强][强][强][强][玫瑰][玫瑰][玫瑰]",
+      "likes": 0,
+      "created_at": "1788520880",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15003170358431718311",
+      "parent_comment_id": "",
+      "author": "于荣珍",
+      "content": "[强][强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1788517279",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15003147575906278688",
+      "parent_comment_id": "",
+      "author": "宋桂云",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1788514563",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15007405510379576410",
+      "parent_comment_id": "",
+      "author": "芝麻开花一",
+      "content": "[衰][衰]",
+      "likes": 0,
+      "created_at": "1789022148",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 14,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面鼓励为主，包含点赞、强、爱心等表情；中性评论为普通提问，负面评论为衰表情。",
+    "negatives": [
+      {
+        "number": 14,
+        "reason": "衰表情表达贬损或失望"
+      }
+    ],
+    "positive_count": 11,
+    "neutral_count": 2,
+    "analyzed_count": 14,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "年龄只不过是个数字，55 岁照样敢拼赛场！！！#万全通 #新健康运动 #健康运动 ",
+    "create_time": 1788500550,
+    "account_name": "万董健身日记"
+  }
 }
