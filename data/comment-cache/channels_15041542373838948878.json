@@ -1,7 +1,105 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15041542373838948878",
-  "started_at": 1796191221,
-  "error": ""
+  "started_at": 1796192071,
+  "completed_at": 1796192127,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15043727532448353884",
+      "parent_comment_id": "",
+      "author": "俐",
+      "content": "不懂 AI 的养生馆，未来 5 年很难活下去！！#万全通 #新健康运动 #AI养生 #健康",
+      "likes": 0,
+      "created_at": "1793352071",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15043018364505820475",
+      "parent_comment_id": "",
+      "author": "悟道1476",
+      "content": "[捂脸]",
+      "likes": 0,
+      "created_at": "1793267531",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042307142115204557",
+      "parent_comment_id": "",
+      "author": "安仲平",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1793182747",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042248764232834453",
+      "parent_comment_id": "",
+      "author": "幸福",
+      "content": "[强][强][强][强]",
+      "likes": 1,
+      "created_at": "1793175788",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042147626339474250",
+      "parent_comment_id": "",
+      "author": "任生会",
+      "content": "讲的太对了[强]",
+      "likes": 0,
+      "created_at": "1793163731",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15041605766040784426",
+      "parent_comment_id": "",
+      "author": "Al万炁堂燕子康康盗龄馆",
+      "content": "Al养生馆#新健康运动#万炁堂",
+      "likes": 0,
+      "created_at": "1793099137",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 6,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体情绪偏正面，以点赞和赞同等支持性表达为主，另有部分普通陈述或含义不明的内容，未出现负面评论。",
+    "negatives": [],
+    "positive_count": 3,
+    "neutral_count": 3,
+    "analyzed_count": 6,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "不懂 AI 的养生馆，未来 5 年很难活下去！！#万全通 #新健康运动 #AI养生 #健康",
+    "create_time": 1793091580,
+    "account_name": "万董健身日记"
+  }
 }
