@@ -412,6 +412,7 @@ SCHEDULE_TICK_LOCK = threading.Lock()
 MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6ec0edfd6525f7eb260e6@finder'
 MONITORED_CHANNEL_NAME = '万董健身日记'
 CHANNELS_OFFICIAL_READ = os.environ.get('CHANNELS_OFFICIAL_READ', '') == '1'
+MONITORING_PAUSED = os.environ.get('MONITORING_PAUSED', '1') != '0'
 
 
 def monitored_channel_browser():
@@ -455,6 +456,8 @@ def fetch_monitored_channel_works(now):
 
 
 def channel_sync_loop():
+    if MONITORING_PAUSED:
+        return
     while True:
         try:
             now = int(time.time())
@@ -835,6 +838,8 @@ def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
             seen.add(cursor)
 
 def collect_target(platform, content_id, chat_id="", on_complete=None, first_run=False):
+    if MONITORING_PAUSED:
+        return False
     key = (str(platform), str(content_id))
     with COLLECTION_LOCK:
         if key in COLLECTING:
@@ -965,7 +970,7 @@ def trigger_dify(content, mode="register", chat_id=""):
         return False
 
 def run_monitor_tick():
-    if not APPROVAL_DB_PATH or not SCHEDULE_TICK_LOCK.acquire(blocking=False):
+    if MONITORING_PAUSED or not APPROVAL_DB_PATH or not SCHEDULE_TICK_LOCK.acquire(blocking=False):
         return
     try:
         with COLLECTION_LOCK:
@@ -1014,7 +1019,8 @@ def reply_to_group(message):
 # ===== 路由 =====
 @app.route('/healthz', methods=['GET'])
 def health():
-    return jsonify({"ok": True, "service": "wecom-callback", "targets": len(load_targets())})
+    return jsonify({"ok": True, "service": "wecom-callback", "targets": len(load_targets()),
+                    "monitoring_paused": MONITORING_PAUSED})
 
 @app.route('/targets', methods=['GET'])
 def targets_api():
@@ -1297,6 +1303,8 @@ def collect_api():
     """异步刷新一个作品的完整评论；请求立即返回，采集完成后再触发 Dify。"""
     if not api_authorized():
         return jsonify({"error": "unauthorized"}), 403
+    if MONITORING_PAUSED:
+        return jsonify({"accepted": False, "error": "monitoring paused"}), 503
     data = request.get_json(silent=True) or {}
     platform = str(data.get('platform', '')).strip()
     content_id = str(data.get('id') or data.get('content_id') or '').strip()
@@ -1539,6 +1547,8 @@ def route_cloud_confirmation(batch_id):
 
 
 def handle_registration(content, chat_id):
+    if MONITORING_PAUSED:
+        return
     try:
         platform, content_id = extract_platform_and_id(content)
         if not platform or not content_id:
@@ -1602,8 +1612,9 @@ if __name__ == '__main__':
     print(f"端口: {port}")
     print(f"Webhook: {'已配置' if WECOM_BOT_WEBHOOK else '未配置'}")
     print(f"Dify API: {'已配置' if DIFY_API_URL else '未配置'}")
-    threading.Thread(target=monitor_loop, daemon=True).start()
-    if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
+    if not MONITORING_PAUSED:
+        threading.Thread(target=monitor_loop, daemon=True).start()
+    if not MONITORING_PAUSED and APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
         threading.Thread(target=channel_sync_loop, daemon=True, name='channel-account-sync').start()
     if APPROVAL_DB_PATH and APPROVAL_API_TOKEN and APPROVAL_CHAT_ID and WECOM_BOT_WEBHOOK and os.environ.get('RAILWAY_PUBLIC_DOMAIN'):
         cloud_moderation = CloudAccounts(APPROVAL_DB_PATH,
