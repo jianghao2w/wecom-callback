@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14997865840191736328",
-  "started_at": 1796193465,
-  "completed_at": 1796193467,
+  "started_at": 1796199637,
+  "completed_at": 1796199654,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -45,18 +45,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "14998153304692824427",
-      "parent_comment_id": "",
-      "author": "有信念就有理想努力吧",
-      "content": "用事实证明一下，都付出了答应我们的能不能实现，",
-      "likes": 1,
-      "created_at": "1787919200",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "14998025828786182324",
       "parent_comment_id": "",
       "author": "李玉",
@@ -92,22 +80,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 7,
+  "primary_count": 6,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，多数为点赞和感谢；仅有一条对承诺兑现提出质疑，属负面。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "要求用事实证明并质疑承诺能否兑现，含质疑与催促"
-      }
-    ],
+    "overall": "本批评论均为点赞、合十表情或对万董的慰问，整体情绪积极正面，无负面或中性内容。",
+    "negatives": [],
     "positive_count": 6,
     "neutral_count": 0,
-    "analyzed_count": 7,
+    "analyzed_count": 6,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
