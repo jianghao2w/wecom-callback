@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15052961690687834651",
-  "started_at": 1796191049,
-  "completed_at": 1796191088,
+  "started_at": 1796201017,
+  "completed_at": 1796201021,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -492,6 +492,18 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15067567875108969788",
+      "parent_comment_id": "",
+      "author": "氦氖氩氪氙氡",
+      "content": "多吃块肉资金链就断了",
+      "likes": 0,
+      "created_at": "1796194061",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15067364457642855129",
       "parent_comment_id": "",
       "author": "马东东",
@@ -599,25 +611,25 @@
       "replies": 0
     }
   ],
-  "primary_count": 45,
+  "primary_count": 46,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪偏负面，正面评论以点赞表情和称赞为主，但存在大量对上市承诺的质疑催促、对外貌和言行的嘲讽及人身攻击，负面情绪明显；中性评论占比较少。",
+    "overall": "本批评论整体情绪偏负面，负面评论21条多于正面18条和中性10条。正面内容以点赞表情和称赞为主；负面内容集中在对上市承诺的质疑催促，以及对当事人身材言行的嘲讽与人身攻击。",
     "negatives": [
       {
         "number": 1,
-        "reason": "以捂脸表情嘲讽敲钟上市的说法，含质疑意味"
+        "reason": "以捂脸表情调侃敲钟上市，含质疑嘲讽意味"
       },
       {
         "number": 6,
-        "reason": "质问上市进展，含质疑催促"
+        "reason": "追问上市，含质疑催促"
       },
       {
         "number": 8,
-        "reason": "追问上市去向，质疑进展"
+        "reason": "质问上市去向，含质疑催促"
       },
       {
         "number": 10,
@@ -625,11 +637,11 @@
       },
       {
         "number": 12,
-        "reason": "催促询问上市时间，含质疑"
+        "reason": "追问上市时间，含催促质疑"
       },
       {
         "number": 13,
-        "reason": "讽刺不再提11月18日，质疑承诺"
+        "reason": "嘲讽不再提11月18日上市承诺"
       },
       {
         "number": 16,
@@ -637,64 +649,64 @@
       },
       {
         "number": 21,
-        "reason": "贬损外貌，指出肚腩露出"
+        "reason": "贬损身材，含嘲讽"
       },
       {
         "number": 23,
-        "reason": "以憨笑表情反复刷屏，嘲讽上市说法"
+        "reason": "以憨笑表情反复调侃上市，含嘲讽"
       },
       {
         "number": 24,
-        "reason": "以捂脸表情讽刺日期说法，含质疑"
-      },
-      {
-        "number": 31,
-        "reason": "贬损外貌，称看着不年轻"
+        "reason": "以捂脸表情调侃18号，含嘲讽"
       },
       {
         "number": 39,
-        "reason": "讽刺“充钱就可以”，含嘲讽贬损"
+        "reason": "“充钱就可以了”含讽刺贬损"
       },
       {
         "number": 41,
-        "reason": "人身攻击，称其心理变态"
+        "reason": "嘲讽资金链脆弱"
       },
       {
         "number": 42,
-        "reason": "恶意质疑其为刑满释放人员，属诽谤"
+        "reason": "人身攻击，称其心理变态"
       },
       {
         "number": 43,
-        "reason": "贬损并喊开除，含攻击性"
+        "reason": "恶意诽谤，称其为刑满释放人员"
       },
       {
         "number": 44,
-        "reason": "嘲讽其小家子气、装模作样"
+        "reason": "贬损并喊开除，含攻击"
       },
       {
         "number": 45,
-        "reason": "贬损宴请不伦不类"
+        "reason": "质疑其小家子气、装"
       },
       {
         "number": 46,
-        "reason": "嘲讽其时刻都在装"
+        "reason": "贬损宴请不伦不类"
       },
       {
         "number": 47,
-        "reason": "暗讽其活在自己世界，含贬损"
+        "reason": "嘲讽时刻都在装"
       },
       {
         "number": 48,
-        "reason": "揣测其身体有毛病，含贬损"
+        "reason": "贬损其活在自己世界里"
       },
       {
         "number": 49,
-        "reason": "人身攻击，称其自大不礼貌"
+        "reason": "揣测身体有毛病，含贬损"
+      },
+      {
+        "number": 50,
+        "reason": "贬损其自大不礼貌"
       }
     ],
     "positive_count": 18,
-    "neutral_count": 9,
-    "analyzed_count": 48,
+    "neutral_count": 10,
+    "analyzed_count": 49,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
