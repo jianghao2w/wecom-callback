@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14997157796122724877",
-  "started_at": 1796193474,
-  "completed_at": 1796193488,
+  "started_at": 1796199697,
+  "completed_at": 1796199714,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -69,18 +69,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001411170552126768",
-      "parent_comment_id": "",
-      "author": "曾祥益健身教练",
-      "content": "身材确实好 这个年龄确实难的  但也确实比不赢台上的几个 拿冠军纯属人情世故",
-      "likes": 0,
-      "created_at": "1788307567",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "14997950950093494635",
       "parent_comment_id": "",
       "author": "昊罡",
@@ -128,22 +116,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 10,
+  "primary_count": 9,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，多为表情点赞和赞美；仅有一条质疑冠军含金量，属负面；另有一条含义不明，为中性。",
-    "negatives": [
-      {
-        "number": 6,
-        "reason": "称拿冠军纯属人情世故，质疑比赛公正性并贬损成绩"
-      }
-    ],
+    "overall": "本批评论整体情绪积极正面，以表情符号表达的支持与赞美为主，共8条正面、1条中性、0条负面；仅有一条含义不明的普通陈述。",
+    "negatives": [],
     "positive_count": 8,
     "neutral_count": 1,
-    "analyzed_count": 10,
+    "analyzed_count": 9,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
