@@ -804,7 +804,7 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
                 'TikHub 未能补取图片或表情', 'TikHub 未返回此图片或表情', '已尝试补取，图片或表情无法读取',
                 '部分图片或表情缺少可用地址'):
             saved.setdefault(item['comment_id'], {**{key: item[key] for key in MEDIA_CACHE_FIELDS if key in item},
-                                                  'attempted_at': started})
+                                                  'attempted_at': previous.get('started_at') or started})
     wanted = {}
     for item in comments:
         if item.get('media_reason') != '动态表情或图片待补取':
@@ -813,13 +813,17 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
         item.update({key: cached[key] for key in MEDIA_CACHE_FIELDS if key in cached})
         if cached.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
             item['content_unavailable'] = False
-        elif cached.get('attempted_at'):
+        else:
+            attempted_at = cached.get('attempted_at')
+            previous_day = attempted_at and (attempted_at + BEIJING_OFFSET) // DAY == (started + BEIJING_OFFSET) // DAY - 1
+            if not attempted_at or (previous_day and not cached.get('next_day_retry_used')):
+                wanted[item['comment_id']] = item
+                continue
             if item['media_reason'] == '动态表情或图片待补取':
                 item['media_reason'] = '已尝试补取，图片或表情无法读取'
-        else:
-            wanted[item['comment_id']] = item
     if wanted and TIKHUB_TOKEN and FULL_ANALYSIS_ENABLED:
         attempts = {cid: {**saved.get(cid, {}), 'attempted_at': started, 'media_status': 'unavailable',
+                         'next_day_retry_used': bool(saved.get(cid, {}).get('attempted_at')),
                          'media_reason': 'TikHub 未能补取图片或表情'} for cid in wanted}
         store.save_account_media(content_id, attempts)
         pending = dict(wanted)

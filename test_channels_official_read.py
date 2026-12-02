@@ -52,7 +52,7 @@ class OfficialReadTest(unittest.TestCase):
         self.assertEqual(paid.call_count, 1)
         self.assertEqual(attempts['123']['visual_sentiment'], 'positive')
 
-    def test_failed_media_is_not_fetched_again(self):
+    def test_failed_media_is_retried_only_once_the_next_beijing_day(self):
         media = {'comment_id': '123', 'parent_comment_id': '', 'content': '[图片]',
                  'media_status': 'unavailable', 'media_reason': '动态表情或图片待补取'}
         metadata = {'id': '15063123456789000003', 'description': 'Title'}
@@ -63,14 +63,20 @@ class OfficialReadTest(unittest.TestCase):
                 app.hydrate_official_media([dict(media)], 'export', metadata, {}, 100)
                 self.assertEqual(ScheduleStore(path).account_media(metadata['id'])['123']['attempted_at'], 100)
                 current = dict(media)
-                app.hydrate_official_media([current], 'export', metadata, {}, 100 + 3 * 86400)
+                app.hydrate_official_media([current], 'export', metadata, {}, 57599)
                 self.assertEqual(fetch.call_count, 1)
                 self.assertEqual(current['media_reason'], 'TikHub 未能补取图片或表情')
                 ScheduleStore(path).save_account_media(metadata['id'], {'123': {'attempted_at': 100}})
                 current = dict(media)
-                app.hydrate_official_media([current], 'export', metadata, {}, 100 + 3 * 86400)
+                app.hydrate_official_media([current], 'export', metadata, {}, 57599)
                 self.assertEqual(fetch.call_count, 1)
                 self.assertEqual(current['media_reason'], '已尝试补取，图片或表情无法读取')
+                app.hydrate_official_media([dict(media)], 'export', metadata, {}, 57600)
+                self.assertEqual(fetch.call_count, 2)
+                self.assertTrue(ScheduleStore(path).account_media(metadata['id'])['123']['next_day_retry_used'])
+                app.hydrate_official_media([dict(media)], 'export', metadata, {}, 57601)
+                app.hydrate_official_media([dict(media)], 'export', metadata, {}, 57600 + 86400)
+                self.assertEqual(fetch.call_count, 2)
 
     def test_image_preview_fallback_and_preservation_of_observed_description(self):
         raw = {'contentInfo': {'imageInfos': [{'url': 'https://mmbiz.qpic.cn/original',
