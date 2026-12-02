@@ -1,521 +1,535 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15050939675710130699",
-  "started_at": 1796191198,
-  "completed_at": 1796176090,
-  "pages": 3,
+  "started_at": 1796191771,
+  "completed_at": 1796191780,
+  "pages": 0,
   "page_limit_reached": false,
   "comments": [
     {
+      "platform": "channels",
       "comment_id": "15051180240521725994",
+      "parent_comment_id": "",
       "author": "方德森(Asen)",
       "content": "一桌没一个让他看得起的",
       "likes": 26,
-      "replies": 0,
-      "created_at": 1794240503,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794240503",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
-      "comment_id": "15057332262525934432",
-      "author": "一路向北",
-      "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794973881,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15051259448818273849",
+      "parent_comment_id": "",
       "author": "胥光天",
       "content": "健身的其实没有一个是长寿的[捂脸]",
       "likes": 25,
-      "replies": 3,
-      "created_at": 1794249945,
-      "platform": "channels",
-      "content_unavailable": false
+      "created_at": "1794249945",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 3
     },
     {
-      "comment_id": "15051184362111835734",
-      "author": "_",
-      "content": "出门在外身份都是自己给的",
-      "likes": 16,
-      "replies": 1,
-      "created_at": 1794240994,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051321254991633379",
-      "author": "一粒微尘肥春",
-      "content": "活多久是天注定的，跟锻炼和控制饮食没有关系",
-      "likes": 3,
-      "replies": 2,
-      "created_at": 1794257313,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15050980302744132970",
-      "author": "一小杯酒7869",
-      "content": "万哥！加油！[强][强]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794216668,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051066680549772599",
-      "author": "我们身边的健康小故事",
-      "content": "很多企业家还没成功就si掉了，这个老板有责任心[强]，只有老板身体好，才能做更多的事，支持这样自律的老板[强]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794226965,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051220866065046420",
-      "author": "西红柿炒番茄",
-      "content": "扎啤",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1794245346,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051512074910439885",
-      "author": "韩健",
-      "content": "挣钱的最终意义在你可以不作不想作的事儿。",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794280061,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051477781011766664",
-      "author": "梦非1235",
-      "content": "还有七天就上市了，厉害了[Doge][Doge][Doge]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794275972,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15056305682908843246",
-      "author": "刘振国7777",
-      "content": "[评论内容无法获取]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794851503,
-      "platform": "channels",
-      "content_unavailable": true,
-      "media_only": true,
-      "media_status": "unavailable",
-      "media_description": "男子抬手遮眼露齿，画面无文字，评论为空，无法判断态度",
-      "media_reason": "画面语义不明确"
-    },
-    {
-      "comment_id": "15051441306366844225",
-      "author": "qiang",
-      "content": "照私厨",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794271624,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051482283532945638",
-      "author": "宋莹",
-      "content": "当然了   有钱人都怕死",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794276509,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051409595637369594",
-      "author": "泽达天下，潭天硕地",
-      "content": "有钱人都怕死",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794267844,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051606312741571028",
-      "author": "A囍  二十年后再聊",
-      "content": "怕下毒吧[捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794291295,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051407755094788168",
-      "author": "R",
-      "content": "超声波",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794267625,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051396664394975497",
-      "author": "狮子座小夏夏",
-      "content": "啥时候敲钟",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794266303,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051380010708438113",
-      "author": "狗学猫叫",
-      "content": "真正有钱人是低调的[捂脸]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794264317,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051273321950747511",
-      "author": "训练者-小志厦门翔安健身",
-      "content": "那多累，我还是热爱美食",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794251599,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051281479178001667",
-      "author": "Kevin",
-      "content": "搞得我像没见过几亿身家的人一样",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794252571,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051270167897972343",
-      "author": "大二",
-      "content": "该吃吃该喝喝，有钱怕什么",
-      "likes": 0,
-      "replies": 1,
-      "created_at": 1794251223,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051228812447910990",
-      "author": "李猛17604109094",
-      "content": "后来呢？还不是七八十岁就死了？还能活一百二十岁啊？",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794246293,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051150699725855234",
-      "author": "gentlhang",
-      "content": "何必去呢",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794236981,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051013053947714442",
-      "author": "黄爱子1...",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794220573,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15050981392973564663",
-      "author": "荣鑫烘焙",
-      "content": "做人这么辛苦托咪，",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794216798,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051470193456647059",
-      "author": "钱大康啊",
-      "content": "你们看到的，只不过是想让你们看到的",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794275068,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051134223669725725",
-      "author": "盗龄医生万炁堂南澳总店",
-      "content": "[强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794235017,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051191630500600614",
-      "author": "乌乌鬼",
-      "content": "有钱人活得这么小心翼翼",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794241861,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051211649533676547",
-      "author": "%",
-      "content": "哈哈哈",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794244247,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051215131149405076",
-      "author": "黄1331",
-      "content": "[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794244662,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051466279318259982",
-      "author": "户黄柳宗",
-      "content": "[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794274601,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051449557964032438",
-      "author": "卯金刀",
-      "content": "你们把有钱人都想象成什么样了？",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1794272608,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051265982239742729",
-      "author": "福建自然美",
-      "content": "不想说太多了",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794250724,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15051199583259068714",
-      "author": "刘俊郎！",
-      "content": "每个菜都有筷子[强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1794242809,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
       "comment_id": "15051457788973025827",
+      "parent_comment_id": "15051259448818273849",
       "author": "万董健身日记",
       "content": "还是得控制饮食 没有三高是最好的/:strong",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794273589,
-      "platform": "channels",
+      "created_at": "1794273589",
       "content_unavailable": false,
-      "parent_comment_id": "15051259448818273849"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
       "comment_id": "15051553058660617784",
+      "parent_comment_id": "15051259448818273849",
       "author": "胥光天",
       "content": "我爷爷从不健身，一天天吃肥肉，今年已经97了[捂脸][捂脸]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794284946,
-      "platform": "channels",
+      "created_at": "1794284946",
       "content_unavailable": false,
-      "parent_comment_id": "15051259448818273849"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
       "comment_id": "15051451994695404005",
+      "parent_comment_id": "15051259448818273849",
       "author": "秃成一个奔儿头",
       "content": "呵呵",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794272898,
-      "platform": "channels",
+      "created_at": "1794272898",
       "content_unavailable": false,
-      "parent_comment_id": "15051259448818273849"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15051184362111835734",
+      "parent_comment_id": "",
+      "author": "_",
+      "content": "出门在外身份都是自己给的",
+      "likes": 16,
+      "created_at": "1794240994",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
       "comment_id": "15051463127746944276",
+      "parent_comment_id": "15051184362111835734",
       "author": "青松",
       "content": "你这话对的[强]反之亦然，陪酒都没有机会[捂脸]",
       "likes": 1,
-      "replies": 0,
-      "created_at": 1794274226,
-      "platform": "channels",
+      "created_at": "1794274226",
       "content_unavailable": false,
-      "parent_comment_id": "15051184362111835734"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15051321254991633379",
+      "parent_comment_id": "",
+      "author": "一粒微尘肥春",
+      "content": "活多久是天注定的，跟锻炼和控制饮食没有关系",
+      "likes": 3,
+      "created_at": "1794257313",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 2
+    },
+    {
+      "platform": "channels",
       "comment_id": "15051458097095707162",
+      "parent_comment_id": "15051321254991633379",
       "author": "万董健身日记",
       "content": "还是有的",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794273626,
-      "platform": "channels",
+      "created_at": "1794273626",
       "content_unavailable": false,
-      "parent_comment_id": "15051321254991633379"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
       "comment_id": "15051501968024012886",
+      "parent_comment_id": "15051321254991633379",
       "author": "一",
       "content": "我们村几个百岁左右老人，都抽烟，也不做体检，也不健身，家常便饭，就是长寿了，有专家们解释一下吗？",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794278856,
-      "platform": "channels",
+      "created_at": "1794278856",
       "content_unavailable": false,
-      "parent_comment_id": "15051321254991633379"
+      "media_only": false,
+      "replies": 0
     },
     {
+      "platform": "channels",
+      "comment_id": "15057332262525934432",
+      "parent_comment_id": "",
+      "author": "一路向北",
+      "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
+      "likes": 0,
+      "created_at": "1794973881",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15056305682908843246",
+      "parent_comment_id": "",
+      "author": "刘振国7777",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1794851503",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "画面语义不明确",
+      "media_description": "男子抬手遮眼露齿，无文字评论，结合健康饮食文案，含义不清"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051606312741571028",
+      "parent_comment_id": "",
+      "author": "A囍  二十年后再聊",
+      "content": "怕下毒吧[捂脸]",
+      "likes": 0,
+      "created_at": "1794291295",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051512074910439885",
+      "parent_comment_id": "",
+      "author": "韩健",
+      "content": "挣钱的最终意义在你可以不作不想作的事儿。",
+      "likes": 1,
+      "created_at": "1794280061",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051482283532945638",
+      "parent_comment_id": "",
+      "author": "宋莹",
+      "content": "当然了   有钱人都怕死",
+      "likes": 0,
+      "created_at": "1794276509",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051477781011766664",
+      "parent_comment_id": "",
+      "author": "梦非1235",
+      "content": "还有七天就上市了，厉害了[Doge][Doge][Doge]",
+      "likes": 0,
+      "created_at": "1794275972",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051470193456647059",
+      "parent_comment_id": "",
+      "author": "钱大康啊",
+      "content": "你们看到的，只不过是想让你们看到的",
+      "likes": 1,
+      "created_at": "1794275068",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051466279318259982",
+      "parent_comment_id": "",
+      "author": "户黄柳宗",
+      "content": "[强]",
+      "likes": 0,
+      "created_at": "1794274601",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051449557964032438",
+      "parent_comment_id": "",
+      "author": "卯金刀",
+      "content": "你们把有钱人都想象成什么样了？",
+      "likes": 1,
+      "created_at": "1794272608",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051441306366844225",
+      "parent_comment_id": "",
+      "author": "qiang",
+      "content": "照私厨",
+      "likes": 0,
+      "created_at": "1794271624",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051409595637369594",
+      "parent_comment_id": "",
+      "author": "泽达天下，潭天硕地",
+      "content": "有钱人都怕死",
+      "likes": 0,
+      "created_at": "1794267844",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051407755094788168",
+      "parent_comment_id": "",
+      "author": "R",
+      "content": "超声波",
+      "likes": 0,
+      "created_at": "1794267625",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051396664394975497",
+      "parent_comment_id": "",
+      "author": "狮子座小夏夏",
+      "content": "啥时候敲钟",
+      "likes": 0,
+      "created_at": "1794266303",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051380010708438113",
+      "parent_comment_id": "",
+      "author": "狗学猫叫",
+      "content": "真正有钱人是低调的[捂脸]",
+      "likes": 0,
+      "created_at": "1794264317",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051281479178001667",
+      "parent_comment_id": "",
+      "author": "Kevin",
+      "content": "搞得我像没见过几亿身家的人一样",
+      "likes": 0,
+      "created_at": "1794252571",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051273321950747511",
+      "parent_comment_id": "",
+      "author": "训练者-小志厦门翔安健身",
+      "content": "那多累，我还是热爱美食",
+      "likes": 0,
+      "created_at": "1794251599",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051270167897972343",
+      "parent_comment_id": "",
+      "author": "大二",
+      "content": "该吃吃该喝喝，有钱怕什么",
+      "likes": 0,
+      "created_at": "1794251223",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
       "comment_id": "15051512655779076244",
+      "parent_comment_id": "15051270167897972343",
       "author": "乓，旁，庞，胖。",
       "content": "怕嘎[捂脸][捂脸][捂脸]",
       "likes": 0,
-      "replies": 0,
-      "created_at": 1794280130,
-      "platform": "channels",
+      "created_at": "1794280130",
       "content_unavailable": false,
-      "parent_comment_id": "15051270167897972343"
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051265982239742729",
+      "parent_comment_id": "",
+      "author": "福建自然美",
+      "content": "不想说太多了",
+      "likes": 0,
+      "created_at": "1794250724",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051228812447910990",
+      "parent_comment_id": "",
+      "author": "李猛17604109094",
+      "content": "后来呢？还不是七八十岁就死了？还能活一百二十岁啊？",
+      "likes": 0,
+      "created_at": "1794246293",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051220866065046420",
+      "parent_comment_id": "",
+      "author": "西红柿炒番茄",
+      "content": "扎啤",
+      "likes": 2,
+      "created_at": "1794245346",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051215131149405076",
+      "parent_comment_id": "",
+      "author": "黄1331",
+      "content": "[强]",
+      "likes": 0,
+      "created_at": "1794244662",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051211649533676547",
+      "parent_comment_id": "",
+      "author": "%",
+      "content": "哈哈哈",
+      "likes": 0,
+      "created_at": "1794244247",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051199583259068714",
+      "parent_comment_id": "",
+      "author": "刘俊郎！",
+      "content": "每个菜都有筷子[强][强]",
+      "likes": 0,
+      "created_at": "1794242809",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051191630500600614",
+      "parent_comment_id": "",
+      "author": "乌乌鬼",
+      "content": "有钱人活得这么小心翼翼",
+      "likes": 0,
+      "created_at": "1794241861",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051150699725855234",
+      "parent_comment_id": "",
+      "author": "gentlhang",
+      "content": "何必去呢",
+      "likes": 0,
+      "created_at": "1794236981",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051134223669725725",
+      "parent_comment_id": "",
+      "author": "盗龄医生万炁堂南澳总店",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1794235017",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051066680549772599",
+      "parent_comment_id": "",
+      "author": "我们身边的健康小故事",
+      "content": "很多企业家还没成功就si掉了，这个老板有责任心[强]，只有老板身体好，才能做更多的事，支持这样自律的老板[强]",
+      "likes": 2,
+      "created_at": "1794226965",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051013053947714442",
+      "parent_comment_id": "",
+      "author": "黄爱子1...",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1794220573",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15050981392973564663",
+      "parent_comment_id": "",
+      "author": "荣鑫烘焙",
+      "content": "做人这么辛苦托咪，",
+      "likes": 0,
+      "created_at": "1794216798",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15050980302744132970",
+      "parent_comment_id": "",
+      "author": "一小杯酒7869",
+      "content": "万哥！加油！[强][强]",
+      "likes": 2,
+      "created_at": "1794216668",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
   "primary_count": 34,
   "reply_count": 7,
-  "reply_pages": 3,
-  "source": "tikhub",
+  "reply_pages": 0,
+  "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论情绪多样，整体以负面为主（19条），中性次之（12条），正面较少（9条）。内容涉及对老板自律的赞美和支持，也有对有钱人、上市敲钟、健身长寿等话题的质疑、嘲讽和贬损，部分评论含义不明。",
+    "overall": "本批评论整体以中性为主（27条），多为陈述或提问；正面评论9条，主要表达支持、赞美和鼓励；负面评论4条，主要涉及对公司上市进展的质疑、催促和嘲讽。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "贬损他人，暗示看不起人"
+        "number": 11,
+        "reason": "对公司上市进展的质疑和嘲讽"
       },
       {
-        "number": 2,
-        "reason": "嘲讽上市敲钟，语气戏谑"
-      },
-      {
-        "number": 3,
-        "reason": "否定健身价值，含贬损意味"
-      },
-      {
-        "number": 5,
-        "reason": "否定锻炼和控制饮食的作用，含质疑"
-      },
-      {
-        "number": 10,
-        "reason": "嘲讽上市，语气戏谑"
-      },
-      {
-        "number": 13,
-        "reason": "贬损有钱人怕死"
-      },
-      {
-        "number": 14,
-        "reason": "贬损有钱人怕死"
-      },
-      {
-        "number": 15,
-        "reason": "暗示怕下毒，含贬损"
-      },
-      {
-        "number": 17,
-        "reason": "催促敲钟，质疑进展"
-      },
-      {
-        "number": 18,
-        "reason": "暗指对方不低调，含贬损"
-      },
-      {
-        "number": 20,
-        "reason": "嘲讽语气，贬损对方"
-      },
-      {
-        "number": 22,
-        "reason": "嘲讽健身长寿说法"
+        "number": 16,
+        "reason": "对上市进展的嘲讽"
       },
       {
         "number": 23,
-        "reason": "质疑必要性，含贬损"
+        "reason": "对公司上市进展的催促和质疑"
       },
       {
-        "number": 25,
-        "reason": "抱怨做人辛苦，含负面情绪"
-      },
-      {
-        "number": 26,
-        "reason": "质疑真实性，含贬损"
-      },
-      {
-        "number": 28,
-        "reason": "嘲讽有钱人小心翼翼"
-      },
-      {
-        "number": 32,
-        "reason": "质疑并嘲讽对有钱人的想象"
-      },
-      {
-        "number": 37,
-        "reason": "呵呵含嘲讽意味"
-      },
-      {
-        "number": 41,
-        "reason": "嘲讽怕死"
+        "number": 30,
+        "reason": "带有嘲讽和贬损语气"
       }
     ],
     "positive_count": 9,
-    "neutral_count": 12,
+    "neutral_count": 27,
     "analyzed_count": 40,
     "classification_valid": true,
     "themes": [],
@@ -527,6 +541,5 @@
     "description": "身价上亿的董事长，出差饭局应酬不碰酒杯，只吃自带的减脂餐！！！#万全通 #新健康运动 #健康运动",
     "create_time": 1794211825,
     "account_name": "万董健身日记"
-  },
-  "error": ""
+  }
 }
