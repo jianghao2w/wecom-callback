@@ -2,19 +2,31 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15066426515860818421",
-  "started_at": 1796190540,
-  "completed_at": 1796190543,
+  "started_at": 1796200417,
+  "completed_at": 1796200437,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
     {
       "platform": "channels",
-      "comment_id": "15066908844829903593",
+      "comment_id": "15067579922197252676",
       "parent_comment_id": "",
-      "author": "888洺桠",
-      "content": "我投了三万块钱，现在一分钱都没有看到",
-      "likes": 5,
-      "created_at": "1796115499",
+      "author": "盗龄   健康人李成贵",
+      "content": "专版签约后己半月了，还在用低调保密的形式状态，这样能等到何时啊？",
+      "likes": 0,
+      "created_at": "1796195497",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067577877705788179",
+      "parent_comment_id": "",
+      "author": "刘家赫",
+      "content": "为什么我们连本钱都看不见？",
+      "likes": 0,
+      "created_at": "1796195254",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -45,30 +57,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067065374917138887",
-      "parent_comment_id": "",
-      "author": "吴坤学",
-      "content": "11月18号忙不赢没法子。应该是下个月18号才有时间去上市",
-      "likes": 0,
-      "created_at": "1796134158",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067028071616876605",
-      "parent_comment_id": "",
-      "author": "左美娟7152",
-      "content": "什麼時候錢回來？",
-      "likes": 0,
-      "created_at": "1796129712",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15067013542502603625",
       "parent_comment_id": "",
       "author": "时机",
@@ -87,42 +75,6 @@
       "content": "[强][强][强][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1796127197",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067003894076606652",
-      "parent_comment_id": "",
-      "author": "谷歌",
-      "content": "很多公司都是偷偷上市，老板你能低调点吗",
-      "likes": 1,
-      "created_at": "1796126829",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067441926458056337",
-      "parent_comment_id": "15067003894076606652",
-      "author": "修心6387",
-      "content": "不过就是转板敲钟还是场外有啥低调的",
-      "likes": 0,
-      "created_at": "1796179047",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066987280108690181",
-      "parent_comment_id": "",
-      "author": "宁康调理颈肩腰腿痛12@23",
-      "content": "心灵鸡汤",
-      "likes": 2,
-      "created_at": "1796124849",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -159,18 +111,6 @@
       "content": "大家一起加油！[强][强][强]",
       "likes": 1,
       "created_at": "1796112336",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066881825889650784",
-      "parent_comment_id": "",
-      "author": "W",
-      "content": "算命也用上了高科技电脑。",
-      "likes": 0,
-      "created_at": "1796112278",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -219,18 +159,6 @@
       "content": "[合十][合十][合十]",
       "likes": 0,
       "created_at": "1796105684",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066811216822081859",
-      "parent_comment_id": "",
-      "author": "放眼世界",
-      "content": "我关心的是11月18日上市了吗？",
-      "likes": 0,
-      "created_at": "1796103860",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -704,7 +632,7 @@
       "created_at": "1796076315",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 2
+      "replies": 3
     },
     {
       "platform": "channels",
@@ -726,6 +654,18 @@
       "content": "还是你牛逼啊",
       "likes": 0,
       "created_at": "1796104998",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067543118168852798",
+      "parent_comment_id": "15066580147358211279",
+      "author": "李霞",
+      "content": "你真敢说实话[强]",
+      "likes": 0,
+      "created_at": "1796191110",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -824,53 +764,45 @@
       "created_at": "1796096438",
       "content_unavailable": false,
       "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067544768566462853",
+      "parent_comment_id": "15066748953537354298",
+      "author": "李霞",
+      "content": "你是公司高层吧，万全通拿到好几亿了，高层拿的还高吧可不是5000元，为什么会员没有。",
+      "likes": 0,
+      "created_at": "1796191307",
+      "content_unavailable": false,
+      "media_only": false,
       "replies": 0
     }
   ],
-  "primary_count": 63,
-  "reply_count": 4,
+  "primary_count": 58,
+  "reply_count": 5,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共56条正面评论，多为表情和鼓励；中性评论3条；负面评论8条，主要涉及投资回报质疑、上市时间嘲讽和催促还款。",
+    "overall": "本批评论整体情绪积极，以点赞、合十、爱心等表情和加油鼓励为主，共52条正面评论；少数评论对签约进展缓慢、看不到本钱及分红分配不公提出质疑和不满，共3条负面评论；另有8条含义不明的中性评论。",
     "negatives": [
       {
         "number": 1,
-        "reason": "表达投资后未收到回报的失望和质疑"
+        "reason": "对签约后进展缓慢表达催促和失望"
       },
       {
-        "number": 4,
-        "reason": "嘲讽上市时间一再推迟"
+        "number": 2,
+        "reason": "质疑看不到本钱，表达不满"
       },
       {
-        "number": 5,
-        "reason": "催促资金返还，表达不满"
-      },
-      {
-        "number": 8,
-        "reason": "质疑上市方式，带有嘲讽"
-      },
-      {
-        "number": 9,
-        "reason": "对上市敲钟的贬低和质疑"
-      },
-      {
-        "number": 10,
-        "reason": "贬损内容为心灵鸡汤，带有嘲讽"
-      },
-      {
-        "number": 14,
-        "reason": "嘲讽算命用高科技，带有贬损"
-      },
-      {
-        "number": 19,
-        "reason": "质疑11月18日是否上市，表达不信任"
+        "number": 63,
+        "reason": "质疑高层拿钱而会员没有，表达不满"
       }
     ],
-    "positive_count": 56,
-    "neutral_count": 3,
-    "analyzed_count": 67,
+    "positive_count": 52,
+    "neutral_count": 8,
+    "analyzed_count": 63,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
