@@ -2,71 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15005106028296473076",
-  "started_at": 1796193263,
-  "completed_at": 1796193281,
+  "started_at": 1796199157,
+  "completed_at": 1796199176,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15058833469944041907",
-      "parent_comment_id": "",
-      "author": "동백향기",
-      "content": "天天能不能说实话",
-      "likes": 9,
-      "created_at": "1795152839",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056527041926470523",
-      "parent_comment_id": "",
-      "author": "月亮之上",
-      "content": "不是说11月18号美国上市吗？",
-      "likes": 8,
-      "created_at": "1794877891",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 3
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057361096523057165",
-      "parent_comment_id": "15056527041926470523",
-      "author": "胡 [苹果]  强",
-      "content": "今天是18号，己经敲了",
-      "likes": 1,
-      "created_at": "1794977318",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058326534486429847",
-      "parent_comment_id": "15056527041926470523",
-      "author": "Liangwei",
-      "content": "代码呢[Facepalm]",
-      "likes": 1,
-      "created_at": "1795092407",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056641402417387764",
-      "parent_comment_id": "15056527041926470523",
-      "author": "让读书成为乐趣",
-      "content": "明天敲钟[强]",
-      "likes": 1,
-      "created_at": "1794891524",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15005470940164069864",
@@ -75,18 +15,6 @@
       "content": "没想到老了这么帅。进演艺圈吧。合发全球的股民们，支持你。成功了别忘了我们啊。",
       "likes": 5,
       "created_at": "1788791530",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058244599988493093",
-      "parent_comment_id": "",
-      "author": "小吉~[宏盛~唐潮窗业]",
-      "content": "想把一件事做好！先过好良心这一关！",
-      "likes": 3,
-      "created_at": "1795082640",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -501,34 +429,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 36,
-  "reply_count": 4,
+  "primary_count": 33,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共29条正面评论，多为表情和祝福，表达支持与赞美；中性评论6条，包括个别提问和陈述；负面评论4条，少数质疑上市承诺或表达不满。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "质疑对方不说实话，表达不满"
-      },
-      {
-        "number": 2,
-        "reason": "质疑上市承诺，隐含催促和失望"
-      },
-      {
-        "number": 4,
-        "reason": "追问股票代码，质疑上市真实性"
-      },
-      {
-        "number": 7,
-        "reason": "暗指对方良心不过关，含贬损质疑"
-      }
-    ],
+    "overall": "本批评论以点赞表情和祝福鼓励为主，整体情绪积极正面，仅少数普通提问或含义不明判为中性，无负面评论。共计33条，其中正面29条、中性4条、负面0条。",
+    "negatives": [],
     "positive_count": 29,
-    "neutral_count": 6,
-    "analyzed_count": 39,
+    "neutral_count": 4,
+    "analyzed_count": 33,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
