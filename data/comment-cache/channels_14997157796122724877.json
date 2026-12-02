@@ -1,7 +1,158 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "14997157796122724877",
-  "started_at": 1796191417,
-  "error": ""
+  "started_at": 1796193474,
+  "completed_at": 1796193488,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15058962946247628855",
+      "parent_comment_id": "",
+      "author": "福音",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 0,
+      "created_at": "1795168274",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058962384739768393",
+      "parent_comment_id": "",
+      "author": "福音",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "created_at": "1795168207",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058962133289408569",
+      "parent_comment_id": "",
+      "author": "福音",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "created_at": "1795168177",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058961935045236797",
+      "parent_comment_id": "",
+      "author": "福音",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "created_at": "1795168153",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15058961728923834458",
+      "parent_comment_id": "",
+      "author": "福音",
+      "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "created_at": "1795168129",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15001411170552126768",
+      "parent_comment_id": "",
+      "author": "曾祥益健身教练",
+      "content": "身材确实好 这个年龄确实难的  但也确实比不赢台上的几个 拿冠军纯属人情世故",
+      "likes": 0,
+      "created_at": "1788307567",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14997950950093494635",
+      "parent_comment_id": "",
+      "author": "昊罡",
+      "content": "几个孩子五六个，",
+      "likes": 0,
+      "created_at": "1787895077",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14997505919789832696",
+      "parent_comment_id": "",
+      "author": "于荣珍",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1787842025",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14997177493142442407",
+      "parent_comment_id": "",
+      "author": "郑万山",
+      "content": "55岁5个孩子的老爸，加入wFF，勇夺桂冠[爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 1,
+      "created_at": "1787802874",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14997170699092695502",
+      "parent_comment_id": "",
+      "author": "张春红5880",
+      "content": "[强][强][强]",
+      "likes": 1,
+      "created_at": "1787802064",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 10,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面为主，多为表情点赞和赞美；仅有一条质疑冠军含金量，属负面；另有一条含义不明，为中性。",
+    "negatives": [
+      {
+        "number": 6,
+        "reason": "称拿冠军纯属人情世故，质疑比赛公正性并贬损成绩"
+      }
+    ],
+    "positive_count": 8,
+    "neutral_count": 1,
+    "analyzed_count": 10,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "年龄不是枷锁！什么叫做真的不服老#万全通 #新健康运动 #健康运动",
+    "create_time": 1787800526,
+    "account_name": "万董健身日记"
+  }
 }
