@@ -1,11 +1,7 @@
 {
-  "status": "complete",
+  "status": "collecting",
   "platform": "channels",
   "content_id": "15061039481908562435",
-  "started_at": 1795658046,
-  "completed_at": 1795658058,
-  "pages": 3,
-  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15061200244505118946",
@@ -14,16 +10,34 @@
       "likes": 5,
       "replies": 0,
       "created_at": 1795434980,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15063250785683643257",
+      "author": "工控彭于晏",
+      "content": "你不是去美国上市的吗",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795679424,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061055981039650825",
       "author": "封岗",
       "content": "[呲牙][呲牙][呲牙]到底敲钟没？？？18号都过了好多天了，这个事咋不提了[捂脸]",
-      "likes": 26,
-      "replies": 0,
+      "likes": 27,
+      "replies": 2,
       "created_at": 1795417783,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": true
     },
     {
       "comment_id": "15061237561469308222",
@@ -32,25 +46,10 @@
       "likes": 1,
       "replies": 0,
       "created_at": 1795439429,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061223238505668162",
-      "author": "李**",
-      "content": "[破涕为笑][捂脸]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795437722,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061271975491865149",
-      "author": "人生经历936",
-      "content": "看结果，，",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795443531,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061239985250901208",
@@ -59,16 +58,34 @@
       "likes": 1,
       "replies": 0,
       "created_at": 1795439718,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061109748383750988",
-      "author": "杜彦荣",
-      "content": "[强][强][强][合十][合十][合十][玫瑰][玫瑰][玫瑰]",
+      "comment_id": "15061271975491865149",
+      "author": "人生经历936",
+      "content": "看结果，，",
       "likes": 1,
       "replies": 0,
-      "created_at": 1795424192,
-      "platform": "channels"
+      "created_at": 1795443531,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061223238505668162",
+      "author": "李**",
+      "content": "[破涕为笑][捂脸]",
+      "likes": 2,
+      "replies": 0,
+      "created_at": 1795437722,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061101722210998966",
@@ -77,43 +94,10 @@
       "likes": 1,
       "replies": 0,
       "created_at": 1795423236,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061244331209656476",
-      "author": "沈建兴",
-      "content": "合发高级门店怎么回复❓❓❓",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795440236,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061157373924083899",
-      "author": "文言文一点也不难",
-      "content": "颜色太好了[强]，淡淡的紫色[打脸]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795429870,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061224286436597207",
-      "author": "福兴",
-      "content": "[合十][合十][合十][爱心][爱心][爱心][强][强][强][强][强][强][强][强][强]",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795437846,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061058311116163530",
-      "author": "曹静",
-      "content": "[爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][合十][合十][合十][合十][合十][强][强][强][强][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][红包][红包][红包][红包][红包][红包]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795418061,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061076496494632388",
@@ -122,25 +106,82 @@
       "likes": 3,
       "replies": 0,
       "created_at": 1795420229,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061057908040669260",
-      "author": "青山绿水3904",
-      "content": "[强][强][强][强][强][强]",
+      "comment_id": "15061244331209656476",
+      "author": "沈建兴",
+      "content": "合发高级门店怎么回复❓❓❓",
       "likes": 2,
       "replies": 0,
-      "created_at": 1795418013,
-      "platform": "channels"
+      "created_at": 1795440236,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061157373924083899",
+      "author": "文言文一点也不难",
+      "content": "颜色太好了[强]，淡淡的紫色[打脸]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795429870,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061109748383750988",
+      "author": "杜彦荣",
+      "content": "[强][强][强][合十][合十][合十][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795424192,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061052305078622773",
       "author": "陈洁",
       "content": "[强][强][强]",
       "likes": 2,
-      "replies": 0,
+      "replies": 1,
       "created_at": 1795417345,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [
+        {
+          "comment_id": "15061165331924721291",
+          "author": "张华5528",
+          "content": "[强][强][强][玫瑰][拳头][拳头][拳头]",
+          "likes": 0,
+          "replies": 0,
+          "created_at": 1795430819,
+          "platform": "channels",
+          "content_unavailable": false,
+          "parent_comment_id": "15061052305078622773"
+        }
+      ],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061058311116163530",
+      "author": "曹静",
+      "content": "[爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][合十][合十][合十][合十][合十][强][强][强][强][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][红包][红包][红包][红包][红包][红包]",
+      "likes": 2,
+      "replies": 0,
+      "created_at": 1795418061,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061055967374871006",
@@ -149,25 +190,63 @@
       "likes": 2,
       "replies": 0,
       "created_at": 1795417781,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061136164112305516",
-      "author": "心醉",
-      "content": "10年了没有看钱",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795427341,
-      "platform": "channels"
+      "comment_id": "15061057908040669260",
+      "author": "青山绿水3904",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 2,
+      "replies": 1,
+      "created_at": 1795418013,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [
+        {
+          "comment_id": "15061207963950062999",
+          "author": "幸福",
+          "content": "[强][强][强][强][强]",
+          "likes": 0,
+          "replies": 0,
+          "created_at": 1795435901,
+          "platform": "channels",
+          "content_unavailable": false,
+          "parent_comment_id": "15061057908040669260"
+        }
+      ],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061107620241742751",
-      "author": "黄河",
-      "content": "万董我们支持您 一起加油！[强][强]",
+      "comment_id": "15061097575722850771",
+      "author": "龙怡山庄...",
+      "content": "[评论内容无法获取]",
       "likes": 1,
       "replies": 0,
-      "created_at": 1795423939,
-      "platform": "channels"
+      "created_at": 1795422741,
+      "platform": "channels",
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "两幅黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，结合视频鼓励努力的正向语境，表达点赞与肯定。",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：两幅黄色描边大拇指点赞图案配“黄金赞 榜样 盘锦”文字，结合视频鼓励努力的正向语境，表达点赞与肯定。",
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061224286436597207",
+      "author": "福兴",
+      "content": "[合十][合十][合十][爱心][爱心][爱心][强][强][强][强][强][强][强][强][强]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795437846,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061182376783846937",
@@ -176,25 +255,46 @@
       "likes": 1,
       "replies": 0,
       "created_at": 1795432850,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061091539388405897",
-      "author": "宋桂云",
-      "content": "[强][强][强]",
+      "comment_id": "15061136164112305516",
+      "author": "心醉",
+      "content": "10年了没有看钱",
       "likes": 1,
       "replies": 0,
-      "created_at": 1795422022,
-      "platform": "channels"
+      "created_at": 1795427341,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061252830234745141",
-      "author": "娄底澳洲奶粉芳姐",
-      "content": "为优秀大爱有担当的万董点赞[强][强][强]",
+      "comment_id": "15063209359504182244",
+      "author": "雨",
+      "content": "[捂脸][捂脸][捂脸]心里敲鼓",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795441249,
-      "platform": "channels"
+      "created_at": 1795674486,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061107620241742751",
+      "author": "黄爱子1...",
+      "content": "万董我们支持您 一起加油！[强][强]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795423939,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061271577443835400",
@@ -203,7 +303,22 @@
       "likes": 0,
       "replies": 0,
       "created_at": 1795443484,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061091539388405897",
+      "author": "宋桂云",
+      "content": "[强][强][强]",
+      "likes": 1,
+      "replies": 0,
+      "created_at": 1795422022,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061268619148790109",
@@ -212,113 +327,15 @@
       "likes": 0,
       "replies": 0,
       "created_at": 1795443131,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061271292757745164",
-      "author": "用户2062113702",
-      "content": "对呀敲钟了吗",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795443450,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061304575463332595",
-      "author": "郭亚洲",
-      "content": "[强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795447418,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061318560391957899",
-      "author": "于启虎",
-      "content": "有信的吗",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795449085,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061776464312864106",
-      "author": "李震",
-      "content": "[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795503671,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061841154300316295",
-      "author": "吉杰号6453",
-      "content": "[强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795511383,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061207966166687210",
-      "author": "psq4915",
-      "content": "[强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795435901,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061305724084816058",
-      "author": "黄1331",
-      "content": "[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795447555,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061243350392774091",
-      "author": "速速",
-      "content": "加油[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795440119,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061137794497321902",
-      "author": "于荣珍",
-      "content": "[强][强][强][强][强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795427536,
-      "platform": "channels"
-    },
-    {
-      "comment_id": "15061194095924419172",
-      "author": "卫海测控短剧",
-      "content": "[强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795434248,
-      "platform": "channels"
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     }
   ],
-  "analysis": {
-    "no_comments": false,
-    "overall": "本批评论整体情绪偏正面，以点赞表情和明确支持鼓励为主，共22条正面评论；另有11条中性内容，包括关于上市敲钟和股票代码的普通提问及个别含义不明的调侃；无负面评论，未发现明确负面攻击性内容。",
-    "negatives": [],
-    "positive_count": 22,
-    "neutral_count": 11,
-    "analyzed_count": 33,
-    "classification_valid": true,
-    "themes": [],
-    "urgent": [],
-    "response_suggestions": []
-  },
-  "video": {
-    "description": "同心聚力 同心同行，方向坚定 步履不停，所有努力都不会白费，不必被负面声音影响！！！！#万全通 #新健康运动 #健康运动 ",
-    "create_time": 1795415816
-  }
+  "pages": 1,
+  "cursor": 0,
+  "last_buffer": "CqsCCP///////////wEY4pGEhrK6iILRARj5trCa/9jahdEBGImQkOHi0+eB0QEYvpqYybr4kILRARjYuaju/76RgtEBGL2U9OWE4piC0QEYwrz0r83XjYLRARi2taTzgYfygdEBGMS7sOTsqOyB0QEYnJH46L29koLRARi7kYDY2Nr+gdEBGMy22NzN8POB0QEYtbSo3uTo5oHRARjKk5j8ypfogdEBGN6ToO2v0+eB0QEYzLDosu2L6IHRARjTs9SDq47xgdEBGNe7qJyN9o2C0QEYmbzMzK+yhILRARjsmtD9s/H5gdEBGOSX2NSqo9GF0QEYn7fA49Wy84HRARiIvOj5udaYgtEBGImxjPfT3u+B0QEY3ZLouK2AmILRATABOP///////////wE=",
+  "source_version": 3,
+  "updated_at": 1796173336
 }
