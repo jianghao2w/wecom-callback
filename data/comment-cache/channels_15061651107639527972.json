@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15061651107639527972",
-  "started_at": 1796190646,
-  "completed_at": 1796190678,
+  "started_at": 1796200537,
+  "completed_at": 1796200556,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15062128828754299853",
-      "parent_comment_id": "",
-      "author": "天禾环保，红",
-      "content": "上市了吗",
-      "likes": 4,
-      "created_at": "1795545676",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15066982858922920060",
@@ -42,23 +30,6 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065332261292285186",
-      "parent_comment_id": "",
-      "author": "欧贤根1...",
-      "content": "什么是股份能兑现？[合十][合十][合十][动画表情]",
-      "likes": 0,
-      "created_at": "1795927555",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0,
-      "media_status": "analyzed",
-      "media_reason": "动态表情或图片待补取",
-      "media_description": "评论询问股份能否兑现并配祈祷表情，表达对承诺兑现的疑虑，属于质疑",
-      "visual_sentiment": "negative",
-      "analysis_content": "什么是股份能兑现？[合十][合十][合十]；图片或表情描述：评论询问股份能否兑现并配祈祷表情，表达对承诺兑现的疑虑，属于质疑"
     },
     {
       "platform": "channels",
@@ -168,7 +139,7 @@
       "platform": "channels",
       "comment_id": "15064009842535893315",
       "parent_comment_id": "",
-      "author": "志超🇨🇳福纳🚙💰🚗💰",
+      "author": "志超[emoji]福纳[emoji][emoji][轿车][emoji]",
       "content": "[动画表情]",
       "likes": 1,
       "created_at": "1795769911",
@@ -500,60 +471,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15064132734706912548",
-      "parent_comment_id": "",
-      "author": "zergling",
-      "content": "上次组织传销缓刑期满了吗",
-      "likes": 5,
-      "created_at": "1795784561",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061948089580521566",
-      "parent_comment_id": "",
-      "author": "谷子",
-      "content": "吹",
-      "likes": 1,
-      "created_at": "1795524131",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 41,
+  "primary_count": 37,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，共30条正面评论，多为点赞和鼓励；中性评论5条，涉及提问和称呼；负面评论4条，涉及上市催促、股份兑现质疑、传销贬损和嘲讽。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "询问上市，结合语境隐含催促和质疑进展"
-      },
-      {
-        "number": 4,
-        "reason": "对股份兑现承诺表达疑虑和质疑"
-      },
-      {
-        "number": 40,
-        "reason": "提及传销缓刑，属贬损和质疑"
-      },
-      {
-        "number": 41,
-        "reason": "单字“吹”表示嘲讽和质疑"
-      }
-    ],
-    "positive_count": 30,
-    "neutral_count": 5,
-    "analyzed_count": 39,
+    "overall": "本批评论整体氛围积极，以点赞、加油、祝福等正面鼓励为主，共32条正面评论；另有3条中性评论，仅含一条普通提问；无负面评论。",
+    "negatives": [],
+    "positive_count": 32,
+    "neutral_count": 3,
+    "analyzed_count": 35,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
