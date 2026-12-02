@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9595537438060419681842144",
-  "started_at": 1796220540,
-  "completed_at": 1796220560,
+  "started_at": 1796224200,
+  "completed_at": 1796224220,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -90,6 +90,42 @@
       "content": "[强][强][强][强]",
       "likes": 3,
       "created_at": "1796193510",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067817263411436875",
+      "parent_comment_id": "",
+      "author": "福牌熟食",
+      "content": "周子第二",
+      "likes": 0,
+      "created_at": "1796223791",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067806758222564103",
+      "parent_comment_id": "",
+      "author": "JamYin",
+      "content": "这人[Doge]不是11月来美国上市的那只？",
+      "likes": 0,
+      "created_at": "1796222538",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067805869657819768",
+      "parent_comment_id": "",
+      "author": "都好",
+      "content": "什么时候把本金给我们",
+      "likes": 0,
+      "created_at": "1796222432",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -438,30 +474,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067779144444287047",
-      "parent_comment_id": "",
-      "author": "A协立数控(协力)-刘宁3913",
-      "content": "都55岁，才上亿身价就这么大逼格[呲牙][呲牙][呲牙]",
-      "likes": 0,
-      "created_at": "1796219246",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067765047615495556",
-      "parent_comment_id": "",
-      "author": "好运连连",
-      "content": "韭菜们心甘情愿的",
-      "likes": 0,
-      "created_at": "1796217566",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15067591158556073155",
       "parent_comment_id": "",
       "author": "秋实0752",
@@ -476,26 +488,30 @@
       "media_description": "画面为多人室内行走，无文字与评论，文案讲述草根奋斗故事，无讽刺或负面表达。"
     }
   ],
-  "primary_count": 37,
+  "primary_count": 38,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量点赞和感恩表达；少数负面评论涉及嘲讽和贬损；中性评论多为普通提问或含义不明。分类计数：正面18条、中性13条、负面2条。",
+    "overall": "本批评论整体以正面支持为主，共18条正面评论，多使用点赞表情和赞美言辞；中性评论13条，主要为提问或含义不明；负面评论3条，表现为质疑、催促还款或嘲讽。",
     "negatives": [
       {
-        "number": 35,
-        "reason": "嘲讽身价和逼格，含贬损"
+        "number": 9,
+        "reason": "质疑上市真实性，含嘲讽意味"
       },
       {
-        "number": 36,
-        "reason": "讽刺投资者为韭菜，含贬损"
+        "number": 10,
+        "reason": "催促归还本金，表达不满"
+      },
+      {
+        "number": 15,
+        "reason": "嘲讽意味，暗示这群人行为可笑"
       }
     ],
     "positive_count": 18,
     "neutral_count": 13,
-    "analyzed_count": 33,
+    "analyzed_count": 34,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
