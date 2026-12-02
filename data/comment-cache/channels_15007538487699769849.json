@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15007538487699769849",
-  "started_at": 1796193116,
-  "completed_at": 1796193164,
+  "started_at": 1796198857,
+  "completed_at": 1796198878,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -27,18 +27,6 @@
       "content": "万董加油⛽⛽",
       "likes": 6,
       "created_at": "1789048697",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057993946034280917",
-      "parent_comment_id": "",
-      "author": "相濡以沫9431",
-      "content": "昨天在哪里敲钟了",
-      "likes": 3,
-      "created_at": "1795052760",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -87,42 +75,6 @@
       "content": "[强][强][强]",
       "likes": 3,
       "created_at": "1789087700",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065468369177548996",
-      "parent_comment_id": "",
-      "author": "张思全4182",
-      "content": "股东问你，你回复了吗？？？",
-      "likes": 0,
-      "created_at": "1795943781",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059079457655031907",
-      "parent_comment_id": "",
-      "author": "余腊",
-      "content": "今天20号了",
-      "likes": 0,
-      "created_at": "1795182163",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059048975273429582",
-      "parent_comment_id": "",
-      "author": "爱在深秋",
-      "content": "18号",
-      "likes": 0,
-      "created_at": "1795178529",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -201,18 +153,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058290860817260025",
-      "parent_comment_id": "",
-      "author": "有你真好",
-      "content": "今天上市了吗？咋没人说",
-      "likes": 0,
-      "created_at": "1795088155",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058024062052933105",
       "parent_comment_id": "",
       "author": "吕海英",
@@ -249,30 +189,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057524109955242854",
-      "parent_comment_id": "",
-      "author": "知足常乐",
-      "content": "今天敲钟了吗",
-      "likes": 1,
-      "created_at": "1794996751",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057456571388922301",
-      "parent_comment_id": "",
-      "author": "谭超英2491",
-      "content": "万总我们买的合发股权现在怎么处理的呀，公司消息也不知道，我们要怎么才能知道公司消息，推荐人也找不到了",
-      "likes": 2,
-      "created_at": "1794988700",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057446009651664926",
       "parent_comment_id": "",
       "author": "喻世琼",
@@ -285,36 +201,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057387472091815579",
-      "parent_comment_id": "",
-      "author": "嫣然一笑",
-      "content": "合发全球能上市吗？",
-      "likes": 2,
-      "created_at": "1794980463",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057262575914191765",
       "parent_comment_id": "",
       "author": "桂香1",
       "content": "吉祥的家人们，大家要为万总点个赞。这句老话说的好。这么多年一步一步的脚印走来，好不容易。我们接下来的股东们盼望了到今天。希望有大爱有结果。我是江西上饶的。[强][强]",
       "likes": 0,
       "created_at": "1794965574",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058220143272134708",
-      "parent_comment_id": "15057262575914191765",
-      "author": "HALOMMK",
-      "content": "敲钟了嘛[擦汗]",
-      "likes": 0,
-      "created_at": "1795079725",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -333,36 +225,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15056955034249009435",
-      "parent_comment_id": "",
-      "author": "好心情",
-      "content": "看你明天是否美国上市？",
-      "likes": 1,
-      "created_at": "1794928912",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15056091525645929687",
       "parent_comment_id": "",
       "author": "夕阳红",
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1794825974",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055239477671824740",
-      "parent_comment_id": "",
-      "author": "李小苇",
-      "content": "如果合发真上市了，万董能对每个当初支持过合发的人给予一定的补偿吗？",
-      "likes": 0,
-      "created_at": "1794724402",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -428,18 +296,6 @@
       "content": "万董大吉大利，支持万总，加油！加油！[强][强][强][合十][合十][合十]",
       "likes": 0,
       "created_at": "1794629497",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053970599257250620",
-      "parent_comment_id": "",
-      "author": "王军9640",
-      "content": "弱弱的问一句， 11月18号还能上市吗？有知道的麻烦回答一下。感谢🙏",
-      "likes": 2,
-      "created_at": "1794573140",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -676,7 +532,7 @@
       "platform": "channels",
       "comment_id": "15023256782721648712",
       "parent_comment_id": "",
-      "author": "泰山风云[怒火]",
+      "author": "泰山风云🔥",
       "content": "感恩感谢万总[爱心][合十][合十][合十]",
       "likes": 0,
       "created_at": "1790911767",
@@ -961,18 +817,6 @@
       "content": "[强][强][强]",
       "likes": 1,
       "created_at": "1789448318",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010578972697763227",
-      "parent_comment_id": "",
-      "author": "自然医学颜怡勇",
-      "content": "根本就没有上市",
-      "likes": 5,
-      "created_at": "1789400455",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1376,104 +1220,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067012725142265187",
-      "parent_comment_id": "",
-      "author": "隔壁老王",
-      "content": "提高反诈意识。",
-      "likes": 0,
-      "created_at": "1796127882",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066264152156604476",
-      "parent_comment_id": "",
-      "author": "W",
-      "content": "高科技。电脑算命。算命也用上了高科技电脑",
-      "likes": 0,
-      "created_at": "1796038645",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 111,
-  "reply_count": 2,
+  "primary_count": 97,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持万董为主，包含大量点赞和感恩表情；部分评论对上市进展、股权处理等提出质疑和催促，表达负面情绪；少数评论含义不明或为中性陈述。分类计数：正面86条，中性11条，负面15条。",
-    "negatives": [
-      {
-        "number": 3,
-        "reason": "质疑敲钟，暗示未上市"
-      },
-      {
-        "number": 8,
-        "reason": "质问股东问题未回复，表达不满"
-      },
-      {
-        "number": 9,
-        "reason": "暗示承诺日期已过，表达催促"
-      },
-      {
-        "number": 10,
-        "reason": "提及18号，暗示承诺未兑现"
-      },
-      {
-        "number": 17,
-        "reason": "质疑上市，表达失望"
-      },
-      {
-        "number": 21,
-        "reason": "质疑敲钟，暗示未上市"
-      },
-      {
-        "number": 22,
-        "reason": "质疑股权处理，表达不满和失望"
-      },
-      {
-        "number": 24,
-        "reason": "质疑上市可能性"
-      },
-      {
-        "number": 26,
-        "reason": "质疑敲钟，表达失望"
-      },
-      {
-        "number": 28,
-        "reason": "质疑上市，表达不信任"
-      },
-      {
-        "number": 30,
-        "reason": "质疑补偿承诺，表达不信任"
-      },
-      {
-        "number": 36,
-        "reason": "质疑上市日期，表达担忧"
-      },
-      {
-        "number": 80,
-        "reason": "明确否定上市，表达不满"
-      },
-      {
-        "number": 112,
-        "reason": "暗示诈骗，表达质疑"
-      },
-      {
-        "number": 113,
-        "reason": "嘲讽算命高科技，表达贬损"
-      }
-    ],
+    "overall": "本批评论绝大多数为正面支持、赞美和感恩万董的内容，包含大量点赞和爱心表情；少数为中性提问或陈述，无明显负面评论。分类计数：正面86条，中性11条，负面0条。",
+    "negatives": [],
     "positive_count": 86,
     "neutral_count": 11,
-    "analyzed_count": 112,
+    "analyzed_count": 97,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
