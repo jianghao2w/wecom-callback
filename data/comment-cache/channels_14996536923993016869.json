@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14996536923993016869",
-  "started_at": 1796193526,
-  "completed_at": 1796193540,
+  "started_at": 1796199817,
+  "completed_at": 1796199835,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -254,7 +254,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞、爱心表情及对万董的赞美为主，共17条正面；另有3条为普通提问或含义不明的中性陈述，无负面评论。",
+    "overall": "本批评论整体情绪积极正面，以点赞、爱心表情及对万董的赞美为主，共17条正面评论；另有3条中性评论，包括一条普通提问和一条含义不明的标点评论；无负面评论。",
     "negatives": [],
     "positive_count": 17,
     "neutral_count": 3,
