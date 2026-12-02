@@ -1,7 +1,122 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "14997865840191736328",
-  "started_at": 1796191412,
-  "error": ""
+  "started_at": 1796193465,
+  "completed_at": 1796193467,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15001841114146213085",
+      "parent_comment_id": "",
+      "author": "德福建筑装饰博士致远",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1788358821",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14998489026047515149",
+      "parent_comment_id": "",
+      "author": "于荣珍",
+      "content": "[强][强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1787959221",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14998174685032352268",
+      "parent_comment_id": "",
+      "author": "许小豹",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1787921748",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14998153304692824427",
+      "parent_comment_id": "",
+      "author": "有信念就有理想努力吧",
+      "content": "用事实证明一下，都付出了答应我们的能不能实现，",
+      "likes": 1,
+      "created_at": "1787919200",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14998025828786182324",
+      "parent_comment_id": "",
+      "author": "李玉",
+      "content": "[强][强][强][合十][合十][合十]",
+      "likes": 0,
+      "created_at": "1787904003",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14997962137335958007",
+      "parent_comment_id": "",
+      "author": "谭翠兰",
+      "content": "万董辛苦了[合十][合十][合十]",
+      "likes": 1,
+      "created_at": "1787896411",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14997876779176433816",
+      "parent_comment_id": "",
+      "author": "青山绿水3904",
+      "content": "[强][强][强]",
+      "likes": 1,
+      "created_at": "1787886235",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 7,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面为主，多数为点赞和感谢；仅有一条对承诺兑现提出质疑，属负面。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "要求用事实证明并质疑承诺能否兑现，含质疑与催促"
+      }
+    ],
+    "positive_count": 6,
+    "neutral_count": 0,
+    "analyzed_count": 7,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "普通人55岁求安稳，强者从不畏惧年龄，55岁健美赛场拼尽全力！！！#万全通 #wff#新健康 #全民健康运动 ",
+    "create_time": 1787884931,
+    "account_name": "万董健身日记"
+  }
 }
