@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15051657858071726619",
-  "started_at": 1796191156,
-  "completed_at": 1796191164,
+  "started_at": 1796201137,
+  "completed_at": 1796201156,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -563,7 +563,7 @@
       "platform": "channels",
       "comment_id": "15058160113722394633",
       "parent_comment_id": "15052246039583792668",
-      "author": "胡   强",
+      "author": "胡 [苹果]  强",
       "content": "减肥餐也是很可口的",
       "likes": 1,
       "created_at": "1795072569",
@@ -818,71 +818,55 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "评论整体负面倾向明显，主要围绕某自称上亿身家、吃减肥餐的老板展开，多为质疑、嘲讽其吹牛、身价与上市说法，少数点赞鼓励。",
+    "overall": "本批评论围绕某自称上亿身价、吃减肥餐的老板展开，多为质疑、嘲讽其吹牛、上市敲钟说法及生活方式，少量正面鼓励与祝福，整体负面倾向明显。分类计数显示正面11条、中性26条、负面30条，负面评论占比最高。",
     "negatives": [
       {
-        "number": 4,
-        "reason": "以津巴布韦币嘲讽身家夸大"
-      },
-      {
-        "number": 6,
-        "reason": "质疑其资产说法"
-      },
-      {
-        "number": 8,
-        "reason": "质疑上亿身价是自封"
-      },
-      {
         "number": 9,
-        "reason": "以省略号嘲讽其气质与身价不符"
+        "reason": "以省略号暗示质疑其气质与身价不符"
       },
       {
         "number": 11,
-        "reason": "催促质疑是否已上市"
+        "reason": "质疑上市进展"
       },
       {
         "number": 13,
-        "reason": "反问嘲讽其尴尬"
+        "reason": "嘲讽对方尴尬"
       },
       {
         "number": 15,
-        "reason": "以捂脸嘲讽敲钟上市说法"
+        "reason": "以捂脸表情嘲讽敲钟上市说法"
       },
       {
         "number": 17,
-        "reason": "嘲讽网络人均万亿吹牛"
-      },
-      {
-        "number": 18,
-        "reason": "贬损其卖减肥餐及桌上人无关紧要"
+        "reason": "嘲讽网上吹嘘身价"
       },
       {
         "number": 20,
-        "reason": "笑死个人，明显嘲讽"
+        "reason": "嘲笑对方"
       },
       {
         "number": 21,
-        "reason": "质疑敲钟交易所，含嘲讽"
+        "reason": "质疑敲钟上市的真实性"
       },
       {
         "number": 22,
-        "reason": "哎哟高档了，含讥讽"
+        "reason": "语带讽刺"
       },
       {
         "number": 25,
-        "reason": "捂脸表情含嘲讽意味"
+        "reason": "以捂脸表情嘲讽吹牛"
       },
       {
         "number": 30,
-        "reason": "以日元嘲讽身家缩水"
+        "reason": "贬损其所谓上亿身价"
       },
       {
         "number": 31,
-        "reason": "催促质疑能否敲钟上市"
+        "reason": "质疑能否敲钟上市"
       },
       {
         "number": 34,
-        "reason": "嘲讽身份都是自己给的"
+        "reason": "嘲讽身份是自己吹的"
       },
       {
         "number": 35,
@@ -890,19 +874,15 @@
       },
       {
         "number": 39,
-        "reason": "质疑拍一次多少钱，含贬损"
+        "reason": "质疑是摆拍收费"
       },
       {
         "number": 40,
-        "reason": "嘲讽身份都是自己给的"
-      },
-      {
-        "number": 42,
-        "reason": "贬损赛道不好混"
+        "reason": "嘲讽身份是自己给的"
       },
       {
         "number": 44,
-        "reason": "反问嘲讽能否活120岁"
+        "reason": "质疑嘲讽其健康说法"
       },
       {
         "number": 45,
@@ -910,15 +890,15 @@
       },
       {
         "number": 46,
-        "reason": "贬损其白来世间不尝美味"
+        "reason": "贬损其生活方式白活"
       },
       {
         "number": 48,
-        "reason": "清高，含贬损"
+        "reason": "贬损其清高"
       },
       {
         "number": 49,
-        "reason": "捂脸嘲讽活不过120"
+        "reason": "嘲讽其活不到120"
       },
       {
         "number": 54,
@@ -926,7 +906,7 @@
       },
       {
         "number": 57,
-        "reason": "嘲讽这样吃要活一千岁"
+        "reason": "讽刺其饮食方式"
       },
       {
         "number": 58,
@@ -934,35 +914,35 @@
       },
       {
         "number": 60,
-        "reason": "反问有啥乐趣，含贬损"
+        "reason": "质疑其生活无乐趣"
       },
       {
         "number": 62,
-        "reason": "嘲讽不想A直说"
+        "reason": "暗讽其不愿买单"
       },
       {
         "number": 63,
-        "reason": "人身攻击称没有家教"
+        "reason": "人身攻击其没家教"
       },
       {
         "number": 64,
-        "reason": "指责其对别人不尊重"
+        "reason": "指责其不尊重别人"
       },
       {
         "number": 65,
-        "reason": "嘲讽其与常人无异"
+        "reason": "嘲讽贬损"
       },
       {
         "number": 66,
-        "reason": "b王，贬损嘲讽"
+        "reason": "贬损其为装逼王"
       },
       {
         "number": 67,
-        "reason": "贬损其活得累体验不到乐趣"
+        "reason": "贬损其活得累无乐趣"
       }
     ],
-    "positive_count": 10,
-    "neutral_count": 22,
+    "positive_count": 11,
+    "neutral_count": 26,
     "analyzed_count": 67,
     "classification_valid": true,
     "themes": [],
