@@ -8,6 +8,8 @@ from pathlib import Path
 import secrets
 import threading
 import time
+from concurrent.futures import Future
+from queue import Empty, Queue
 from urllib.parse import urlsplit
 
 from approval_store import ApprovalStore
@@ -35,6 +37,7 @@ class ChannelsBrowser:
         self.auth = None
         self.headers = None
         self.generation = 0
+        self.cached_posts = None
         self.page.on('response', self._read_auth)
 
     def _read_auth(self, response):
@@ -43,6 +46,7 @@ class ChannelsBrowser:
             return
         self.auth = None
         self.generation += 1
+        self.cached_posts = None
         try:
             result = response.json()
             if result.get('errCode') != 0 or 'authType' not in (result.get('data') or {}):
@@ -77,11 +81,12 @@ class ChannelsBrowser:
         if self.auth is None or urlsplit(self.page.url).hostname != 'channels.weixin.qq.com':
             raise LoginRequired
         body = {**self.auth, **values, 'timestamp': str(int(time.time() * 1000))}
-        result = self.page.evaluate('''async ({url, headers, body}) => {
+        result = self.page.evaluate(r'''async ({url, headers, body}) => {
             const response = await fetch(url, {method:'POST', redirect:'error',
                 headers:{'content-type':'application/json', ...headers}, body:JSON.stringify(body),
                 signal:AbortSignal.timeout(15000)});
-            return response.json();
+            const raw = await response.text();
+            return JSON.parse(raw.replace(/("(?:commentId|objectId)"\s*:\s*)(\d{16,})(?=\s*[,}])/g, '$1"$2"'));
         }''', {'url': API+endpoint, 'headers': self.headers, 'body': body})
         if result.get('errCode') == 300330:
             self.auth = None
@@ -108,10 +113,28 @@ class ChannelsBrowser:
             seen.add(key)
         raise MatchError
 
-    def export_id(self, video):
-        posts = self._pages('/post/post_list', {'pageSize': 10, 'onlyUnread': False,
+    def creator_posts(self, refresh=False):
+        if not refresh and self.cached_posts is not None:
+            return self.cached_posts
+        self.cached_posts = list(self._pages('/post/post_list', {'pageSize': 10, 'onlyUnread': False,
             'needAllCommentCount': True, 'userpageType': 13, 'forMcn': False},
-            'list', 'continueFlag', 'lastBuff', 'lastBuff')
+            'list', 'continueFlag', 'lastBuff', 'lastBuff'))
+        return self.cached_posts
+
+    def creator_comments(self, export_id, parent=''):
+        args = {'lastBuff': '', 'exportId': export_id, 'commentSelection': False, 'forMcn': False}
+        if parent:
+            args['rootCommentId'] = parent
+        return self._pages('/comment/comment_list', args, 'comment', 'downContinueFlag', 'lastBuff', 'lastBuff')
+
+    def export_id(self, video, *, refresh=True):
+        posts = self.creator_posts(refresh=refresh)
+        official_id = video.get('official_id')
+        if official_id:
+            matches = [post['exportId'] for post in posts if post.get('objectId') == official_id and post.get('exportId')]
+            if len(matches) != 1:
+                raise MatchError
+            return matches[0]
         matches = [post for post in posts if (post.get('desc') or {}).get('description') == video['description']
                    and str(post.get('createTime')) == str(video['create_time']) and post.get('exportId')]
         if len(matches) != 1:
@@ -146,7 +169,8 @@ class ChannelsBrowser:
                     raise MatchError
                 if item.get('media_only') is True:
                     author = item.get('author')
-                    if not author or author == '匿名' or row.get('commentNickname') != author or row.get('commentContent') != '[动画表情]':
+                    if (not author or author == '匿名' or row.get('commentNickname') != author or
+                            row.get('commentContent') not in ('[动画表情]', '[图片]', '[表情图片]')):
                         raise MatchError
                 elif row.get('commentContent') != item['content']:
                     raise MatchError
@@ -196,6 +220,31 @@ class CloudModeration:
         self.reset = False
         self.active = self.store.cloud_enabled(account_key)
         self.armed = self.store.cloud_enrollment_armed(account_key)
+        self.reads = Queue()
+
+    def read(self, operation, timeout=90):
+        """Run a read on the thread that owns the authorized browser session."""
+        future = Future()
+        self.reads.put((operation, future))
+        self.wake.set()
+        try:
+            return future.result(timeout=timeout)
+        finally:
+            future.cancel()
+
+    def finish_read(self, browser=None, error=None):
+        try:
+            operation, future = self.reads.get_nowait()
+        except Empty:
+            return
+        if not future.set_running_or_notify_cancel():
+            return
+        try:
+            if error:
+                raise error
+            future.set_result(operation(browser))
+        except Exception as exc:
+            future.set_exception(exc)
 
     def issue_login(self):
         token = secrets.token_urlsafe(32)
@@ -321,7 +370,7 @@ class CloudModeration:
                 pending_login = challenge and status != 'ready' and time.monotonic() < challenge[1]
                 batches = self.store.confirmed_batches(self.account_key if self.capacity is not None else None) if self.active else []
                 waiting = self.active and self.store.cloud_waiting(self.account_key)
-                work = pending_login or (self.armed and status == 'ready') or (not blocked_login and (batches or waiting))
+                work = pending_login or not self.reads.empty() or (self.armed and status == 'ready') or (not blocked_login and (batches or waiting))
                 if work:
                     idle_since = time.monotonic()
                 if not work:
@@ -390,6 +439,11 @@ class CloudModeration:
                     if self.armed and not self.active and browser.auth is not None and verified == browser.generation:
                         if self.enable_if_verified():
                             self.notice(f'视频号「{self.account}」已验证，云端删除执行器已启用。')
+                    if not self.reads.empty():
+                        if browser.auth is not None and verified == browser.generation:
+                            self.finish_read(browser)
+                        elif time.monotonic() - opened_at > 8:
+                            self.finish_read(error=LoginRequired() if browser.qr() else MatchError())
                     if not self.active:
                         continue
                     batches = self.store.confirmed_batches(self.account_key if self.capacity is not None else None)
@@ -410,6 +464,7 @@ class CloudModeration:
                     verified = None
                     opened_at = 0
                 except Exception as error:
+                    self.finish_read(error=error)
                     print(f'云端浏览器暂不可用: {type(error).__name__}', flush=True)
                     self.publish_status('unavailable')
                     if context:

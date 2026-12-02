@@ -22,9 +22,10 @@ from approval_coordinator import execute_confirmed_batch
 from channels_delete import delete_verified_batch
 from channels_session_probe import check_session
 from monitor_schedule import BEIJING_OFFSET, DAY, HOUR, MATURE_AGE, ScheduleStore
+import channels_official_read
 from deepseek_batch import DeepSeekBatch
 from media_comment_analysis import media_urls, analyze_image
-from cloud_moderation import LOGIN_PAGE
+from cloud_moderation import LOGIN_PAGE, LoginRequired
 from cloud_accounts import CloudAccounts
 import secrets
 
@@ -410,6 +411,13 @@ COLLECTING = set()
 SCHEDULE_TICK_LOCK = threading.Lock()
 MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6ec0edfd6525f7eb260e6@finder'
 MONITORED_CHANNEL_NAME = '万董健身日记'
+CHANNELS_OFFICIAL_READ = os.environ.get('CHANNELS_OFFICIAL_READ', '') == '1'
+
+
+def monitored_channel_browser():
+    if not cloud_moderation:
+        raise RuntimeError('云端视频号浏览器未配置')
+    return cloud_moderation.choose(name=MONITORED_CHANNEL_NAME)
 
 
 def channel_sync_slot(now):
@@ -451,10 +459,14 @@ def channel_sync_loop():
         try:
             now = int(time.time())
             slot = channel_sync_slot(now)
-            if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and TIKHUB_TOKEN:
+            if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
                 store = ScheduleStore(APPROVAL_DB_PATH)
                 if slot is not None and store.last_account_sync(MONITORED_CHANNEL) < slot:
-                    works = fetch_monitored_channel_works(now)
+                    if CHANNELS_OFFICIAL_READ:
+                        posts = monitored_channel_browser().read(lambda browser: browser.creator_posts(refresh=True))
+                        works = channels_official_read.catalog(posts, store.account_work_metadata(), MONITORED_CHANNEL_NAME, now)
+                    else:
+                        works = fetch_monitored_channel_works(now)
                     added = store.sync_account_works(MONITORED_CHANNEL, slot, works, APPROVAL_CHAT_ID)
                     print(f'视频号账号作品同步完成：{MONITORED_CHANNEL_NAME}，共 {len(works)} 条，新增监控 {added} 条', flush=True)
                 send_account_sync_notices(store)
@@ -753,6 +765,75 @@ def fetch_all_replies(platform, content_id, primary_comments, video_context=''):
             raise RuntimeError('楼中楼达到分页上限，采集未完成')
     return replies, page_count
 
+
+MEDIA_CACHE_FIELDS = ('media_status', 'media_reason', 'media_description', 'visual_sentiment', 'analysis_content')
+
+
+def hydrate_official_media(comments, export_id, metadata, previous, started):
+    content_id = metadata['id']
+    store = ScheduleStore(APPROVAL_DB_PATH)
+    saved = store.account_media(content_id)
+    for item in previous.get('comments') or []:
+        if item.get('media_status') in ('analyzed', 'partial') and item.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
+            saved.setdefault(item['comment_id'], {key: item[key] for key in MEDIA_CACHE_FIELDS if key in item})
+    wanted = {}
+    for item in comments:
+        if item.get('media_reason') != '动态表情或图片待补取':
+            continue
+        cached = saved.get(item['comment_id'], {})
+        item.update({key: cached[key] for key in MEDIA_CACHE_FIELDS if key in cached})
+        if cached.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
+            item['content_unavailable'] = False
+        elif cached.get('attempted_at', 0) <= started - DAY:
+            wanted[item['comment_id']] = item
+    attempts = {cid: {**saved.get(cid, {}), 'attempted_at': started} for cid in wanted}
+    if wanted and TIKHUB_TOKEN and FULL_ANALYSIS_ENABLED:
+        try:
+            native_id = metadata.get('tikhub_id') or (content_id if len(content_id) < 25 else '')
+            if not native_id:
+                detail = (tikhub_json('https://api.tikhub.io/api/v1/wechat_channels/v2/fetch_video_detail',
+                                      {'export_id': export_id, 'raw': False}).get('data') or {})
+                if detail.get('username') != MONITORED_CHANNEL or safe_int(detail.get('create_time')) != metadata['create_time']:
+                    raise ValueError('补取图片的作品归属无法核验')
+                native_id = str(detail.get('id') or '')
+                if not re.fullmatch(r'\d{15,25}', native_id):
+                    raise ValueError('补取图片缺少作品编号')
+            hydrate_channel_pages(native_id, comments, wanted, attempts, metadata['description'])
+        except Exception as error:
+            print(f'官方评论图片补取失败: {type(error).__name__}', flush=True)
+    if attempts:
+        store.save_account_media(content_id, attempts)
+
+
+def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
+    parents = {item['comment_id']: item['content'] for item in comments if not item['parent_comment_id']}
+    budget = 20
+    roots = list(dict.fromkeys(item['parent_comment_id'] for item in wanted.values()))
+    for root in roots:
+        cursor, seen = None, set()
+        while budget and any(item['parent_comment_id'] == root for item in wanted.values()):
+            body = {'object_id': native_id, 'raw': True}
+            if root:
+                body['comment_id'] = root
+            if cursor:
+                body['last_buffer'] = cursor
+            budget -= 1
+            payload = tikhub_json('https://api.tikhub.io/api/v1/wechat_channels/v2/fetch_video_comments', body)
+            rows, more, cursor = channel_page(payload.get('data'))
+            for row in rows:
+                cid = str(first_value(row, 'commentId', 'comment_id', 'id') or '')
+                item = wanted.get(cid)
+                if item is None or item['parent_comment_id'] != root:
+                    continue
+                add_media_analysis(item, row, parents.get(root, ''), video_context)
+                attempts[cid].update({key: item[key] for key in MEDIA_CACHE_FIELDS if key in item})
+                wanted.pop(cid)
+            if not more:
+                break
+            if not cursor or cursor in seen:
+                raise RuntimeError('图片补取分页游标异常')
+            seen.add(cursor)
+
 def collect_target(platform, content_id, chat_id="", on_complete=None, first_run=False):
     key = (str(platform), str(content_id))
     with COLLECTION_LOCK:
@@ -773,21 +854,31 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
                 except (OSError, ValueError, RuntimeError, TypeError) as error:
                     print(f"读取作品信息失败: {type(error).__name__}")
             video_context = str(metadata.get('description') or '') if str(metadata.get('id') or '') == str(content_id) else ''
-            comments, pages, capped = fetch_all_comments(platform, content_id, checkpoint, video_context)
-            primary_count = len(comments)
             reply_pages = 0
-            if platform == 'channels':
-                replies, reply_pages = fetch_all_replies(platform, content_id, comments, video_context)
-                for parent in comments:
-                    parent.pop('_inline_replies', None)
-                    parent.pop('_fetch_replies', None)
-                comments.extend(replies)
+            official = (CHANNELS_OFFICIAL_READ and platform == 'channels' and
+                        metadata.get('account_name') == MONITORED_CHANNEL_NAME)
+            if official:
+                comments, export_id = monitored_channel_browser().read(
+                    lambda browser: channels_official_read.comments(browser, metadata))
+                hydrate_official_media(comments, export_id, metadata, previous, started)
+                pages, capped = 0, False
+                primary_count = sum(not item['parent_comment_id'] for item in comments)
+            else:
+                comments, pages, capped = fetch_all_comments(platform, content_id, checkpoint, video_context)
+                primary_count = len(comments)
+                if platform == 'channels':
+                    replies, reply_pages = fetch_all_replies(platform, content_id, comments, video_context)
+                    for parent in comments:
+                        parent.pop('_inline_replies', None)
+                        parent.pop('_fetch_replies', None)
+                    comments.extend(replies)
             result = {
                 "status": "complete", "platform": platform, "content_id": content_id,
                 "started_at": started, "completed_at": int(time.time()), "pages": pages,
                 "page_limit_reached": capped, "comments": comments,
                 "primary_count": primary_count, "reply_count": len(comments) - primary_count,
                 "reply_pages": reply_pages,
+                "source": "wechat_assistant" if official else "tikhub",
             }
             if FULL_ANALYSIS_ENABLED:
                 numbered = [{**comment, 'number': i + 1} for i, comment in enumerate(comments)]
@@ -1065,6 +1156,19 @@ def cloud_login_manage():
         counts = len(cloud_moderation.store.cloud_accounts())
         return jsonify(account=cloud.account, status=cloud.status, enabled=cloud.active, armed=cloud.armed, accounts=counts), 200, cloud_headers()
     action = body.get('action')
+    if action == 'read-probe' and cloud.account == MONITORED_CHANNEL_NAME:
+        try:
+            def probe(browser):
+                posts = browser.creator_posts(refresh=True)
+                validated = channels_official_read.catalog(posts, ScheduleStore(APPROVAL_DB_PATH).account_work_metadata(),
+                                                           MONITORED_CHANNEL_NAME, int(time.time()))
+                rows, _ = channels_official_read.comments(browser, load_video_metadata(cloud.anchor_id))
+                return {'works': len(validated), 'sample_comments': len(rows)}
+            return jsonify(cloud.read(probe, timeout=55)), 200, cloud_headers()
+        except LoginRequired:
+            return jsonify(error='login_required'), 409, cloud_headers()
+        except Exception as error:
+            return jsonify(error=type(error).__name__), 503, cloud_headers()
     if action == 'login':
         return jsonify(account=cloud.account, url=cloud.issue_login()), 200, cloud_headers()
     if action == 'arm':
@@ -1499,7 +1603,7 @@ if __name__ == '__main__':
     print(f"Webhook: {'已配置' if WECOM_BOT_WEBHOOK else '未配置'}")
     print(f"Dify API: {'已配置' if DIFY_API_URL else '未配置'}")
     threading.Thread(target=monitor_loop, daemon=True).start()
-    if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and TIKHUB_TOKEN:
+    if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
         threading.Thread(target=channel_sync_loop, daemon=True, name='channel-account-sync').start()
     if APPROVAL_DB_PATH and APPROVAL_API_TOKEN and APPROVAL_CHAT_ID and WECOM_BOT_WEBHOOK and os.environ.get('RAILWAY_PUBLIC_DOMAIN'):
         cloud_moderation = CloudAccounts(APPROVAL_DB_PATH,

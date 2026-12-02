@@ -69,6 +69,9 @@ class ScheduleStore:
             db.execute('''CREATE TABLE IF NOT EXISTS account_sync_notices (
                 username TEXT NOT NULL, slot INTEGER NOT NULL, added INTEGER NOT NULL,
                 total INTEGER NOT NULL, PRIMARY KEY(username,slot))''')
+            db.execute('''CREATE TABLE IF NOT EXISTS account_comment_media (
+                content_id TEXT NOT NULL, comment_id TEXT NOT NULL, analysis TEXT NOT NULL,
+                PRIMARY KEY(content_id,comment_id))''')
 
     @contextmanager
     def _connect(self):
@@ -134,6 +137,20 @@ class ScheduleStore:
         with self._connect() as db:
             row = db.execute('SELECT metadata FROM account_works WHERE content_id=?', (content_id,)).fetchone()
             return json.loads(row[0]) if row else {}
+
+    def account_work_metadata(self):
+        with self._connect() as db:
+            return [json.loads(row[0]) for row in db.execute('SELECT metadata FROM account_works')]
+
+    def account_media(self, content_id):
+        with self._connect() as db:
+            return {cid: json.loads(data) for cid, data in db.execute(
+                'SELECT comment_id,analysis FROM account_comment_media WHERE content_id=?', (content_id,))}
+
+    def save_account_media(self, content_id, records):
+        with self._connect() as db:
+            db.executemany('''INSERT OR REPLACE INTO account_comment_media VALUES(?,?,?)''',
+                           [(content_id, cid, json.dumps(record, ensure_ascii=False)) for cid, record in records.items()])
 
     def claim_due(self, now=None, *, limit=None):
         now=int(time.time() if now is None else now)
