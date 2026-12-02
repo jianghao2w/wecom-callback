@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15058846813045721612",
-  "started_at": 1796190700,
-  "completed_at": 1796190714,
+  "started_at": 1796200657,
+  "completed_at": 1796200677,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -273,18 +273,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058973534347532432",
-      "parent_comment_id": "",
-      "author": "老许",
-      "content": "下个月18号。",
-      "likes": 0,
-      "created_at": "1795169536",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058972615994579855",
       "parent_comment_id": "",
       "author": "于荣珍",
@@ -477,18 +465,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058879269089971175",
-      "parent_comment_id": "",
-      "author": "戴斌",
-      "content": "18号",
-      "likes": 0,
-      "created_at": "1795158299",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058879112761186913",
       "parent_comment_id": "",
       "author": "卫海测控短剧",
@@ -611,26 +587,17 @@
       "media_description": "黄色像素表情半睁眼张嘴笑并带汗滴，评论为空，视频文案为团队鼓劲打气，无明确讽刺或负面指向。"
     }
   ],
-  "primary_count": 49,
+  "primary_count": 47,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共39条正面评论，多为点赞、鼓励和感恩；中性评论8条，主要为询问或表情；负面评论2条，涉及对承诺的质疑和嘲讽。",
-    "negatives": [
-      {
-        "number": 23,
-        "reason": "暗示拖延，嘲讽承诺"
-      },
-      {
-        "number": 40,
-        "reason": "提及18号，暗示拖延，嘲讽承诺"
-      }
-    ],
+    "overall": "本批评论整体情绪积极正面，绝大多数为点赞、加油、感恩等正面支持表达，少数为简单应答或含义不明的表情，无负面内容。",
+    "negatives": [],
     "positive_count": 39,
     "neutral_count": 8,
-    "analyzed_count": 49,
+    "analyzed_count": 47,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
