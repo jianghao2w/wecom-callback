@@ -1,31 +1,19 @@
 {
-  "status": "complete",
+  "status": "collecting",
   "platform": "channels",
   "content_id": "15061803593908554244",
-  "started_at": 1795739584,
-  "completed_at": 1795739589,
-  "pages": 2,
-  "page_limit_reached": false,
   "comments": [
     {
       "comment_id": "15061822864752712597",
-      "author": "黄河",
+      "author": "黄爱子1...",
       "content": "万董我们相信您加油！[强][强]",
       "likes": 4,
       "replies": 0,
       "created_at": 1795509203,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063251081503841141",
-      "author": "工控彭于晏",
-      "content": "你这美国上市的时差这么大吗",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795679459,
-      "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15062437831763298669",
@@ -35,37 +23,21 @@
       "replies": 0,
       "created_at": 1795582512,
       "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
-      "comment_id": "15061851521289947157",
-      "author": "袁袁",
-      "content": "真的要感谢可董事长给我遇上了时光机。",
-      "likes": 1,
-      "replies": 0,
-      "created_at": 1795512619,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15061833973660392781",
-      "author": "一小杯酒",
-      "content": "万哥！加油！[强][强]",
-      "likes": 2,
-      "replies": 0,
-      "created_at": 1795510527,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15063154237214624453",
-      "author": "张国凤1353",
-      "content": "万总[强][强][强][强][强][强]合发怎么样了",
+      "comment_id": "15066863270853609534",
+      "author": "赵昂奶奶",
+      "content": "合发的伙伴的线什么时候回来",
       "likes": 0,
       "replies": 0,
-      "created_at": 1795667915,
+      "created_at": 1796110066,
       "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15063315532481042497",
@@ -75,7 +47,33 @@
       "replies": 0,
       "created_at": 1795687142,
       "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15063251081503841141",
+      "author": "工控彭于晏",
+      "content": "你这美国上市的时差这么大吗",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795679459,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15063154237214624453",
+      "author": "张国凤1353",
+      "content": "万总[强][强][强][强][强][强]合发怎么样了",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795667915,
+      "platform": "channels",
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15062604146744102182",
@@ -85,7 +83,9 @@
       "replies": 0,
       "created_at": 1795602339,
       "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15062410275833256038",
@@ -95,37 +95,9 @@
       "replies": 0,
       "created_at": 1795579227,
       "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15061916404920818522",
-      "author": "黄堇贻",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795520353,
-      "platform": "channels",
-      "content_unavailable": false
-    },
-    {
-      "comment_id": "15061957599476980206",
-      "author": "龙怡山庄...",
-      "content": "[评论内容无法获取]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795525264,
-      "platform": "channels",
-      "content_unavailable": true
-    },
-    {
-      "comment_id": "15061925301134104670",
-      "author": "青山绿水3904",
-      "content": "[强][强][强]",
-      "likes": 0,
-      "replies": 0,
-      "created_at": 1795521414,
-      "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15062220084245367324",
@@ -135,7 +107,9 @@
       "replies": 0,
       "created_at": 1795556555,
       "platform": "channels",
-      "content_unavailable": false
+      "content_unavailable": false,
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061957657781934572",
@@ -145,7 +119,14 @@
       "replies": 0,
       "created_at": 1795525271,
       "platform": "channels",
-      "content_unavailable": true
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "红玫瑰捧花配“祝賀 pje”字样，属祝贺类画面",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：红玫瑰捧花配“祝賀 pje”字样，属祝贺类画面",
+      "_inline_replies": [],
+      "_fetch_replies": false
     },
     {
       "comment_id": "15061957627394660841",
@@ -155,25 +136,36 @@
       "replies": 0,
       "created_at": 1795525268,
       "platform": "channels",
-      "content_unavailable": true
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "卡通点赞图配文“为你点赞”，结合视频宣传风口红利，表达正面认可与鼓励",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：卡通点赞图配文“为你点赞”，结合视频宣传风口红利，表达正面认可与鼓励",
+      "_inline_replies": [],
+      "_fetch_replies": false
+    },
+    {
+      "comment_id": "15061957599476980206",
+      "author": "龙怡山庄...",
+      "content": "[评论内容无法获取]",
+      "likes": 0,
+      "replies": 0,
+      "created_at": 1795525264,
+      "platform": "channels",
+      "content_unavailable": false,
+      "media_only": true,
+      "media_status": "analyzed",
+      "media_description": "三人持红绸鼓槌击鼓，画面喜庆，无文字评论",
+      "visual_sentiment": "positive",
+      "analysis_content": "图片或表情描述：三人持红绸鼓槌击鼓，画面喜庆，无文字评论",
+      "_inline_replies": [],
+      "_fetch_replies": false
     }
   ],
-  "analysis": {
-    "no_comments": false,
-    "overall": "本批评论以点赞鼓励和普通提问为主，整体情绪偏正面，无负面攻击性内容。分类计数显示正面5条、中性7条、负面0条。",
-    "negatives": [],
-    "positive_count": 5,
-    "neutral_count": 7,
-    "analyzed_count": 12,
-    "classification_valid": true,
-    "themes": [],
-    "urgent": [],
-    "response_suggestions": [],
-    "unavailable_count": 3
-  },
-  "video": {
-    "description": "两次从零到一拿到大结果,如今布局Ai+中医,邀你一起抢占风口红利。#万全通 #新健康运动 #带货",
-    "create_time": 1795506905,
-    "account_name": ""
-  }
+  "pages": 1,
+  "cursor": 0,
+  "last_buffer": "CiwI7rPIlqnUtIPRARiVt8Sbg4OWg9EBGO2SoO317KGE0QE47rPIlqnUtIPRAQ==",
+  "source_version": 3,
+  "updated_at": 1796173235
 }
