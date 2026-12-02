@@ -1,7 +1,129 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15042279056142371352",
-  "started_at": 1796191215,
-  "error": ""
+  "started_at": 1796192050,
+  "completed_at": 1796192064,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15064493525515705697",
+      "parent_comment_id": "",
+      "author": "曾祥滔4581",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1795827570",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15063714694604327855",
+      "parent_comment_id": "",
+      "author": "李宝强",
+      "content": "感恩万董",
+      "likes": 0,
+      "created_at": "1795734726",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15061609634700068884",
+      "parent_comment_id": "",
+      "author": "封岗",
+      "content": "这个玩意在我们医疗行业早都开始推广了，不是新东西",
+      "likes": 0,
+      "created_at": "1795483784",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15044327373705252216",
+      "parent_comment_id": "",
+      "author": "李震",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1793423577",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042761637563931597",
+      "parent_comment_id": "",
+      "author": "雪中花",
+      "content": "已经用上了[偷笑]",
+      "likes": 1,
+      "created_at": "1793236927",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042671827621710579",
+      "parent_comment_id": "",
+      "author": "李东英",
+      "content": "[强][强][强][爱心][爱心][爱心]",
+      "likes": 1,
+      "created_at": "1793226221",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042453903741427028",
+      "parent_comment_id": "",
+      "author": "一小杯酒7869",
+      "content": "万哥！你都努力去做了！我们也要拿铁",
+      "likes": 1,
+      "created_at": "1793200242",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15042282972010187033",
+      "parent_comment_id": "",
+      "author": "户黄柳宗",
+      "content": "[强]",
+      "likes": 2,
+      "created_at": "1793179866",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 8,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面支持为主，包含点赞、感恩和鼓励；仅有一条为中性行业陈述，无负面评论。",
+    "negatives": [],
+    "positive_count": 7,
+    "neutral_count": 1,
+    "analyzed_count": 8,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "AI万全机数字中医，一次跑通富翁路！！！#万全通 #新健康运动 #健康运动 ",
+    "create_time": 1793179399,
+    "account_name": "万董健身日记"
+  }
 }
