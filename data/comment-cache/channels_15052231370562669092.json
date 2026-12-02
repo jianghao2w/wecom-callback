@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15052231370562669092",
-  "started_at": 1796191098,
-  "completed_at": 1796191146,
+  "started_at": 1796201077,
+  "completed_at": 1796201095,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -17,7 +17,7 @@
       "created_at": "1794409519",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 4
+      "replies": 5
     },
     {
       "platform": "channels",
@@ -27,6 +27,18 @@
       "content": "十一月十八号",
       "likes": 11,
       "created_at": "1794448879",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067601173791706017",
+      "parent_comment_id": "15052598047709399262",
+      "author": "龙城划划线",
+      "content": "说18号，又没说哪个月，哪一年哈哈",
+      "likes": 0,
+      "created_at": "1796198031",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -105,6 +117,18 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15064880692972293377",
+      "parent_comment_id": "",
+      "author": "666587488",
+      "content": "在你来之前，咱们厂都没有播音室",
+      "likes": 3,
+      "created_at": "1795873724",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15054429018062920348",
       "parent_comment_id": "",
       "author": "梦鹿得鱼",
@@ -135,18 +159,6 @@
       "content": "他还说他比马云更厉害[Doge][Doge][Doge]",
       "likes": 0,
       "created_at": "1796110100",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15064880692972293377",
-      "parent_comment_id": "",
-      "author": "666587488",
-      "content": "在你来之前，咱们厂都没有播音室",
-      "likes": 2,
-      "created_at": "1795873724",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -547,65 +559,81 @@
     }
   ],
   "primary_count": 36,
-  "reply_count": 8,
+  "reply_count": 9,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论中，部分用户对董事长健美状态表达赞美和支持，但多条评论围绕敲钟上市进行催促和质疑，整体情绪偏负面。分类计数显示正面18条、中性14条、负面12条。",
+    "overall": "评论围绕“敲钟上市”话题，整体情绪偏负面，以催促、质疑和嘲讽为主；同时存在对董事长健美与自律的正面赞美，另有少量普通提问与表情陈述。",
     "negatives": [
       {
         "number": 1,
-        "reason": "催促敲钟，隐含质疑"
+        "reason": "以捂脸表情追问敲钟，含催促与质疑意味"
       },
       {
-        "number": 4,
-        "reason": "强调日期，暗示未敲钟，质疑"
+        "number": 3,
+        "reason": "嘲讽上市日期含糊、迟迟不敲钟"
       },
       {
-        "number": 7,
-        "reason": "强调18号，暗示未敲钟，质疑"
+        "number": 5,
+        "reason": "暗示18号已到却未敲钟，含催促质疑"
       },
       {
-        "number": 9,
-        "reason": "质疑上市准备，要求材料"
+        "number": 6,
+        "reason": "以“今天1号”暗讽日期说法，含嘲讽"
+      },
+      {
+        "number": 8,
+        "reason": "以捂脸重复“18号了”，暗讽未敲钟"
       },
       {
         "number": 11,
-        "reason": "嘲讽自比马云"
+        "reason": "质疑上市真实性，要求出示辅导材料"
       },
       {
         "number": 13,
-        "reason": "质疑敲钟未响"
+        "reason": "以狗头表情嘲讽其自比马云"
       },
       {
-        "number": 17,
-        "reason": "催促敲钟，质疑"
+        "number": 14,
+        "reason": "反问18号钟没敲响，含嘲讽质疑"
       },
       {
         "number": 18,
-        "reason": "呵呵表达嘲讽"
+        "reason": "催促并质疑敲钟进展"
       },
       {
-        "number": 35,
-        "reason": "催促敲钟，质疑"
+        "number": 19,
+        "reason": "“呵呵”含嘲讽意味"
       },
       {
-        "number": 40,
-        "reason": "嘲讽自称董事长"
+        "number": 20,
+        "reason": "抠鼻表情含轻蔑嘲讽"
+      },
+      {
+        "number": 36,
+        "reason": "以呲牙表情追问敲钟，含催促质疑"
+      },
+      {
+        "number": 38,
+        "reason": "追问上市时间，含催促质疑"
       },
       {
         "number": 41,
-        "reason": "提醒18号，隐含催促质疑"
+        "reason": "嘲讽其自称董事长"
       },
       {
-        "number": 44,
-        "reason": "质疑敲钟是否进行"
+        "number": 42,
+        "reason": "提醒18号，暗含催促质疑"
+      },
+      {
+        "number": 45,
+        "reason": "反问钟还敲不敲，含催促质疑"
       }
     ],
     "positive_count": 18,
-    "neutral_count": 14,
-    "analyzed_count": 44,
+    "neutral_count": 11,
+    "analyzed_count": 45,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
