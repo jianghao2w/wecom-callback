@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15003030027932666383",
-  "started_at": 1796193311,
-  "completed_at": 1796193332,
+  "started_at": 1796199277,
+  "completed_at": 1796199295,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -64,7 +64,7 @@
       "platform": "channels",
       "comment_id": "15008628204763355291",
       "parent_comment_id": "",
-      "author": "[emoji]天使的翅膀[emoji]",
+      "author": "🌻天使的翅膀🌻",
       "content": "爱拼才会赢/:strong/:strong/:strong/:strong/:strong",
       "likes": 0,
       "created_at": "1789167905",
@@ -167,36 +167,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007405510379576410",
-      "parent_comment_id": "",
-      "author": "芝麻开花一",
-      "content": "[衰][衰]",
-      "likes": 0,
-      "created_at": "1789022148",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 14,
+  "primary_count": 13,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面鼓励为主，包含点赞、强、爱心等表情；中性评论为普通提问，负面评论为衰表情。",
-    "negatives": [
-      {
-        "number": 14,
-        "reason": "衰表情表达贬损或失望"
-      }
-    ],
+    "overall": "本批评论整体情绪积极，以点赞、爱心等表情为主，内容多为正面鼓励与赞美；另有少量普通提问，无负面评论。",
+    "negatives": [],
     "positive_count": 11,
     "neutral_count": 2,
-    "analyzed_count": 14,
+    "analyzed_count": 13,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
