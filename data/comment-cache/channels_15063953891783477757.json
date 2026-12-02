@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15063953891783477757",
-  "started_at": 1796190557,
-  "completed_at": 1796190592,
+  "started_at": 1796200357,
+  "completed_at": 1796200379,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -63,6 +63,18 @@
       "content": "这背景音乐，真正的印记了万百万十几年的经历，不达目的不罢休的意志！他真的太辛苦了",
       "likes": 3,
       "created_at": "1795784949",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067577661432012392",
+      "parent_comment_id": "",
+      "author": "王学勤",
+      "content": "周处来也！",
+      "likes": 0,
+      "created_at": "1796195228",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -261,21 +273,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15064764499486644265",
-      "parent_comment_id": "",
-      "author": "志W",
-      "content": "[Facepalm][Facepalm][Facepalm]/::D/::D[动画表情]",
-      "likes": 0,
-      "created_at": "1795859873",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
-      "media_description": "评论包含捂脸表情和笑脸动画，未结合画面或文案表达明确态度，含义不清"
-    },
-    {
-      "platform": "channels",
       "comment_id": "15064756070377523501",
       "parent_comment_id": "",
       "author": "自强自立余生",
@@ -441,20 +438,6 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15064499712751638995",
-      "parent_comment_id": "",
-      "author": "盗龄健康张新叶",
-      "content": "[动画表情]",
-      "likes": 0,
-      "created_at": "1795828308",
-      "content_unavailable": true,
-      "media_only": true,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "资源地址不可用"
     },
     {
       "platform": "channels",
@@ -825,7 +808,7 @@
       "platform": "channels",
       "comment_id": "15064114875964198157",
       "parent_comment_id": "",
-      "author": "丽萍🌺",
+      "author": "丽萍[emoji]",
       "content": "[强][强][强][合十][合十][合十][爱心][爱心]",
       "likes": 2,
       "created_at": "1795782432",
@@ -1007,13 +990,13 @@
       "replies": 0
     }
   ],
-  "primary_count": 81,
+  "primary_count": 80,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "评论整体以正面情绪为主，主要表达对万董的感恩、信任和支持，并包含点赞表情；少数为中性提问或陈述；无负面评论。",
+    "overall": "本批评论绝大多数为正面，表达对万董的感恩、信任和支持，以及投资分红的喜悦；少数为中性提问或陈述；无负面评论。",
     "negatives": [],
     "positive_count": 71,
     "neutral_count": 10,
@@ -1022,7 +1005,7 @@
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "所有难熬的时刻，都是登顶前最后的考验，同心聚力 沉心深耕，相信万总 相信我们团队！#万全通 #新健康运动 #健康运动",
