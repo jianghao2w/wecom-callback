@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14996592253855468069",
-  "started_at": 1796193495,
-  "completed_at": 1796193517,
+  "started_at": 1796199757,
+  "completed_at": 1796199775,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -39,18 +39,6 @@
       "content": "辛苦了万董[合十][合十][合十]",
       "likes": 3,
       "created_at": "1787744794",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056569399674669641",
-      "parent_comment_id": "",
-      "author": "余腊",
-      "content": "明天18号要赴美敲钟了[捂脸]",
-      "likes": 0,
-      "created_at": "1794882941",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -114,18 +102,6 @@
       "content": "[强][强][强][强][强]",
       "likes": 0,
       "created_at": "1791111918",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011710626051591218",
-      "parent_comment_id": "",
-      "author": "蜡笔小新",
-      "content": "在美上市了吗",
-      "likes": 1,
-      "created_at": "1789535358",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -388,26 +364,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 31,
+  "primary_count": 29,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共25条正面评论，包含大量赞美、支持和点赞表情；中性评论3条，涉及提问和调侃；负面评论2条，主要对上市表示质疑和嘲讽。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "嘲讽敲钟，暗示未上市"
-      },
-      {
-        "number": 10,
-        "reason": "质疑是否在美上市"
-      }
-    ],
+    "overall": "本批评论以正面赞赏为主，多为点赞、强、爱心等表情及对万董的称赞感谢；少数为中性提问或调侃，无负面评论。总计正面25条、中性3条、负面0条。",
+    "negatives": [],
     "positive_count": 25,
     "neutral_count": 3,
-    "analyzed_count": 30,
+    "analyzed_count": 28,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
