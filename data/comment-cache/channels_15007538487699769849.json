@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15007538487699769849",
-  "started_at": 1796198857,
-  "completed_at": 1796198878,
+  "started_at": 1796291537,
+  "completed_at": 1796291557,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -994,7 +994,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "三张相同图片展示“好人 有好报”文字，结合视频批判“吃得苦中苦”的语境，可能暗讽好人未必有好报，但证据不足"
     },
     {
@@ -1228,16 +1228,16 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论绝大多数为正面支持、赞美和感恩万董的内容，包含大量点赞和爱心表情；少数为中性提问或陈述，无明显负面评论。分类计数：正面86条，中性11条，负面0条。",
+    "overall": "本批评论绝大多数为正面支持、赞美和感恩，少量中性提问或含义不明，无负面评论。",
     "negatives": [],
     "positive_count": 86,
-    "neutral_count": 11,
-    "analyzed_count": 97,
+    "neutral_count": 12,
+    "analyzed_count": 98,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "“吃得苦中苦，方为人上人”这句话，害了多少人？前半句是自虐，后半句是傲慢。真正从底层杀出来的人，反而最懂尊重别人。#万全通 #新健康运动 #新健康",
