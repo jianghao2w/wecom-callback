@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15066426515860818421",
-  "started_at": 1796222100,
-  "completed_at": 1796222122,
+  "started_at": 1796292977,
+  "completed_at": 1796292997,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15067663744009379351",
-      "parent_comment_id": "",
-      "author": "美好",
-      "content": "你们的梦，是别人精心设计的圈套，醒醒吧[捂脸]",
-      "likes": 4,
-      "created_at": "1796205490",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15066738113131317523",
@@ -69,36 +57,96 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15068379636683050008",
+      "parent_comment_id": "",
+      "author": "苏琴413",
+      "content": "[强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1796290831",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068250432096574234",
+      "parent_comment_id": "",
+      "author": "时来运转",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1796275428",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068219178622520244",
+      "parent_comment_id": "",
+      "author": "金瑞凌云，",
+      "content": "多少人相信你，没买的股没见一分钱回头",
+      "likes": 0,
+      "created_at": "1796271703",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068214593112907276",
+      "parent_comment_id": "",
+      "author": "波",
+      "content": "这里有很多人能成为下一个富豪。[捂脸][捂脸]",
+      "likes": 0,
+      "created_at": "1796271156",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068166287043333299",
+      "parent_comment_id": "",
+      "author": "顺风顺水",
+      "content": "去东南亚你们都能成功",
+      "likes": 0,
+      "created_at": "1796265397",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067835020130392253",
+      "parent_comment_id": "",
+      "author": "你有人能比得过我",
+      "content": "[强][强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796225907",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067829875007622443",
+      "parent_comment_id": "",
+      "author": "如沐春风",
+      "content": "一起哭！",
+      "likes": 0,
+      "created_at": "1796225294",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15067801991753893958",
       "parent_comment_id": "",
       "author": "慧静9851",
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1796221970",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067791425131190320",
-      "parent_comment_id": "",
-      "author": "王福亮7145",
-      "content": "不是三个月18号在美国上市了吗",
-      "likes": 0,
-      "created_at": "1796220710",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067704318011119915",
-      "parent_comment_id": "",
-      "author": "浮生若茶",
-      "content": "那我10年前图的7000",
-      "likes": 0,
-      "created_at": "1796210326",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -442,7 +490,7 @@
       "created_at": "1796087034",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 2
+      "replies": 3
     },
     {
       "platform": "channels",
@@ -464,6 +512,18 @@
       "content": "你拿到钱了",
       "likes": 0,
       "created_at": "1796217558",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067998332293548854",
+      "parent_comment_id": "15066670063434205949",
+      "author": "一千个开心的理由！！！",
+      "content": "托",
+      "likes": 0,
+      "created_at": "1796245376",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -692,7 +752,7 @@
       "created_at": "1796076315",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 3
+      "replies": 5
     },
     {
       "platform": "channels",
@@ -726,6 +786,30 @@
       "content": "你真敢说实话[强]",
       "likes": 0,
       "created_at": "1796191110",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068108062387604797",
+      "parent_comment_id": "15066580147358211279",
+      "author": "皓月",
+      "content": "为什么我10万只收到1万分红？？",
+      "likes": 0,
+      "created_at": "1796258456",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068153609231473095",
+      "parent_comment_id": "15066580147358211279",
+      "author": "文艺传媒人",
+      "content": "布局在后",
+      "likes": 0,
+      "created_at": "1796263886",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -804,18 +888,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15066783730923804979",
-      "parent_comment_id": "",
-      "author": "鸿飛骏驻",
-      "content": "千古不染",
-      "likes": 0,
-      "created_at": "1796100584",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15066748953537354298",
       "parent_comment_id": "",
       "author": "莲子米儿",
@@ -824,7 +896,7 @@
       "created_at": "1796096438",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
+      "replies": 2
     },
     {
       "platform": "channels",
@@ -837,32 +909,68 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067998042244647719",
+      "parent_comment_id": "15066748953537354298",
+      "author": "一千个开心的理由！！！",
+      "content": "托",
+      "likes": 0,
+      "created_at": "1796245341",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
-  "primary_count": 62,
-  "reply_count": 6,
+  "primary_count": 65,
+  "reply_count": 10,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪以正面为主，共55条正面评论，主要表现为点赞、爱心、合十等表情以及“加油”“合作共赢”等鼓励性表达；中性评论10条，多为含义不明的普通陈述；负面评论3条，主要质疑上市承诺并提及多年投入未获回报。",
+    "overall": "本批评论整体以正面情绪为主，共58条正面评论，多表现为表情支持与鼓励；中性评论8条；负面评论9条，包含质疑、讽刺及疑似虚假宣传内容，需注意识别。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "称对方的梦是圈套，带有贬损和质疑"
-      },
-      {
         "number": 7,
-        "reason": "以“不是三个月18号在美国上市了吗”质疑上市承诺"
+        "reason": "质疑公司或项目，称没买的股没见一分钱回头，表达失望与不信任"
       },
       {
         "number": 8,
-        "reason": "提及十年前投入7000，暗示未获回报的失望"
+        "reason": "用捂脸表情讽刺这里很多人能成为下一个富豪，暗指不切实际或骗局"
+      },
+      {
+        "number": 9,
+        "reason": "去东南亚你们都能成功，结合语境暗指诈骗或讽刺，含贬损意味"
+      },
+      {
+        "number": 41,
+        "reason": "声称收到高额分红并高呼万岁，结合语境疑似虚假宣传或托，具有误导性"
+      },
+      {
+        "number": 43,
+        "reason": "直接指称对方是托，含贬损与质疑"
+      },
+      {
+        "number": 62,
+        "reason": "重复声称收到高额分红并高呼万岁，疑似虚假宣传或托，具有误导性"
+      },
+      {
+        "number": 65,
+        "reason": "质疑分红比例不对，表达不满与不信任"
+      },
+      {
+        "number": 73,
+        "reason": "声称收到高额分红并高呼万岁，疑似虚假宣传或托，具有误导性"
+      },
+      {
+        "number": 75,
+        "reason": "直接指称对方是托，含贬损与质疑"
       }
     ],
-    "positive_count": 55,
-    "neutral_count": 10,
-    "analyzed_count": 68,
+    "positive_count": 58,
+    "neutral_count": 8,
+    "analyzed_count": 75,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
