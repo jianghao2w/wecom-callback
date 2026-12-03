@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15061803593908554244",
-  "started_at": 1796200477,
-  "completed_at": 1796200495,
+  "started_at": 1796289079,
+  "completed_at": 1796289097,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,6 +15,54 @@
       "content": "万董我们相信您加油！[强][强]",
       "likes": 4,
       "created_at": "1795509203",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068070859297987296",
+      "parent_comment_id": "15061822864752712597",
+      "author": "王景胜",
+      "content": "悬了",
+      "likes": 0,
+      "created_at": "1796254022",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068241789284124969",
+      "parent_comment_id": "",
+      "author": "户黄柳宗",
+      "content": "[强]",
+      "likes": 0,
+      "created_at": "1796274398",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068074703681362679",
+      "parent_comment_id": "",
+      "author": "王永权1...",
+      "content": "11月18号敲钟了吗？",
+      "likes": 0,
+      "created_at": "1796254480",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068086650350737549",
+      "parent_comment_id": "15068074703681362679",
+      "author": "一年不年",
+      "content": "厕所敲了",
+      "likes": 1,
+      "created_at": "1796255904",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -177,19 +225,48 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068075224069839618",
+      "parent_comment_id": "",
+      "author": "王永权1...",
+      "content": "全民反诈，任重道远！",
+      "likes": 0,
+      "created_at": "1796254542",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
-  "primary_count": 13,
-  "reply_count": 0,
+  "primary_count": 16,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以正面鼓励和点赞为主，含少量普通询问与含义不明内容，无负面评论。",
-    "negatives": [],
-    "positive_count": 10,
-    "neutral_count": 3,
-    "analyzed_count": 13,
+    "overall": "本批评论以点赞鼓励为主，但多条追问敲钟、合发进展并出现“悬了”“厕所敲了”“全民反诈”等质疑嘲讽，整体褒贬混杂、负面质疑较突出。分类计数：正面9条、中性5条、负面4条。",
+    "negatives": [
+      {
+        "number": 2,
+        "reason": "“悬了”对承诺或进展表达质疑和看衰"
+      },
+      {
+        "number": 4,
+        "reason": "追问敲钟是否兑现，属对承诺进展的质疑"
+      },
+      {
+        "number": 5,
+        "reason": "“厕所敲了”嘲讽敲钟承诺，属贬损嘲讽"
+      },
+      {
+        "number": 18,
+        "reason": "“全民反诈”暗指项目涉骗，属质疑贬损"
+      }
+    ],
+    "positive_count": 9,
+    "neutral_count": 5,
+    "analyzed_count": 18,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
