@@ -414,6 +414,7 @@ SCHEDULE_TICK_LOCK = threading.Lock()
 MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6ec0edfd6525f7eb260e6@finder'
 MONITORED_CHANNEL_NAME = '万董健身日记'
 CHANNELS_OFFICIAL_READ = os.environ.get('CHANNELS_OFFICIAL_READ', '1') == '1'
+CHANNELS_TIKHUB_MEDIA_ENABLED = os.environ.get('CHANNELS_TIKHUB_MEDIA_ENABLED', '0') == '1'
 MONITORING_PAUSED = os.environ.get('MONITORING_PAUSED', '0') != '0'
 
 
@@ -836,6 +837,8 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
         item.update({key: cached[key] for key in MEDIA_CACHE_FIELDS if key in cached})
         if cached.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
             item['content_unavailable'] = False
+        elif not CHANNELS_TIKHUB_MEDIA_ENABLED:
+            item['media_reason'] = '已停用 TikHub 图片和表情补取'
         else:
             attempted_at = cached.get('attempted_at')
             previous_day = attempted_at and (attempted_at + BEIJING_OFFSET) // DAY == (started + BEIJING_OFFSET) // DAY - 1

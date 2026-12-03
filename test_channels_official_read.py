@@ -52,6 +52,20 @@ class OfficialReadTest(unittest.TestCase):
         self.assertEqual(paid.call_count, 1)
         self.assertEqual(attempts['123']['visual_sentiment'], 'positive')
 
+    def test_disabled_media_lookup_skips_tikhub_even_with_configured_token(self):
+        row = {'comment_id': '123', 'media_status': 'unavailable',
+               'media_reason': '动态表情或图片待补取'}
+        metadata = {'id': '15063123456789000003', 'description': 'Title'}
+        with tempfile.TemporaryDirectory() as folder:
+            with (patch.object(app, 'APPROVAL_DB_PATH', Path(folder) / 'test.db'),
+                  patch.object(app, 'CHANNELS_TIKHUB_MEDIA_ENABLED', False),
+                  patch.object(app, 'FULL_ANALYSIS_ENABLED', True),
+                  patch.object(app, 'TIKHUB_TOKEN', 'configured'),
+                  patch.object(app, 'tikhub_json') as fetch):
+                app.hydrate_official_media([row], 'export', metadata, {}, 100)
+                fetch.assert_not_called()
+        self.assertEqual(row['media_reason'], '已停用 TikHub 图片和表情补取')
+
     def test_failed_media_is_retried_only_once_the_next_beijing_day(self):
         media = {'comment_id': '123', 'parent_comment_id': '', 'content': '[图片]',
                  'media_status': 'unavailable', 'media_reason': '动态表情或图片待补取'}
@@ -59,6 +73,7 @@ class OfficialReadTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / 'test.db'
             with patch.object(app, 'APPROVAL_DB_PATH', path), patch.object(app, 'TIKHUB_TOKEN', 'configured'), \
+                 patch.object(app, 'CHANNELS_TIKHUB_MEDIA_ENABLED', True), \
                  patch.object(app, 'FULL_ANALYSIS_ENABLED', True), patch.object(app, 'tikhub_json', side_effect=RuntimeError) as fetch:
                 app.hydrate_official_media([dict(media)], 'export', metadata, {}, 100)
                 self.assertEqual(ScheduleStore(path).account_media(metadata['id'])['123']['attempted_at'], 100)
