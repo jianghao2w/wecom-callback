@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9601064398112589814097710",
-  "started_at": 1796195006,
-  "completed_at": 1796195024,
+  "started_at": 1796276431,
+  "completed_at": 1796276449,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -317,18 +317,6 @@
       "created_at": "1789433136",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011919739583269368",
-      "parent_comment_id": "15010853124429519536",
-      "author": "czz77777",
-      "content": "生了也没人喜欢/::D",
-      "likes": 0,
-      "created_at": "1789560286",
-      "content_unavailable": false,
-      "media_only": false,
       "replies": 0
     },
     {
@@ -453,21 +441,16 @@
     }
   ],
   "primary_count": 33,
-  "reply_count": 4,
+  "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体氛围积极，以祝福、点赞和正面鼓励为主，共28条正面评论；另有8条中性评论，多为普通提问或含义不明的调侃；仅1条负面评论含贬损嘲讽。",
-    "negatives": [
-      {
-        "number": 27,
-        "reason": "贬损嘲讽"
-      }
-    ],
-    "positive_count": 28,
-    "neutral_count": 8,
-    "analyzed_count": 37,
+    "overall": "本批评论绝大多数为正面祝福和赞美，少数为中性提问或含义不明表情，无负面评论。",
+    "negatives": [],
+    "positive_count": 31,
+    "neutral_count": 5,
+    "analyzed_count": 36,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
