@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14993103085922224664",
-  "started_at": 1796200177,
-  "completed_at": 1796200196,
+  "started_at": 1796292857,
+  "completed_at": 1796292876,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -199,7 +199,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "资源地址不可用"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -501,7 +501,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "资源地址不可用"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -827,10 +827,10 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情感倾向正面，绝大多数评论表达对万董的赞美、支持和鼓励；少数为中性，主要是纯表情符号或普通陈述；无负面评论。分类计数显示正面35条、中性30条、负面0条。",
+    "overall": "本批评论以正面赞美、鼓励和支持为主，另有少量中性陈述或表情，未出现负面评论。",
     "negatives": [],
-    "positive_count": 35,
-    "neutral_count": 30,
+    "positive_count": 60,
+    "neutral_count": 5,
     "analyzed_count": 65,
     "classification_valid": true,
     "themes": [],
