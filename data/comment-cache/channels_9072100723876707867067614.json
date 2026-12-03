@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9072100723876707867067614",
-  "started_at": 1796194588,
-  "completed_at": 1796194625,
+  "started_at": 1796275471,
+  "completed_at": 1796275498,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -93,18 +93,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15045199774920280856",
-      "parent_comment_id": "",
-      "author": "红蕾Ai赋能",
-      "content": "合发全球家的期权什么时候分红？",
-      "likes": 0,
-      "created_at": "1793527576",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15044484883219877456",
       "parent_comment_id": "",
       "author": "百灵鸟",
@@ -135,42 +123,6 @@
       "content": "万总是个好爸爸[强]好丈夫[强]",
       "likes": 0,
       "created_at": "1793328044",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15042360324386527880",
-      "parent_comment_id": "",
-      "author": "51可救",
-      "content": "筑财富通路，让谁幸福[捂脸]",
-      "likes": 0,
-      "created_at": "1793189087",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15041958068911218287",
-      "parent_comment_id": "",
-      "author": "晚晴舒展",
-      "content": "合发全球家的期权还有用吗？",
-      "likes": 0,
-      "created_at": "1793141134",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15042258961108635282",
-      "parent_comment_id": "15041958068911218287",
-      "author": "智再币德",
-      "content": "当然有了",
-      "likes": 0,
-      "created_at": "1793177003",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -343,7 +295,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -369,7 +321,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -441,18 +393,6 @@
       "created_at": "1791614387",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15029587192299920800",
-      "parent_comment_id": "15029150783566974102",
-      "author": "崔金海",
-      "content": "你多大年龄了，管理好自己就好了。",
-      "likes": 1,
-      "created_at": "1791666411",
-      "content_unavailable": false,
-      "media_only": false,
       "replies": 0
     },
     {
@@ -515,7 +455,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -577,7 +517,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -591,7 +531,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -605,7 +545,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -619,7 +559,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -633,7 +573,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -647,7 +587,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -698,34 +638,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 52,
-  "reply_count": 4,
+  "primary_count": 49,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，多数表达对万董家庭幸福的美好祝愿和赞美；少数评论对公司期权和口号提出质疑，带有负面情绪；另有少量评论含义不明或保持中性。",
-    "negatives": [
-      {
-        "number": 8,
-        "reason": "质疑期权分红，表达催促和不满"
-      },
-      {
-        "number": 12,
-        "reason": "质疑公司口号，带有嘲讽意味"
-      },
-      {
-        "number": 13,
-        "reason": "质疑期权有效性，表达不信任"
-      },
-      {
-        "number": 37,
-        "reason": "带有质问和贬损意味"
-      }
-    ],
-    "positive_count": 42,
+    "overall": "本批评论绝大多数为正面祝福和赞美，仅个别含义不明或中性鼓励，无负面评论。",
+    "negatives": [],
+    "positive_count": 41,
     "neutral_count": 2,
-    "analyzed_count": 48,
+    "analyzed_count": 43,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
