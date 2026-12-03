@@ -2,59 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9501073482100408762550901",
-  "started_at": 1796194650,
-  "completed_at": 1796194713,
+  "started_at": 1796275591,
+  "completed_at": 1796275611,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15030820483527084486",
-      "parent_comment_id": "",
-      "author": "含羞草",
-      "content": "刚说上市了，我们投资的本钱什么时候能回来。",
-      "likes": 17,
-      "created_at": "1791813431",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035683584445385296",
-      "parent_comment_id": "",
-      "author": "马文玲",
-      "content": "我们多年前投资的合发那个平台怎么样了啊？领导都不联系之前的投资者了，那我们的钱💰怎么办呢？",
-      "likes": 6,
-      "created_at": "1792393158",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15039289701693921444",
-      "parent_comment_id": "15035683584445385296",
-      "author": "阿元",
-      "content": "你要找你之前的领导，是真的要上市了。11月18号。你要下载全球家精选，智结宝，盗龄万炁堂。用你之前的密码登录你帐号",
-      "likes": 0,
-      "created_at": "1792823040",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15028039242177974725",
-      "parent_comment_id": "",
-      "author": "佳佳",
-      "content": "这家公司上市不要代码 中国第一马斯克厉害[Worship][Worship][Worship]",
-      "likes": 6,
-      "created_at": "1791481881",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15027836259579206408",
@@ -67,7 +19,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -89,30 +41,6 @@
       "content": "啥东西",
       "likes": 3,
       "created_at": "1791810383",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030651850612678124",
-      "parent_comment_id": "",
-      "author": "百合竹溪",
-      "content": "啥时候兑现",
-      "likes": 3,
-      "created_at": "1791793328",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030796185378822958",
-      "parent_comment_id": "15030651850612678124",
-      "author": "金海1376",
-      "content": "你去你们山东的生活馆问问就明白了。",
-      "likes": 0,
-      "created_at": "1791810534",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -197,18 +125,6 @@
       "content": "万懂的几个孩子长的真的好帅呀，祝你全家幸福",
       "likes": 0,
       "created_at": "1793242709",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15042222478050461717",
-      "parent_comment_id": "",
-      "author": "[椰树] 韵之美 [椰树][椰树]",
-      "content": "万总，看看淄博人的投资，什么时候回来呀[合十][合十][合十]",
-      "likes": 0,
-      "created_at": "1793172654",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -369,7 +285,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -567,7 +483,7 @@
       "platform": "channels",
       "comment_id": "15029090359962507300",
       "parent_comment_id": "",
-      "author": "财朵朵🍷",
+      "author": "财朵朵[emoji]",
       "content": "感恩万董辛苦了[爱心]好可爱的宝宝笑了[拥抱][拥抱]",
       "likes": 1,
       "created_at": "1791607184",
@@ -579,7 +495,7 @@
       "platform": "channels",
       "comment_id": "15029090058331691044",
       "parent_comment_id": "",
-      "author": "财朵朵🍷",
+      "author": "财朵朵[emoji]",
       "content": "好可爱的宝宝笑了[拥抱][拥抱]",
       "likes": 0,
       "created_at": "1791607148",
@@ -631,18 +547,6 @@
       "content": "好可爱的五宝。[强][强][强][爱心][爱心][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1791580093",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15028681219643218758",
-      "parent_comment_id": "",
-      "author": "相由心生",
-      "content": "哪可以在美股上市？[捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1791558411",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -719,7 +623,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -771,18 +675,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15028284037804071661",
-      "parent_comment_id": "",
-      "author": "闲云青烟",
-      "content": "万董啥时候让我们拿💰",
-      "likes": 2,
-      "created_at": "1791511063",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15028178881193385548",
       "parent_comment_id": "",
       "author": "用户0032989555",
@@ -793,7 +685,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -807,7 +699,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -821,7 +713,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -871,7 +763,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -885,7 +777,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -899,7 +791,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -913,7 +805,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -940,46 +832,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 74,
-  "reply_count": 2,
+  "primary_count": 67,
+  "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，共54条，主要表现为点赞表情及对万董家庭的祝福与赞美；负面评论7条，涉及投资款返还、上市真实性的质疑与催促；中性评论7条，为普通提问或含义不明的内容。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "质疑上市真实性并催促返还投资本金"
-      },
-      {
-        "number": 2,
-        "reason": "质疑平台进展、领导失联并催问投资款"
-      },
-      {
-        "number": 4,
-        "reason": "嘲讽公司上市无代码、自比马斯克"
-      },
-      {
-        "number": 8,
-        "reason": "催促兑现，含质疑与不满"
-      },
-      {
-        "number": 17,
-        "reason": "催问投资款何时返还"
-      },
-      {
-        "number": 53,
-        "reason": "以捂脸表情质疑美股上市说法"
-      },
-      {
-        "number": 64,
-        "reason": "催问何时能拿回钱"
-      }
-    ],
+    "overall": "本批评论绝大多数为正面赞美和祝福，少数为中性提问或陈述，无负面评论。",
+    "negatives": [],
     "positive_count": 54,
-    "neutral_count": 7,
-    "analyzed_count": 68,
+    "neutral_count": 5,
+    "analyzed_count": 59,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
