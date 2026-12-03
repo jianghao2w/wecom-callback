@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9899383442908614518369070",
-  "started_at": 1796193814,
-  "completed_at": 1796193827,
+  "started_at": 1796274331,
+  "completed_at": 1796274348,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -218,10 +218,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以点赞、祝福和支持为主，整体情绪积极正面，仅第1条含对股民处境的轻微担忧但未构成明确负面。统计显示正面15条、中性2条、负面0条。",
-    "negatives": [],
+    "overall": "本批评论整体以正面为主，包含大量点赞、祝福和鼓励；仅有一条表达股民困境，隐含失望与质疑，判为负面；另有少量中性内容。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "表达股民水深火热，隐含对公司进展的失望与质疑"
+      }
+    ],
     "positive_count": 15,
-    "neutral_count": 2,
+    "neutral_count": 1,
     "analyzed_count": 17,
     "classification_valid": true,
     "themes": [],
