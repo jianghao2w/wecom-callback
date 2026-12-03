@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15005106028296473076",
-  "started_at": 1796199157,
-  "completed_at": 1796199176,
+  "started_at": 1796291837,
+  "completed_at": 1796291854,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -106,7 +106,7 @@
       "created_at": "1795061303",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
+      "replies": 2
     },
     {
       "platform": "channels",
@@ -116,6 +116,18 @@
       "content": "在那上市的",
       "likes": 0,
       "created_at": "1795063825",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068142740416698512",
+      "parent_comment_id": "15058065611672193561",
+      "author": "Barrett丶",
+      "content": "菜市场",
+      "likes": 0,
+      "created_at": "1796262590",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -180,7 +192,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "三帧画面展示卷发女童穿红裙戴红帽抱红玫瑰花束，花束有星形光效，女童抬头向上看，无文字和评论内容。"
     },
     {
@@ -430,21 +442,38 @@
     }
   ],
   "primary_count": 33,
-  "reply_count": 1,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以点赞表情和祝福鼓励为主，整体情绪积极正面，仅少数普通提问或含义不明判为中性，无负面评论。共计33条，其中正面29条、中性4条、负面0条。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，包含大量点赞、爱心和祝福；少数评论对上市进展提出质疑或嘲讽，判为负面。分类计数为正面29条、中性2条、负面4条。",
+    "negatives": [
+      {
+        "number": 7,
+        "reason": "质疑是否成功，隐含催促和失望"
+      },
+      {
+        "number": 8,
+        "reason": "询问上市，结合语境质疑进展"
+      },
+      {
+        "number": 9,
+        "reason": "追问上市地点，延续质疑"
+      },
+      {
+        "number": 10,
+        "reason": "用菜市场讽刺上市说法，嘲讽进展"
+      }
+    ],
     "positive_count": 29,
-    "neutral_count": 4,
-    "analyzed_count": 33,
+    "neutral_count": 2,
+    "analyzed_count": 35,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "“这个世界上最好的贵人 就是执行力超强的自己”#万全通 #全新健康运动 #健康运动 ",
