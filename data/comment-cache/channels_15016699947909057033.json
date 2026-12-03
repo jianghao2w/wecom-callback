@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15016699947909057033",
-  "started_at": 1796198016,
-  "completed_at": 1796198043,
+  "started_at": 1796290697,
+  "completed_at": 1796290723,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -27,30 +27,6 @@
       "content": "有道是",
       "likes": 8,
       "created_at": "1790225088",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15018447852005427267",
-      "parent_comment_id": "",
-      "author": "诺言",
-      "content": "希望兑现诺言[合十]",
-      "likes": 18,
-      "created_at": "1790338498",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053132902616865119",
-      "parent_comment_id": "15018447852005427267",
-      "author": "岽子9907",
-      "content": "耐心的等！哈哈哈",
-      "likes": 0,
-      "created_at": "1794473278",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -135,18 +111,6 @@
       "content": "望吧",
       "likes": 6,
       "created_at": "1790326695",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15016889373394209817",
-      "parent_comment_id": "",
-      "author": "百玲",
-      "content": "期待您的承诺[合十][合十][合十]",
-      "likes": 6,
-      "created_at": "1790152713",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -249,6 +213,30 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15017521970320117080",
+      "parent_comment_id": "",
+      "author": "袁袁",
+      "content": "赶快回来公司，公司，已经成功了[强][强][强]",
+      "likes": 3,
+      "created_at": "1790228124",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15017074982634659407",
+      "parent_comment_id": "",
+      "author": "王师",
+      "content": "希望如次，万总，",
+      "likes": 3,
+      "created_at": "1790174839",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15054546792739904273",
       "parent_comment_id": "",
       "author": "枫叶",
@@ -339,18 +327,6 @@
       "content": "感恩大爱的万总，遇见你，此生无悔[合十][合十][合十]",
       "likes": 0,
       "created_at": "1794554504",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053778530651740820",
-      "parent_comment_id": "",
-      "author": "铭澜3396815",
-      "content": "有佛缘的人说话是算数的，不加付如条件！期待您的承诺[合十][合十][合十]",
-      "likes": 0,
-      "created_at": "1794550243",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -501,18 +477,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15053213911355562478",
-      "parent_comment_id": "",
-      "author": "徐桂娣",
-      "content": "希望兑现诺言[合十]",
-      "likes": 0,
-      "created_at": "1794482935",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15053166663657392595",
       "parent_comment_id": "",
       "author": "敢拼才有未来8086",
@@ -531,18 +495,6 @@
       "content": "希望万百[强][强][强][强][强]",
       "likes": 0,
       "created_at": "1794474411",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053127593949727325",
-      "parent_comment_id": "",
-      "author": "金艳",
-      "content": "前期跟着，关键时刻掉链子跟不上了，祝跟上的家人幸福，祝公司越来越好",
-      "likes": 0,
-      "created_at": "1794472645",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -591,18 +543,6 @@
       "content": "万董大爱。[强][强][强][强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1794401002",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15052095341365365996",
-      "parent_comment_id": "",
-      "author": "毛佩红",
-      "content": "希望兑现诺言[合十]",
-      "likes": 0,
-      "created_at": "1794349591",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -789,18 +729,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15043175742618606289",
-      "parent_comment_id": "",
-      "author": "红叶",
-      "content": "希望万总说的不丢下每个伙伴是真的！",
-      "likes": 0,
-      "created_at": "1793286292",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15042859226192944677",
       "parent_comment_id": "",
       "author": "于姐推剧",
@@ -945,18 +873,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15037192851911809391",
-      "parent_comment_id": "",
-      "author": "刘歌",
-      "content": "我也是高级门店，原来的期权证也找不到了",
-      "likes": 0,
-      "created_at": "1792573076",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15037111508894031013",
       "parent_comment_id": "",
       "author": "让世界充满阳光3004",
@@ -1017,30 +933,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15036373060371946083",
-      "parent_comment_id": "",
-      "author": "风雨立人1259",
-      "content": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈！",
-      "likes": 0,
-      "created_at": "1792475349",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15036266664387152888",
-      "parent_comment_id": "",
-      "author": "丰秋阁",
-      "content": "十一年了全家高级门店。五万何时有望，相信万董一定成功[666][666][666][666][666][666]",
-      "likes": 0,
-      "created_at": "1792462666",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15035803177456508481",
       "parent_comment_id": "",
       "author": "王余堂",
@@ -1077,42 +969,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15035250181924982016",
-      "parent_comment_id": "",
-      "author": "余生有爱3193",
-      "content": "怎么找回数据？我只知道是高级门店。电话号码没换过。APP都没了[捂脸]",
-      "likes": 0,
-      "created_at": "1792341492",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15038810232267872320",
-      "parent_comment_id": "15035250181924982016",
-      "author": "时间会飞...",
-      "content": "完了，你好像弄丢了一个亿[呲牙]",
-      "likes": 0,
-      "created_at": "1792765883",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035080374724004295",
-      "parent_comment_id": "",
-      "author": "LQL云卷云舒宠辱不惊",
-      "content": "慢慢等吧",
-      "likes": 0,
-      "created_at": "1792321249",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15035062900913150005",
       "parent_comment_id": "",
       "author": "感恩有你",
@@ -1143,18 +999,6 @@
       "content": "才总大气！格局！！[强]",
       "likes": 0,
       "created_at": "1792315046",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15034810710651636886",
-      "parent_comment_id": "",
-      "author": "阿赵",
-      "content": "哈佛大学博士后[捂脸]",
-      "likes": 0,
-      "created_at": "1792289103",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1359,30 +1203,6 @@
       "content": "我也是高级门店，期待已久了",
       "likes": 0,
       "created_at": "1791632594",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15029258284212099633",
-      "parent_comment_id": "",
-      "author": "球.舞之恋311",
-      "content": "期待万董信守诺言[合十][强]",
-      "likes": 1,
-      "created_at": "1791627202",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15029220113665367300",
-      "parent_comment_id": "",
-      "author": "冰瞳9094",
-      "content": "等十一 一十八再发吧那时候举杯畅饮[合十]",
-      "likes": 0,
-      "created_at": "1791622652",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2726,18 +2546,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15017521970320117080",
-      "parent_comment_id": "",
-      "author": "袁袁",
-      "content": "赶快回来公司，公司，已经成功了[强][强][强]",
-      "likes": 3,
-      "created_at": "1790228124",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15017510498345164405",
       "parent_comment_id": "",
       "author": "爱的传递QKQ·覃惠雨（荟之）",
@@ -2960,18 +2768,6 @@
       "content": "万懂好[强][强][强][强][强][强][强]",
       "likes": 1,
       "created_at": "1790175030",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15017074982634659407",
-      "parent_comment_id": "",
-      "author": "王师",
-      "content": "希望如次，万总，",
-      "likes": 3,
-      "created_at": "1790174839",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3252,7 +3048,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "资源地址不可用"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -3553,86 +3349,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 285,
-  "reply_count": 9,
+  "primary_count": 270,
+  "reply_count": 7,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "总体来看，评论情感倾向以正面为主，多数表达对万董的信任、支持、感谢、赞美和期待；部分评论为中性提问、陈述或仅含表情符号；少数负面评论涉及对承诺兑现的质疑、对长期等待的失望和嘲讽。分类计数：正面206条，中性70条，负面17条。",
+    "overall": "总体而言，评论以正面为主，共226条，多数表达对万董的信任、支持、感恩与期待；中性评论49条，多为提问或陈述；负面评论仅1条，涉及嘲讽折腾或质疑。",
     "negatives": [
       {
-        "number": 3,
-        "reason": "隐含对承诺兑现的质疑"
-      },
-      {
-        "number": 4,
-        "reason": "嘲讽语气，暗示等待无果"
-      },
-      {
-        "number": 12,
-        "reason": "隐含对承诺兑现的期待和质疑"
-      },
-      {
-        "number": 29,
-        "reason": "隐含对承诺兑现的质疑"
-      },
-      {
-        "number": 42,
-        "reason": "隐含对承诺兑现的质疑"
-      },
-      {
-        "number": 45,
-        "reason": "表达失望和抱怨"
-      },
-      {
-        "number": 50,
-        "reason": "隐含对承诺兑现的质疑"
-      },
-      {
-        "number": 66,
-        "reason": "隐含对承诺的质疑"
-      },
-      {
-        "number": 79,
-        "reason": "隐含对期权证丢失的抱怨"
-      },
-      {
-        "number": 85,
-        "reason": "嘲讽大笑"
-      },
-      {
-        "number": 86,
-        "reason": "隐含对长期等待的质疑"
-      },
-      {
-        "number": 90,
-        "reason": "抱怨APP没了，数据丢失"
-      },
-      {
-        "number": 91,
-        "reason": "嘲讽损失"
-      },
-      {
-        "number": 92,
-        "reason": "暗示无奈等待"
-      },
-      {
-        "number": 96,
-        "reason": "嘲讽学历"
-      },
-      {
-        "number": 114,
-        "reason": "隐含对信守诺言的质疑"
-      },
-      {
-        "number": 115,
-        "reason": "暗示等待特定日期，有嘲讽意味"
+        "number": 34,
+        "reason": "嘲讽财富自由还折腾，隐含质疑"
       }
     ],
-    "positive_count": 206,
-    "neutral_count": 70,
-    "analyzed_count": 293,
+    "positive_count": 226,
+    "neutral_count": 49,
+    "analyzed_count": 276,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
