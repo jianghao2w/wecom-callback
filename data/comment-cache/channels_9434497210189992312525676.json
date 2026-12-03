@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9434497210189992312525676",
-  "started_at": 1796193834,
-  "completed_at": 1796193838,
+  "started_at": 1796274391,
+  "completed_at": 1796274410,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15035851964460042747",
-      "parent_comment_id": "",
-      "author": "阿东面料复合",
-      "content": "今天19号了，我在纳闷怎么没看见上市敲钟[捂脸]",
-      "likes": 10,
-      "created_at": "1792413230",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15035763416570992704",
@@ -59,22 +47,10 @@
       "platform": "channels",
       "comment_id": "15035766101351668287",
       "parent_comment_id": "",
-      "author": "[Sick]慈宝",
+      "author": "[難受]慈宝",
       "content": "只要有有钱   什么都好办。",
       "likes": 4,
       "created_at": "1792402994",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035884718527027691",
-      "parent_comment_id": "",
-      "author": "狼叔2028",
-      "content": "就这[捂脸][捂脸][捂脸]",
-      "likes": 3,
-      "created_at": "1792417135",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -93,42 +69,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15036277365513980496",
-      "parent_comment_id": "",
-      "author": "21世纪不动产小章6000",
-      "content": "什么时候敲钟",
-      "likes": 0,
-      "created_at": "1792463942",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15036263952114716376",
-      "parent_comment_id": "",
-      "author": "TNT4454",
-      "content": "感觉旁边的人比他好",
-      "likes": 0,
-      "created_at": "1792462343",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15036262398777559420",
-      "parent_comment_id": "",
-      "author": "用户1881778683",
-      "content": "哪个比赛穿牛仔裤？第一次见",
-      "likes": 0,
-      "created_at": "1792462158",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15036251728462089163",
       "parent_comment_id": "",
       "author": "狂笑一君",
@@ -141,36 +81,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15036250036380502828",
-      "parent_comment_id": "",
-      "author": "酒水饮料礼盒批发",
-      "content": "就这",
-      "likes": 2,
-      "created_at": "1792460684",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15036235975266012760",
       "parent_comment_id": "",
       "author": "不在线",
       "content": "哈哈。",
       "likes": 2,
       "created_at": "1792459008",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15036233105082747454",
-      "parent_comment_id": "",
-      "author": "电有事请拨：15955021723",
-      "content": "想笑",
-      "likes": 0,
-      "created_at": "1792458665",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -247,7 +163,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -322,46 +238,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 25,
+  "primary_count": 18,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论围绕上市敲钟和健美比赛展开，部分用户催促上市并嘲讽比赛专业性，也有用户赞美评委、鼓励万董，其余为普通提问或表情符号。整体情绪分布为正面9条、中性9条、负面7条。",
+    "overall": "本批评论整体以正面支持为主，包含多条点赞和鼓励；同时有若干中性提问和陈述；仅有一条负面评论质疑比赛公正性。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "质疑为何还没上市敲钟，含催促和失望"
-      },
-      {
-        "number": 6,
-        "reason": "“就这”含贬损和嘲讽"
-      },
-      {
-        "number": 8,
-        "reason": "催促敲钟，质疑进展"
-      },
-      {
-        "number": 9,
-        "reason": "贬损比较，暗示其不如旁人"
-      },
-      {
-        "number": 10,
-        "reason": "质疑比赛专业性，含嘲讽"
-      },
-      {
-        "number": 12,
-        "reason": "“就这”含贬损和嘲讽"
-      },
-      {
-        "number": 14,
-        "reason": "“想笑”含嘲讽意味"
+        "number": 4,
+        "reason": "暗示有钱就能办事，质疑比赛公正性"
       }
     ],
     "positive_count": 9,
-    "neutral_count": 9,
-    "analyzed_count": 25,
+    "neutral_count": 8,
+    "analyzed_count": 18,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
