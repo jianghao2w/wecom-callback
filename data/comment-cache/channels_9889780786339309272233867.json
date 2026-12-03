@@ -1,9 +1,9 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "9889780786339309272233867",
-  "started_at": 1796287459,
-  "completed_at": 1796195367,
+  "started_at": 1796289199,
+  "completed_at": 1796289221,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -31,7 +31,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -43,7 +43,7 @@
       "created_at": "1788348596",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 2
+      "replies": 1
     },
     {
       "platform": "channels",
@@ -53,18 +53,6 @@
       "content": "是的",
       "likes": 0,
       "created_at": "1788589166",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002906161567307900",
-      "parent_comment_id": "15001755343874955938",
-      "author": "千万孤独",
-      "content": "工地上搬砖的60多岁比他身材好，你信不信？只是没参加过站姿训练而已。",
-      "likes": 5,
-      "created_at": "1788485784",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -127,7 +115,7 @@
       "created_at": "1789625365",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 3
+      "replies": 2
     },
     {
       "platform": "channels",
@@ -137,18 +125,6 @@
       "content": "谢谢认可[Worship]",
       "likes": 1,
       "created_at": "1789717075",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15029892156839303354",
-      "parent_comment_id": "15012465656893151258",
-      "author": "马甲线健身波哥",
-      "content": "[捂脸][捂脸][捂脸]这是冠军么[捂脸][捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1791702766",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -173,18 +149,6 @@
       "content": "哪个上市公司",
       "likes": 3,
       "created_at": "1788674083",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003051473100212855",
-      "parent_comment_id": "",
-      "author": "金刚",
-      "content": "我也觉得他这个身板也太薄了，小胳膊小腿怎么可能是健美冠军，从没训练痕迹的人都比他壮。[呲牙]",
-      "likes": 3,
-      "created_at": "1788503107",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -237,7 +201,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -373,18 +337,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15029892369193048236",
-      "parent_comment_id": "",
-      "author": "马甲线健身波哥",
-      "content": "[捂脸][捂脸][捂脸]这是冠军么[捂脸][捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1791702791",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15029295981821169106",
       "parent_comment_id": "",
       "author": "快乐人生",
@@ -431,7 +383,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -481,7 +433,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -509,60 +461,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011065184704401136",
-      "parent_comment_id": "",
-      "author": "口吐莲花",
-      "content": "太瘦了",
-      "likes": 0,
-      "created_at": "1789458416",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15010786839663086012",
       "parent_comment_id": "",
       "author": "清野",
       "content": "冠军吗真的吗",
       "likes": 0,
       "created_at": "1789425234",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010147573922794371",
-      "parent_comment_id": "",
-      "author": "李明5942",
-      "content": "上市公司[捂脸][捂脸][捂脸][捂脸][捂脸][捂脸]",
-      "likes": 2,
-      "created_at": "1789349028",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010113369334028912",
-      "parent_comment_id": "",
-      "author": "怒睁鼠目摸大象",
-      "content": "真的很一般，是个人就能练到这样",
-      "likes": 0,
-      "created_at": "1789344950",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010131471077022752",
-      "parent_comment_id": "15010113369334028912",
-      "author": "黒伦布.",
-      "content": "等你55岁还能保持身材再说吧 别说有型了",
-      "likes": 1,
-      "created_at": "1789347108",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -587,18 +491,6 @@
       "content": "这个是卷健体",
       "likes": 0,
       "created_at": "1789302291",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15009741765709405516",
-      "parent_comment_id": "",
-      "author": "KingDom坚",
-      "content": "好心你啦",
-      "likes": 0,
-      "created_at": "1789300652",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -749,36 +641,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15005083490037341301",
-      "parent_comment_id": "",
-      "author": "高山流水",
-      "content": "就是看你的肌肉，上市才是我们想要的结果",
-      "likes": 0,
-      "created_at": "1788745342",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15004986996842040969",
       "parent_comment_id": "",
       "author": "玛莎腊弟",
       "content": "快了",
       "likes": 0,
       "created_at": "1788733839",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004750983506365136",
-      "parent_comment_id": "",
-      "author": "刘尊海",
-      "content": "你看哪家上市公司老总有时间搞这个！",
-      "likes": 1,
-      "created_at": "1788705704",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -845,18 +713,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15004490810483284790",
-      "parent_comment_id": "",
-      "author": "星尘",
-      "content": "老板和普通人能是一个层次吗？看看热闹得了！[呲牙][呲牙][呲牙]",
-      "likes": 0,
-      "created_at": "1788674689",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15004398855950375723",
       "parent_comment_id": "",
       "author": "Poseidon596",
@@ -875,18 +731,6 @@
       "content": "肌肉太大 会限制部分动作的 就跟练芭蕾的人 协调很好 但肌肉力量的安全性就较差 健美佬则相反 肌肉关节保护性强 但协调就会变差 所以走路看起来就有点像螃蟹[捂脸]",
       "likes": 1,
       "created_at": "1788667706",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004339426797821045",
-      "parent_comment_id": "",
-      "author": "A家居设计装修",
-      "content": "我感觉我也行，拿冠军[呲牙]",
-      "likes": 2,
-      "created_at": "1788656643",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1013,18 +857,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003602440156088366",
-      "parent_comment_id": "",
-      "author": "彩虹[emoji]",
-      "content": "花钱买的，不算数[捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1788568787",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003583190113061116",
       "parent_comment_id": "",
       "author": "秋翕廢泽",
@@ -1037,60 +869,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003562431524835039",
-      "parent_comment_id": "",
-      "author": "俊-SIBs",
-      "content": "不要想太多 就是个健身的 不是老板",
-      "likes": 1,
-      "created_at": "1788564018",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003556454994414424",
-      "parent_comment_id": "",
-      "author": "西湖鱼窝",
-      "content": "按道理不可能 ，首先老板要应酬身材管理方面就不可能。",
-      "likes": 0,
-      "created_at": "1788563305",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003417650751675108",
-      "parent_comment_id": "",
-      "author": "阳光！",
-      "content": "只要钱多，啥事都容易办[捂脸]",
-      "likes": 0,
-      "created_at": "1788546758",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003340396479453528",
       "parent_comment_id": "",
       "author": "95278538",
       "content": "到了一定程度，别人什么都不缺，有些东西你直接送别人不会收，你要会送，要给的舒心。",
       "likes": 0,
       "created_at": "1788537549",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003304455021071140",
-      "parent_comment_id": "",
-      "author": "因为你所以我",
-      "content": "我就想知道，他能活多少岁",
-      "likes": 0,
-      "created_at": "1788533264",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1121,36 +905,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003181236563938620",
-      "parent_comment_id": "",
-      "author": "欧阳红林691",
-      "content": "不知道什么原因，这个万懂事，怎么会搞那么多号出来？",
-      "likes": 1,
-      "created_at": "1788518576",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003087776485350272",
       "parent_comment_id": "",
       "author": "湫",
       "content": "能保持到这个效果已经超越很多人了",
       "likes": 0,
       "created_at": "1788507434",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003060235966024202",
-      "parent_comment_id": "",
-      "author": "星诚志健",
-      "content": "火星基建集团的懂事长，公司主要业务工程都来自火星开发城市建设",
-      "likes": 0,
-      "created_at": "1788504151",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1169,18 +929,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003016649107508268",
-      "parent_comment_id": "",
-      "author": "你个嘚嘚瑟瑟",
-      "content": "我觉得我也行了",
-      "likes": 0,
-      "created_at": "1788498955",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002930976337173376",
       "parent_comment_id": "",
       "author": "陈嘉颢",
@@ -1191,7 +939,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -1201,54 +949,6 @@
       "content": "毅力，结果永远属于坚持的人。",
       "likes": 0,
       "created_at": "1788486095",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002906842468981115",
-      "parent_comment_id": "",
-      "author": "广东合拍",
-      "content": "太折腾了[捂脸]",
-      "likes": 0,
-      "created_at": "1788485865",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002866734366328890",
-      "parent_comment_id": "",
-      "author": "WAWRL",
-      "content": "没必要[捂脸]",
-      "likes": 0,
-      "created_at": "1788481084",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002731891025252096",
-      "parent_comment_id": "",
-      "author": "坚持",
-      "content": "他一直在吹气",
-      "likes": 0,
-      "created_at": "1788465010",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002580487297834264",
-      "parent_comment_id": "",
-      "author": "芯念3",
-      "content": "我仔细看了，是化妆化出来的。",
-      "likes": 0,
-      "created_at": "1788446961",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1279,108 +979,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15002572062938831624",
-      "parent_comment_id": "",
-      "author": "杭州土著人",
-      "content": "花钱什么都可以",
-      "likes": 0,
-      "created_at": "1788445957",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002566799415250615",
-      "parent_comment_id": "",
-      "author": "🌚人生🌝",
-      "content": "别人有钱当然有时间去健身",
-      "likes": 0,
-      "created_at": "1788445329",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002533281073208413",
-      "parent_comment_id": "",
-      "author": "牛魔王娶紫霞",
-      "content": "健美这种比赛最容易人情世故   选美比赛谁美还不是你们几个评委说了算 [旺柴]",
-      "likes": 0,
-      "created_at": "1788441333",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002522203801193497",
-      "parent_comment_id": "",
-      "author": "乔群",
-      "content": "看的像老板吗？",
-      "likes": 0,
-      "created_at": "1788440013",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002511474371992789",
-      "parent_comment_id": "",
-      "author": "大护法",
-      "content": "就这",
-      "likes": 0,
-      "created_at": "1788438734",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002486779112331782",
-      "parent_comment_id": "",
-      "author": "水产一养殖",
-      "content": "什么公司上市了[捂脸]",
-      "likes": 1,
-      "created_at": "1788435790",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002473517323001286",
-      "parent_comment_id": "",
-      "author": "小当家",
-      "content": "看他很自信的样子[捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1788434209",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002460642187417983",
       "parent_comment_id": "",
       "author": "何玲芳",
       "content": "[强][强][强][爱心][爱心][爱心][福][福][福]",
       "likes": 0,
       "created_at": "1788432674",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002454335364008209",
-      "parent_comment_id": "",
-      "author": "Mr.F.निर्वाण",
-      "content": "看看现在的体育，也不会感到奇怪",
-      "likes": 1,
-      "created_at": "1788431922",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1411,18 +1015,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15002383697420295460",
-      "parent_comment_id": "",
-      "author": "佛山黄歧",
-      "content": "讨厌烧鸭",
-      "likes": 1,
-      "created_at": "1788423502",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002306218603256274",
       "parent_comment_id": "",
       "author": "然然也然也",
@@ -1447,30 +1039,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15002279723614211141",
-      "parent_comment_id": "",
-      "author": "仙逆动漫解说",
-      "content": "[Facepalm][Facepalm][Facepalm]这个赛事最大的赞助商可能就是他[Facepalm]",
-      "likes": 0,
-      "created_at": "1788411107",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002250548713233192",
-      "parent_comment_id": "",
-      "author": "赵记三只老鸭",
-      "content": "这种身体并不健康，好看吗[捂脸]",
-      "likes": 0,
-      "created_at": "1788407629",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002244563970693452",
       "parent_comment_id": "",
       "author": "通财典当",
@@ -1483,170 +1051,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15002241922881555569",
-      "parent_comment_id": "",
-      "author": "洲涵",
-      "content": "这个年龄这个身材是万中无一了。但是金牌应该不是凭实力拿的",
-      "likes": 30,
-      "created_at": "1788406601",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 4
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15005071471057312168",
-      "parent_comment_id": "15002241922881555569",
-      "author": "鸿泰坊销售衡经理",
-      "content": "/:strong",
-      "likes": 0,
-      "created_at": "1788743909",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004702454792198975",
-      "parent_comment_id": "15002241922881555569",
-      "author": "神憩6889",
-      "content": "他这个年龄段的冠军",
-      "likes": 1,
-      "created_at": "1788699919",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004678279446666217",
-      "parent_comment_id": "15002241922881555569",
-      "author": "ll33",
-      "content": "钞能力不是能力吗[捂脸]",
-      "likes": 0,
-      "created_at": "1788697037",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004833262641483230",
-      "parent_comment_id": "15002241922881555569",
-      "author": "50岁世界第一幼",
-      "content": "50岁像10岁，素颜原相机，外表一分钱一秒钟不花[图片]",
-      "likes": 0,
-      "created_at": "1788715513",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002238076013321058",
-      "parent_comment_id": "",
-      "author": "AIO7366",
-      "content": "哈哈，其实没人欣赏",
-      "likes": 1,
-      "created_at": "1788406142",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002226613041109642",
-      "parent_comment_id": "",
-      "author": "Tao",
-      "content": "感觉做出来的",
-      "likes": 2,
-      "created_at": "1788404776",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006111556120350311",
-      "parent_comment_id": "15002226613041109642",
-      "author": "大兴兴",
-      "content": "无知[弱]，这明显是练出来的",
-      "likes": 1,
-      "created_at": "1788867897",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002223683354565790",
       "parent_comment_id": "",
       "author": "为哥ai养生",
       "content": "不用质疑，55岁能做到这样的状态，已经相当不错了！冠军也是实至名归！",
       "likes": 1,
       "created_at": "1788404426",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002219323831421469",
-      "parent_comment_id": "",
-      "author": "少年阿聪",
-      "content": "这个年龄这个身材，客观的说还可以的，也可以说优秀吧。但是也没到冠军的级别，更谈不上艺术性",
-      "likes": 1,
-      "created_at": "1788403907",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002213744380680705",
-      "parent_comment_id": "",
-      "author": "载正",
-      "content": "商务健身",
-      "likes": 0,
-      "created_at": "1788403242",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002191684045179466",
-      "parent_comment_id": "",
-      "author": "战",
-      "content": "55岁我信，上市公司老板这么闲还不相信",
-      "likes": 0,
-      "created_at": "1788400612",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002174040974232713",
-      "parent_comment_id": "",
-      "author": "富海9527",
-      "content": "只能说可以，不错，区别还蛮大的，但是，是冠军呢[Facepalm]",
-      "likes": 0,
-      "created_at": "1788398509",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002157315982102263",
-      "parent_comment_id": "",
-      "author": "秋野夜",
-      "content": "岁数大了果然干啥都心酸",
-      "likes": 1,
-      "created_at": "1788396515",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1713,18 +1123,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15002004055083191885",
-      "parent_comment_id": "",
-      "author": "峰",
-      "content": "这身材挺自律的，冠军？",
-      "likes": 0,
-      "created_at": "1788378245",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001903016366312566",
       "parent_comment_id": "",
       "author": "刘光宇Michael",
@@ -1761,30 +1159,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001879355640126066",
-      "parent_comment_id": "",
-      "author": "阿宇",
-      "content": "这身材很好吗[捂脸]，工地干活的大爷哪个没这种身材，你说五官没他保养的好倒是正常的",
-      "likes": 0,
-      "created_at": "1788363379",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001861207106198389",
-      "parent_comment_id": "",
-      "author": "流氓的嘴革命的心",
-      "content": "好意思吗",
-      "likes": 0,
-      "created_at": "1788361216",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001855744385748222",
       "parent_comment_id": "",
       "author": "过路人",
@@ -1803,18 +1177,6 @@
       "content": "有钱有肌肉，人生巅峰",
       "likes": 0,
       "created_at": "1788360011",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001848180279545034",
-      "parent_comment_id": "",
-      "author": "Danika星",
-      "content": "我可不可以说他不务正业[Doge]",
-      "likes": 0,
-      "created_at": "1788359663",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1841,45 +1203,9 @@
       "created_at": "1788357331",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 3,
+      "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001841812645349542",
-      "parent_comment_id": "15001828614750341454",
-      "author": "保持善良保持热爱",
-      "content": "Ai出来过过瘾行了",
-      "likes": 0,
-      "created_at": "1788358904",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022641551769209148",
-      "parent_comment_id": "15001828614750341454",
-      "author": "起落人生......",
-      "content": "不是AI，我本人，啥都是唉，[捂脸]",
-      "likes": 0,
-      "created_at": "1790838426",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15023904537822170497",
-      "parent_comment_id": "15001828614750341454",
-      "author": "保持善良保持热爱",
-      "content": "那很不错了",
-      "likes": 0,
-      "created_at": "1790988986",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -1943,42 +1269,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001789037714017133",
-      "parent_comment_id": "",
-      "author": "o0012300o",
-      "content": "怎么这么有时间",
-      "likes": 0,
-      "created_at": "1788352613",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001769309607565484",
-      "parent_comment_id": "",
-      "author": "北京郇哥",
-      "content": "有💰真好",
-      "likes": 0,
-      "created_at": "1788350261",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001766164917787613",
-      "parent_comment_id": "",
-      "author": "和李湘吃饭",
-      "content": "还是要看脸 [Facepalm]",
-      "likes": 0,
-      "created_at": "1788349886",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001756067401046374",
       "parent_comment_id": "",
       "author": "努力加油",
@@ -1997,18 +1287,6 @@
       "content": "55岁能保持这个身材 已经很不错了[捂脸]",
       "likes": 1,
       "created_at": "1788347374",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001744954008013021",
-      "parent_comment_id": "",
-      "author": "Raymond92",
-      "content": "有时间",
-      "likes": 0,
-      "created_at": "1788347357",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2069,42 +1347,6 @@
       "content": "[强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1788341876",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001698891312667380",
-      "parent_comment_id": "",
-      "author": "无悔7875",
-      "content": "奖牌吧？[捂脸]",
-      "likes": 0,
-      "created_at": "1788341866",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001694159200721203",
-      "parent_comment_id": "",
-      "author": "安舍9457",
-      "content": "去掉后面几个字[捂脸]",
-      "likes": 0,
-      "created_at": "1788341302",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001682310887446702",
-      "parent_comment_id": "",
-      "author": "周敬原4624",
-      "content": "什么时候上",
-      "likes": 0,
-      "created_at": "1788339890",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2193,7 +1435,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -2203,18 +1445,6 @@
       "content": "天南地北到处走啊，",
       "likes": 0,
       "created_at": "1788334344",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001631906612844723",
-      "parent_comment_id": "",
-      "author": "এ᭄好戰份子༊",
-      "content": "钞能力[呲牙]",
-      "likes": 0,
-      "created_at": "1788333881",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2251,18 +1481,6 @@
       "content": "[强][强][强]",
       "likes": 1,
       "created_at": "1788325361",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001537525638106611",
-      "parent_comment_id": "",
-      "author": "肥",
-      "content": "不知所谓",
-      "likes": 1,
-      "created_at": "1788322630",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2329,18 +1547,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001464475565952188",
-      "parent_comment_id": "",
-      "author": "霞浦索菲亚-Q",
-      "content": "个人觉得这身材也就是普通锻炼者的水平",
-      "likes": 1,
-      "created_at": "1788313922",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001463577123097008",
       "parent_comment_id": "",
       "author": "🐉Yue🐉",
@@ -2377,48 +1583,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001442830132320462",
-      "parent_comment_id": "",
-      "author": "喜欢就好-荣",
-      "content": "五十五岁的脸一点也不年轻/::D",
-      "likes": 0,
-      "created_at": "1788311342",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001441298420734077",
-      "parent_comment_id": "",
-      "author": "邹生丨zou",
-      "content": "为了展示胸连底衫不穿，是穿件西装，其实就是好难看",
-      "likes": 0,
-      "created_at": "1788311159",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001436817498115418",
       "parent_comment_id": "",
       "author": "佛系咯时刻",
       "content": "精力旺盛的人才能成为富豪",
       "likes": 1,
       "created_at": "1788310625",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001433946506861271",
-      "parent_comment_id": "",
-      "author": "陳",
-      "content": "一般吧",
-      "likes": 2,
-      "created_at": "1788310283",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2461,258 +1631,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001419608490184293",
-      "parent_comment_id": "",
-      "author": "标叔3538",
-      "content": "只要有钱，其他都会有！",
-      "likes": 79,
-      "created_at": "1788308573",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 20
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003116587958208533",
-      "parent_comment_id": "15001419608490184293",
-      "author": "Mr 沈",
-      "content": "公司开着，公司小姑娘扑不停[Doge]",
-      "likes": 1,
-      "created_at": "1788510869",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002208395793336452",
-      "parent_comment_id": "15001419608490184293",
-      "author": "A  周周[猫]KIKI",
-      "content": "健身真不是有钱就可以的，我一直教练带一周三节课，花了无数马内，健身进步也很小。",
-      "likes": 2,
-      "created_at": "1788402604",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002333504498436453",
-      "parent_comment_id": "15001419608490184293",
-      "author": "无爱乎人之影",
-      "content": "我觉得 如果有钱 有闲 我就可以 主要是要上班 下班了就懒得动 想刷手机 [Facepalm]",
-      "likes": 0,
-      "created_at": "1788417518",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002703914814148077",
-      "parent_comment_id": "15001419608490184293",
-      "author": "ᥬ🤡᭄",
-      "content": "[捂脸] 私教和自己练，肯定请私教的有钱了",
-      "likes": 0,
-      "created_at": "1788461675",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002146581652052720",
-      "parent_comment_id": "15001419608490184293",
-      "author": "随波逐流.",
-      "content": "我觉得得其他的比得到钱难[Facepalm]",
-      "likes": 0,
-      "created_at": "1788395235",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002143424501385634",
-      "parent_comment_id": "15001419608490184293",
-      "author": "y8091",
-      "content": "人家有钱没有贪图吃喝享乐，还能这么自律，",
-      "likes": 0,
-      "created_at": "1788394859",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002112573045868771",
-      "parent_comment_id": "15001419608490184293",
-      "author": "安之若素卡哇伊",
-      "content": "你确定？？难道不是因为自律？",
-      "likes": 0,
-      "created_at": "1788391181",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001778080098420737",
-      "parent_comment_id": "15001419608490184293",
-      "author": "小飞鱼",
-      "content": "55岁这个身材应该也夺冠了",
-      "likes": 0,
-      "created_at": "1788351306",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001735364973301018",
-      "parent_comment_id": "15001419608490184293",
-      "author": "妖娆哥和胖胖",
-      "content": "有钱人多了去了，有几个身材这么好的",
-      "likes": 2,
-      "created_at": "1788346214",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001461046954104982",
-      "parent_comment_id": "15001419608490184293",
-      "author": "木子梅",
-      "content": "说话这么酸干什么，55岁保持这样的体型，确实不错了",
-      "likes": 51,
-      "created_at": "1788313513",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001574831695464488",
-      "parent_comment_id": "15001419608490184293",
-      "author": "阿祖的劲敌.",
-      "content": "全天然的话，练成这样很厉害了",
-      "likes": 5,
-      "created_at": "1788327077",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001632759745088545",
-      "parent_comment_id": "15001419608490184293",
-      "author": "般若4045",
-      "content": "这个年纪有这个身材确定值得肯定，但是比赛拿冠军就有水份了",
-      "likes": 7,
-      "created_at": "1788333983",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001658917464246318",
-      "parent_comment_id": "15001419608490184293",
-      "author": "阿祖的劲敌.",
-      "content": "55了啊。比我练得好，我都是两天打渔三天晒网，坚持太难了",
-      "likes": 1,
-      "created_at": "1788337101",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001806001552166200",
-      "parent_comment_id": "15001419608490184293",
-      "author": "阿明",
-      "content": "还健身房大把[Doge]，你所谓的健身房里那一俩个这样的，可能都是周边几公里内的那一俩个了[Doge]，你就酸啊[Facepalm]",
-      "likes": 0,
-      "created_at": "1788354635",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001841815403961196",
-      "parent_comment_id": "15001419608490184293",
-      "author": "Uncle汤",
-      "content": "小鬼没见过阎王殿，夏虫不可语冰，井蛙不可语海",
-      "likes": 0,
-      "created_at": "1788358904",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001852117512755738",
-      "parent_comment_id": "15001419608490184293",
-      "author": "贴砖冯七平",
-      "content": "你先弄懂什么叫健美冠军[Doge]",
-      "likes": 0,
-      "created_at": "1788360132",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002164980055675311",
-      "parent_comment_id": "15001419608490184293",
-      "author": "vincent",
-      "content": "是不错，但是当不了健美冠军",
-      "likes": 0,
-      "created_at": "1788397428",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002534774440598361",
-      "parent_comment_id": "15001419608490184293",
-      "author": "Uncle汤",
-      "content": "泡健身房几十年，如果都是划水，依然肥胖如猪的多了，这老登普通身材，而且一听说是做大健康的，就知道他坑人，这样的人，拼命维持外表有他的目的性，而且普通身材而已",
-      "likes": 0,
-      "created_at": "1788441511",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002950783960882019",
-      "parent_comment_id": "15001419608490184293",
-      "author": "Uncle汤",
-      "content": "我五十五，健身二十年，肌肉大叔，你还问我懂不懂！都懒得怼你",
-      "likes": 0,
-      "created_at": "1788491104",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003981296182693166",
-      "parent_comment_id": "15001419608490184293",
-      "author": "阿明",
-      "content": "我都懒得回你[Doge]，你自己还说自己健身二十年，你咋不看下你身边有几个？[Facepalm]",
-      "likes": 0,
-      "created_at": "1788613950",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001407581981317151",
       "parent_comment_id": "",
       "author": "我走过山丘",
@@ -2747,7 +1665,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -2817,30 +1735,6 @@
       "content": "这是真正的西装暴徒呗！",
       "likes": 1,
       "created_at": "1788271912",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001108428469574113",
-      "parent_comment_id": "",
-      "author": "拂尘6007",
-      "content": "赞助商",
-      "likes": 0,
-      "created_at": "1788271478",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001101987293169907",
-      "parent_comment_id": "",
-      "author": "倪瑞谊",
-      "content": "和他说一般般",
-      "likes": 0,
-      "created_at": "1788270710",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2931,72 +1825,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15014801261746983201",
-      "parent_comment_id": "",
-      "author": "Martin陳師傅",
-      "content": "香港黑社會爛仔著西裝就是這樣的！[Facepalm]",
-      "likes": 1,
-      "created_at": "1789903791",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15013738049847169447",
-      "parent_comment_id": "",
-      "author": "友倫",
-      "content": "倘非生活潦倒，何致干此[掩面]",
-      "likes": 0,
-      "created_at": "1789777046",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011089361151397387",
-      "parent_comment_id": "",
-      "author": "一介俗客",
-      "content": "不服老不行一脸老头像",
-      "likes": 0,
-      "created_at": "1789461298",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15006644935675021528",
       "parent_comment_id": "",
       "author": "刘滨7140",
       "content": "有点帅[强]",
       "likes": 0,
       "created_at": "1788931481",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004690647137851421",
-      "parent_comment_id": "",
-      "author": "晓V",
-      "content": "有本事这样穿去逛街呀",
-      "likes": 0,
-      "created_at": "1788698511",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15004424150579350899",
-      "parent_comment_id": "",
-      "author": "Fā哥",
-      "content": "有钱就能买第一",
-      "likes": 10,
-      "created_at": "1788666743",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3015,144 +1849,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003843395794640130",
-      "parent_comment_id": "",
-      "author": "  悟  境",
-      "content": "买来的了",
-      "likes": 0,
-      "created_at": "1788597511",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003840252607991042",
-      "parent_comment_id": "",
-      "author": "詹詹",
-      "content": "55有这身材很厉害了，不过冠军还是算了",
-      "likes": 0,
-      "created_at": "1788597137",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003676372129880593",
-      "parent_comment_id": "",
-      "author": "旺财",
-      "content": "身材是不错，但是得冠军这水挺深[捂脸]",
-      "likes": 0,
-      "created_at": "1788577600",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003638877744860856",
-      "parent_comment_id": "",
-      "author": "扁舟问醉",
-      "content": "冠军是拿钱买的吧",
-      "likes": 0,
-      "created_at": "1788573131",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003370971398085872",
-      "parent_comment_id": "",
-      "author": "岁月轻狂8600",
-      "content": "元芳、你觉得这么多人之中，他配拿这个奖牌吗？",
-      "likes": 50,
-      "created_at": "1788541194",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003091563514371117",
-      "parent_comment_id": "",
-      "author": "AA诚信",
-      "content": "就这能拿冠军",
-      "likes": 0,
-      "created_at": "1788507886",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002482248808402070",
-      "parent_comment_id": "",
-      "author": "安静就是好",
-      "content": "这马屁拍的，全国都听到了",
-      "likes": 0,
-      "created_at": "1788435250",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002419670394539747",
-      "parent_comment_id": "",
-      "author": "周宇",
-      "content": "健美冠军自己赞助买的[捂脸][捂脸]这水平拿不了冠军",
-      "likes": 0,
-      "created_at": "1788427790",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002407549847804262",
-      "parent_comment_id": "",
-      "author": "徐全胜7983",
-      "content": "酱油一搽，就成烤鸭[捂脸][捂脸]",
-      "likes": 1,
-      "created_at": "1788426345",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002278677375946383",
       "parent_comment_id": "",
       "author": "四轴的俗气老师",
       "content": "怎么感觉有点怪异",
       "likes": 0,
       "created_at": "1788410982",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002271458984855883",
-      "parent_comment_id": "",
-      "author": "颜贵晓",
-      "content": "像不像只烤鸭[呲牙][呲牙][呲牙][呲牙][呲牙]",
-      "likes": 1,
-      "created_at": "1788410122",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002209239022177889",
-      "parent_comment_id": "",
-      "author": "rongdayou",
-      "content": "真的很一般，骨架太小，围度也太小，可能是老年组的冠军吧[捂脸]",
-      "likes": 1,
-      "created_at": "1788402705",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3171,60 +1873,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15002113328667625721",
-      "parent_comment_id": "",
-      "author": "大白",
-      "content": "人情世故真以为自己行了！",
-      "likes": 0,
-      "created_at": "1788391271",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002085390317526331",
       "parent_comment_id": "",
       "author": "辣痛2416",
       "content": "50多岁有这种身材的有几个，说他靠资本也好，是Gay也好，他的身材就是拿得出手",
       "likes": 0,
       "created_at": "1788387941",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001870583562706258",
-      "parent_comment_id": "",
-      "author": "李凤威",
-      "content": "花钱买的冠军",
-      "likes": 0,
-      "created_at": "1788362334",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001827739267501794",
-      "parent_comment_id": "",
-      "author": "鹰",
-      "content": "就这能当冠军[捂脸]",
-      "likes": 0,
-      "created_at": "1788357226",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001800847610616102",
-      "parent_comment_id": "",
-      "author": "刘发明",
-      "content": "过度消耗过度健身的人如电灯泡，砰的一声，就灭了[捂脸]不在乎55岁。",
-      "likes": 0,
-      "created_at": "1788354021",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3253,7 +1907,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -3263,30 +1917,6 @@
       "content": "咋有点像陈浩民",
       "likes": 0,
       "created_at": "1788346635",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001730290215492118",
-      "parent_comment_id": "",
-      "author": "老罗(亿通公司承接电力土建工程)",
-      "content": "全身涂了酱油吗？",
-      "likes": 0,
-      "created_at": "1788345609",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001697746524117575",
-      "parent_comment_id": "",
-      "author": "梦呓觉语",
-      "content": "抹了老抽吗",
-      "likes": 0,
-      "created_at": "1788341730",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3317,66 +1947,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001592537052940314",
-      "parent_comment_id": "",
-      "author": "和天光",
-      "content": "老登就是老登",
-      "likes": 0,
-      "created_at": "1788329188",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001591467241642978",
-      "parent_comment_id": "",
-      "author": "無為",
-      "content": "装逼",
-      "likes": 0,
-      "created_at": "1788329060",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001581720880024176",
-      "parent_comment_id": "",
-      "author": "小糊涂仙",
-      "content": "冠军应该有点水分，身材的确可以",
-      "likes": 0,
-      "created_at": "1788327899",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001572392686263162",
-      "parent_comment_id": "",
-      "author": "一月1872",
-      "content": "这就冠军了？",
-      "likes": 0,
-      "created_at": "1788326787",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001551841881103638",
-      "parent_comment_id": "",
-      "author": "极限健身者",
-      "content": "手臂也不大啊，走路弯的那么厉害[Facepalm]",
-      "likes": 0,
-      "created_at": "1788324337",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001529196555865777",
       "parent_comment_id": "",
       "author": "岳麓往事",
@@ -3399,31 +1969,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001481199387871479",
-      "parent_comment_id": "",
-      "author": "黄亦容",
-      "content": "这应该是冠军不了[呲牙]",
-      "likes": 0,
-      "created_at": "1788315915",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001346630128700349",
-      "parent_comment_id": "",
-      "author": "阿莫尔河勇士",
-      "content": "光膀子穿西服太特么掉价了。",
-      "likes": 0,
-      "created_at": "1788299874",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -3433,18 +1979,6 @@
       "content": "牛逼的人",
       "likes": 0,
       "created_at": "1788280788",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001127856634927825",
-      "parent_comment_id": "",
-      "author": "平安健康",
-      "content": "暴徒",
-      "likes": 0,
-      "created_at": "1788273794",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3475,18 +2009,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001104795266255112",
-      "parent_comment_id": "",
-      "author": "自渡",
-      "content": "这也能健美冠军[Facepalm][Facepalm][Facepalm]",
-      "likes": 0,
-      "created_at": "1788271045",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001092259395669714",
       "parent_comment_id": "",
       "author": "张明",
@@ -3498,442 +2020,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 249,
-  "reply_count": 40,
+  "primary_count": 157,
+  "reply_count": 9,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "三批评论整体呈现正面与负面并存的态势，正面评论共113条，多赞美健美冠军的身材、自律、毅力和榜样作用；负面评论共106条，主要质疑冠军真实性、嘲讽上市公司老板身份、贬低身材或进行人身攻击；中性评论共69条，多为普通提问或含义不明的陈述。讨论核心围绕一位55岁上市公司老板的健美身材和冠军身份展开。",
-    "negatives": [
-      {
-        "number": 5,
-        "reason": "贬低对方身材，认为不如搬砖工人，含嘲讽"
-      },
-      {
-        "number": 12,
-        "reason": "嘲讽质疑这是冠军么，含贬损"
-      },
-      {
-        "number": 15,
-        "reason": "贬低身板薄，质疑健美冠军，含嘲讽"
-      },
-      {
-        "number": 31,
-        "reason": "嘲讽质疑这是冠军么，含贬损"
-      },
-      {
-        "number": 42,
-        "reason": "贬低太瘦了"
-      },
-      {
-        "number": 44,
-        "reason": "用多个捂脸表情嘲讽上市公司"
-      },
-      {
-        "number": 45,
-        "reason": "贬低真的很一般，是个人就能练到"
-      },
-      {
-        "number": 46,
-        "reason": "反驳并带嘲讽语气，含贬损"
-      },
-      {
-        "number": 49,
-        "reason": "好心你啦，含嘲讽贬损"
-      },
-      {
-        "number": 62,
-        "reason": "催促上市才是想要的结果，含质疑催促"
-      },
-      {
-        "number": 64,
-        "reason": "质疑上市公司老总没时间搞这个，含贬损"
-      },
-      {
-        "number": 70,
-        "reason": "贬低老板和普通人层次不同，含嘲讽"
-      },
-      {
-        "number": 73,
-        "reason": "嘲讽我感觉我也行拿冠军，含贬损"
-      },
-      {
-        "number": 84,
-        "reason": "质疑花钱买的冠军不算数，含贬损"
-      },
-      {
-        "number": 86,
-        "reason": "贬低就是个健身的不是老板，含质疑"
-      },
-      {
-        "number": 87,
-        "reason": "质疑老板应酬不可能保持身材，含贬损"
-      },
-      {
-        "number": 88,
-        "reason": "嘲讽只要钱多啥事都容易办，含贬损"
-      },
-      {
-        "number": 90,
-        "reason": "嘲讽想知道他能活多少岁，含恶意"
-      },
-      {
-        "number": 93,
-        "reason": "质疑万董搞那么多号，含贬损"
-      },
-      {
-        "number": 95,
-        "reason": "编造火星基建集团，含嘲讽"
-      },
-      {
-        "number": 97,
-        "reason": "嘲讽我觉得我也行了，含贬损"
-      },
-      {
-        "number": 100,
-        "reason": "贬低太折腾了，含负面"
-      },
-      {
-        "number": 101,
-        "reason": "贬低没必要，含负面"
-      },
-      {
-        "number": 102,
-        "reason": "贬低他一直在吹气，含嘲讽"
-      },
-      {
-        "number": 103,
-        "reason": "贬低是化妆化出来的，含质疑"
-      },
-      {
-        "number": 106,
-        "reason": "嘲讽花钱什么都可以，含贬损"
-      },
-      {
-        "number": 107,
-        "reason": "贬低别人有钱当然有时间健身，含嘲讽"
-      },
-      {
-        "number": 108,
-        "reason": "质疑健美比赛人情世故，含贬损"
-      },
-      {
-        "number": 109,
-        "reason": "质疑看的像老板吗，含嘲讽"
-      },
-      {
-        "number": 110,
-        "reason": "贬低就这，含嘲讽"
-      },
-      {
-        "number": 111,
-        "reason": "用捂脸表情嘲讽什么公司上市了"
-      },
-      {
-        "number": 112,
-        "reason": "用捂脸表情嘲讽自信的样子"
-      },
-      {
-        "number": 114,
-        "reason": "嘲讽体育现状，含贬损"
-      },
-      {
-        "number": 117,
-        "reason": "讨厌烧鸭，含负面辱骂"
-      },
-      {
-        "number": 120,
-        "reason": "嘲讽赛事最大赞助商可能就是他，含贬损"
-      },
-      {
-        "number": 121,
-        "reason": "贬低身体不健康，质疑好看吗"
-      },
-      {
-        "number": 123,
-        "reason": "质疑金牌不是凭实力拿的"
-      },
-      {
-        "number": 128,
-        "reason": "贬损说没人欣赏"
-      },
-      {
-        "number": 129,
-        "reason": "质疑是做的"
-      },
-      {
-        "number": 130,
-        "reason": "骂人无知"
-      },
-      {
-        "number": 132,
-        "reason": "贬低没到冠军级别、没艺术性"
-      },
-      {
-        "number": 133,
-        "reason": "嘲讽是商务健身"
-      },
-      {
-        "number": 134,
-        "reason": "质疑上市公司老板这么闲"
-      },
-      {
-        "number": 135,
-        "reason": "嘲讽冠军"
-      },
-      {
-        "number": 136,
-        "reason": "嘲讽岁数大了心酸"
-      },
-      {
-        "number": 142,
-        "reason": "质疑冠军"
-      },
-      {
-        "number": 146,
-        "reason": "贬低身材一般"
-      },
-      {
-        "number": 147,
-        "reason": "嘲讽好意思吗"
-      },
-      {
-        "number": 150,
-        "reason": "嘲讽不务正业"
-      },
-      {
-        "number": 153,
-        "reason": "质疑是AI"
-      },
-      {
-        "number": 161,
-        "reason": "质疑怎么这么有时间"
-      },
-      {
-        "number": 162,
-        "reason": "嘲讽有钱真好"
-      },
-      {
-        "number": 163,
-        "reason": "贬低要看脸"
-      },
-      {
-        "number": 166,
-        "reason": "嘲讽有时间"
-      },
-      {
-        "number": 172,
-        "reason": "质疑奖牌"
-      },
-      {
-        "number": 173,
-        "reason": "嘲讽去掉后面几个字"
-      },
-      {
-        "number": 174,
-        "reason": "催促什么时候上"
-      },
-      {
-        "number": 183,
-        "reason": "嘲讽钞能力"
-      },
-      {
-        "number": 187,
-        "reason": "贬损不知所谓"
-      },
-      {
-        "number": 193,
-        "reason": "贬低身材普通"
-      },
-      {
-        "number": 197,
-        "reason": "贬低脸不年轻"
-      },
-      {
-        "number": 198,
-        "reason": "贬低难看"
-      },
-      {
-        "number": 200,
-        "reason": "贬低一般"
-      },
-      {
-        "number": 204,
-        "reason": "嘲讽只要有钱其他都有"
-      },
-      {
-        "number": 205,
-        "reason": "低俗调侃"
-      },
-      {
-        "number": 216,
-        "reason": "质疑冠军有水份"
-      },
-      {
-        "number": 218,
-        "reason": "嘲讽酸"
-      },
-      {
-        "number": 219,
-        "reason": "贬损小鬼夏虫"
-      },
-      {
-        "number": 220,
-        "reason": "嘲讽不懂健美冠军"
-      },
-      {
-        "number": 221,
-        "reason": "质疑当不了冠军"
-      },
-      {
-        "number": 222,
-        "reason": "人身攻击和贬损"
-      },
-      {
-        "number": 223,
-        "reason": "怼人"
-      },
-      {
-        "number": 224,
-        "reason": "嘲讽"
-      },
-      {
-        "number": 234,
-        "reason": "嘲讽赞助商"
-      },
-      {
-        "number": 235,
-        "reason": "贬低一般般"
-      },
-      {
-        "number": 243,
-        "reason": "贬损性比喻，含侮辱"
-      },
-      {
-        "number": 244,
-        "reason": "暗示生活潦倒，含贬义"
-      },
-      {
-        "number": 245,
-        "reason": "嘲讽外貌显老"
-      },
-      {
-        "number": 247,
-        "reason": "嘲讽不敢穿出去"
-      },
-      {
-        "number": 248,
-        "reason": "质疑冠军靠钱买"
-      },
-      {
-        "number": 250,
-        "reason": "质疑冠军是买来的"
-      },
-      {
-        "number": 251,
-        "reason": "贬低冠军资格"
-      },
-      {
-        "number": 252,
-        "reason": "质疑冠军有水分"
-      },
-      {
-        "number": 253,
-        "reason": "质疑冠军靠钱买"
-      },
-      {
-        "number": 254,
-        "reason": "质疑配不上奖牌"
-      },
-      {
-        "number": 255,
-        "reason": "嘲讽冠军水平"
-      },
-      {
-        "number": 256,
-        "reason": "嘲讽拍马屁"
-      },
-      {
-        "number": 257,
-        "reason": "质疑冠军是赞助买的"
-      },
-      {
-        "number": 258,
-        "reason": "嘲讽肤色像烤鸭"
-      },
-      {
-        "number": 260,
-        "reason": "嘲讽像烤鸭"
-      },
-      {
-        "number": 261,
-        "reason": "贬低身材和冠军"
-      },
-      {
-        "number": 263,
-        "reason": "嘲讽自以为是"
-      },
-      {
-        "number": 265,
-        "reason": "质疑冠军靠钱买"
-      },
-      {
-        "number": 266,
-        "reason": "嘲讽冠军水平"
-      },
-      {
-        "number": 267,
-        "reason": "贬损过度健身"
-      },
-      {
-        "number": 271,
-        "reason": "嘲讽肤色"
-      },
-      {
-        "number": 272,
-        "reason": "嘲讽肤色"
-      },
-      {
-        "number": 275,
-        "reason": "贬称老登"
-      },
-      {
-        "number": 276,
-        "reason": "辱骂装逼"
-      },
-      {
-        "number": 277,
-        "reason": "质疑冠军有水分"
-      },
-      {
-        "number": 278,
-        "reason": "质疑冠军资格"
-      },
-      {
-        "number": 279,
-        "reason": "贬低手臂和走路姿势"
-      },
-      {
-        "number": 282,
-        "reason": "嘲讽拿不了冠军"
-      },
-      {
-        "number": 283,
-        "reason": "贬损穿着掉价"
-      },
-      {
-        "number": 285,
-        "reason": "贬称暴徒"
-      },
-      {
-        "number": 288,
-        "reason": "质疑冠军水平"
-      }
-    ],
-    "positive_count": 113,
-    "neutral_count": 69,
-    "analyzed_count": 288,
+    "overall": "两批评论均以正面为主，多数赞美老板的身材、自律、毅力和成就，常用[强]表情或直接夸奖；少数为中性提问、陈述或调侃；无明显负面评论。分类计数显示正面102条、中性63条、负面0条。",
+    "negatives": [],
+    "positive_count": 102,
+    "neutral_count": 63,
+    "analyzed_count": 165,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
@@ -3944,6 +2041,5 @@
     "description": "55 岁上市公司老板，脱下西装就是健美冠军！#万全通 #wff#健美 #新健康运动 #新健康 ",
     "create_time": 1788260401,
     "account_name": "万董健身日记"
-  },
-  "error": "Locator.screenshot: Timeout 1995ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
+  }
 }
