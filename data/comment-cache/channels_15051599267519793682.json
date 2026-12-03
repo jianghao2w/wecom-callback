@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15051599267519793682",
-  "started_at": 1796201197,
-  "completed_at": 1796201217,
+  "started_at": 1796289917,
+  "completed_at": 1796289934,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -25,7 +25,7 @@
       "parent_comment_id": "",
       "author": "一路向北",
       "content": "11月18日纳斯达克敲钟上市了，哦哦今天吗[捂脸]",
-      "likes": 8,
+      "likes": 9,
       "created_at": "1794973844",
       "content_unavailable": false,
       "media_only": false,
@@ -51,18 +51,6 @@
       "content": "现在叫万全通了？",
       "likes": 7,
       "created_at": "1794454770",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067298336878430708",
-      "parent_comment_id": "15052977644434951464",
-      "author": "风.继.续.吹",
-      "content": "万金油",
-      "likes": 0,
-      "created_at": "1796161930",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -594,76 +582,60 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067218211087850040",
-      "parent_comment_id": "",
-      "author": "善积余庆.俊尧",
-      "content": "总有一天要啷当入狱",
-      "likes": 0,
-      "created_at": "1796152378",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 44,
-  "reply_count": 6,
+  "primary_count": 43,
+  "reply_count": 5,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体呈正负两极分化：正面居多，以点赞表情和赞美董事长孝顺大爱为主；同时存在对上市承诺的质疑与嘲讽（如追问“敲钟了没”“18号上市了吗”），以及“学老许”“警钟长鸣”“啷当入狱”等贬损攻击。计数显示正面31条、中性8条、负面11条。",
+    "overall": "本批评论整体以正面情绪为主，大量使用点赞和爱心表情表达支持与赞美；同时存在对上市承诺未兑现的质疑，如“敲钟了没”“18号上市了吗”等负面声音；另有少量中性提问或陈述。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "以“学老许回家一日游”暗讽，含贬损意味"
+        "number": 2,
+        "reason": "用捂脸表情和反问语气嘲讽上市承诺未兑现"
       },
       {
-        "number": 2,
-        "reason": "以“今天吗”嘲讽敲钟上市承诺未兑现"
+        "number": 3,
+        "reason": "质疑老家板房说法，隐含对真实性或人设的贬损"
+      },
+      {
+        "number": 5,
+        "reason": "弱弱问一句18号上市了吗，实为对上市承诺的质疑和催促"
       },
       {
         "number": 6,
-        "reason": "追问18号是否上市，质疑承诺进展"
+        "reason": "质疑真正能上市不会这么高调，贬损其高调行为"
       },
       {
         "number": 7,
-        "reason": "“真正能上市会这么高调”质疑上市可能性"
+        "reason": "反问不是说11月18上市么，质疑上市承诺未兑现"
       },
       {
         "number": 8,
-        "reason": "反问11月18上市，质疑承诺未兑现"
+        "reason": "警钟长鸣暗指上市敲钟落空，带嘲讽意味"
       },
       {
-        "number": 9,
-        "reason": "“警钟长鸣”含警示嘲讽意味"
+        "number": 24,
+        "reason": "敲钟了没，质疑上市承诺未兑现"
       },
       {
-        "number": 25,
-        "reason": "“敲钟了没”质疑上市承诺未兑现"
+        "number": 26,
+        "reason": "敲钟了没，质疑上市承诺未兑现"
       },
       {
-        "number": 27,
-        "reason": "“敲钟了没”质疑上市承诺未兑现"
+        "number": 41,
+        "reason": "敲钟了没，质疑上市承诺未兑现"
       },
       {
-        "number": 42,
-        "reason": "“敲钟了没”质疑上市承诺未兑现"
-      },
-      {
-        "number": 48,
-        "reason": "“敲钟了没”质疑上市承诺未兑现"
-      },
-      {
-        "number": 50,
-        "reason": "“总有一天要啷当入狱”恶意诅咒诽谤"
+        "number": 47,
+        "reason": "敲钟了没，质疑上市承诺未兑现"
       }
     ],
     "positive_count": 31,
-    "neutral_count": 8,
-    "analyzed_count": 50,
+    "neutral_count": 7,
+    "analyzed_count": 48,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
