@@ -1,7 +1,131 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "9008239548884227414789805",
-  "started_at": 1796194078,
-  "error": ""
+  "started_at": 1796274811,
+  "completed_at": 1796274814,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15041207349948980149",
+      "parent_comment_id": "",
+      "author": "杨文成",
+      "content": "万全通是什么意思？",
+      "likes": 0,
+      "created_at": "1793051642",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15035679588529085832",
+      "parent_comment_id": "",
+      "author": "知心二姐",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1792392681",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15035181263825870394",
+      "parent_comment_id": "",
+      "author": "何玲芳",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1792333276",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15035099157826051453",
+      "parent_comment_id": "",
+      "author": "幸福",
+      "content": "[强][强][强][强]",
+      "likes": 0,
+      "created_at": "1792323488",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15035014205859633230",
+      "parent_comment_id": "",
+      "author": "杨保海国邦饲料",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1792313361",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "TikHub 未能补取图片或表情"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15034354651383926239",
+      "parent_comment_id": "",
+      "author": "大连_李英子",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1792234736",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15034320332206840148",
+      "parent_comment_id": "",
+      "author": "盗龄空间曹姐",
+      "content": "[强]",
+      "likes": 0,
+      "created_at": "1792230645",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15034247629408963103",
+      "parent_comment_id": "",
+      "author": "盗龄医生万炁堂南澳总店",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1792221978",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 8,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体呈正面态度，以点赞表情表达支持鼓励为主，另有一条中性提问，无负面内容。",
+    "negatives": [],
+    "positive_count": 6,
+    "neutral_count": 1,
+    "analyzed_count": 7,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 1
+  },
+  "video": {
+    "description": "常年健身上市公司老总，晚宴自带的减脂餐，谁说富人就要山珍海味！！！#万全通 #新健康运动 #健康运动 ",
+    "create_time": 1791947956,
+    "account_name": "万董健身日记"
+  }
 }
