@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15020347325550234114",
-  "started_at": 1796197896,
-  "completed_at": 1796197914,
+  "started_at": 1796290577,
+  "completed_at": 1796290594,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -271,7 +271,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体氛围积极支持，以正面表情和祝福为主，无明显负面内容；其中正面17条、中性4条、负面0条。",
+    "overall": "本批评论整体氛围积极支持，以正面赞美和祝福为主，多为点赞表情和祝福语；少数含义不明判为中性，无负面评论。",
     "negatives": [],
     "positive_count": 17,
     "neutral_count": 4,
