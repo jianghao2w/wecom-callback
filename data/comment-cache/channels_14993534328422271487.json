@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14993534328422271487",
-  "started_at": 1796200057,
-  "completed_at": 1796200076,
+  "started_at": 1796292737,
+  "completed_at": 1796292754,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -254,7 +254,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "所有评论均为正面，包含赞美、感谢与支持，无中性或负面内容。",
+    "overall": "所有评论均为对万总/万董的赞美、感谢与支持，情绪积极正面，无负面或中性内容，整体评价高度正面。",
     "negatives": [],
     "positive_count": 20,
     "neutral_count": 0,
