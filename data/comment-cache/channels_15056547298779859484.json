@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15056547298779859484",
-  "started_at": 1796200777,
-  "completed_at": 1796200803,
+  "started_at": 1796289439,
+  "completed_at": 1796289463,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -345,6 +345,66 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15068099320826104530",
+      "parent_comment_id": "",
+      "author": "快乐迎松",
+      "content": "年年上市，今年11月18日敲钟了吗？",
+      "likes": 0,
+      "created_at": "1796257414",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068001057467801111",
+      "parent_comment_id": "",
+      "author": "柳",
+      "content": "万董敢棒加渔",
+      "likes": 0,
+      "created_at": "1796245701",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067750588720023669",
+      "parent_comment_id": "",
+      "author": "大白菜",
+      "content": "18号敲钟上市呢？",
+      "likes": 0,
+      "created_at": "1796215842",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067729114185600300",
+      "parent_comment_id": "",
+      "author": "无敌王者带你飞",
+      "content": "他这里面的白体恤是跟内裤连体的吗？",
+      "likes": 0,
+      "created_at": "1796213282",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067706875360451291",
+      "parent_comment_id": "",
+      "author": "郭亚洲",
+      "content": "[强][强]",
+      "likes": 0,
+      "created_at": "1796210631",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15066942658877853296",
       "parent_comment_id": "",
       "author": "旺旺9781",
@@ -432,7 +492,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "女性室内举鞋底朝镜头后放下，无文字评论，视频文案为励志口号，含义不清"
     },
     {
@@ -1498,18 +1558,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15056700109839075845",
-      "parent_comment_id": "",
-      "author": ".A[emoji]贾铭志 苹果拆机配件批发",
-      "content": "明天敲钟了啊",
-      "likes": 0,
-      "created_at": "1794898523",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15056697651166972714",
       "parent_comment_id": "",
       "author": "德源13...",
@@ -1564,18 +1612,6 @@
       "content": "期待[合十][合十][合十]",
       "likes": 0,
       "created_at": "1794897433",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056681298804149614",
-      "parent_comment_id": "",
-      "author": "黄彩平2381",
-      "content": "真的假的我们期待18号的到来吧！[强][强][强][强][强][强][强][强][强][强]",
-      "likes": 0,
-      "created_at": "1794896280",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2143,31 +2179,39 @@
       "replies": 0
     }
   ],
-  "primary_count": 160,
+  "primary_count": 163,
   "reply_count": 16,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "整体评论情绪以积极为主，共128条正面评论，多表达对万董和公司上市的期待、支持、赞美与信心，并大量使用积极表情符号；中性评论45条，多为普通提问或陈述；负面评论仅2条，其中个别对上市进展提出质疑。",
+    "overall": "整体评论情绪高度正面，主要围绕对万董及公司上市的期待、赞美、感恩与支持；中性评论多为提问或陈述；负面评论极少，主要质疑上市承诺或进展，另有外貌调侃。",
     "negatives": [
       {
-        "number": 124,
-        "reason": "提及敲钟，结合语境为对上市进展的质疑或催促"
+        "number": 29,
+        "reason": "质疑上市承诺，嘲讽年年上市未敲钟"
       },
       {
-        "number": 130,
-        "reason": "真的假的，表达对18号到来的质疑"
+        "number": 31,
+        "reason": "质疑18号敲钟上市"
+      },
+      {
+        "number": 32,
+        "reason": "对外貌进行贬损性调侃"
+      },
+      {
+        "number": 123,
+        "reason": "询问敲钟时间，结合语境是对上市进展的质疑和催促"
       }
     ],
     "positive_count": 128,
-    "neutral_count": 45,
-    "analyzed_count": 175,
+    "neutral_count": 47,
+    "analyzed_count": 179,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "关关难过关关过，同心聚力，同心同行，激动人心的时刻近了，时间会证明一切！#万全通 #新健康运动 #健康",
