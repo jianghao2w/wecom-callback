@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9153082937723197173312926",
-  "started_at": 1796195284,
-  "completed_at": 1796195306,
+  "started_at": 1796277031,
+  "completed_at": 1796277038,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -39,18 +39,6 @@
       "content": "你这真正的河南人",
       "likes": 0,
       "created_at": "1792294185",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15021812733924612657",
-      "parent_comment_id": "",
-      "author": "大头鱼[鱼]",
-      "content": "成功了再说吧，现在什么都是浮云！",
-      "likes": 10,
-      "created_at": "1790739623",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -93,18 +81,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15005867849457404080",
-      "parent_comment_id": "",
-      "author": "A~掩饰沉默",
-      "content": "那个上市了",
-      "likes": 3,
-      "created_at": "1788838845",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003967424438405344",
       "parent_comment_id": "",
       "author": "环保.草木神话顶俏水果多酶洗护",
@@ -119,7 +95,7 @@
       "platform": "channels",
       "comment_id": "15003727749086910658",
       "parent_comment_id": "",
-      "author": "🌻天使的翅膀🌻",
+      "author": "[emoji]天使的翅膀[emoji]",
       "content": "/:strong/:strong/:strong/:strong/:strong/:strong/:strong榜样",
       "likes": 3,
       "created_at": "1788583725",
@@ -147,18 +123,6 @@
       "content": "万董了不起，家庭和事业双不误，历害双赢[强][强][强]",
       "likes": 3,
       "created_at": "1788571024",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15045236514699090510",
-      "parent_comment_id": "",
-      "author": "南宫雨燕6403",
-      "content": "能让伙伴们拿到结果才是成功的",
-      "likes": 0,
-      "created_at": "1793531956",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -201,18 +165,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15040576629181910133",
-      "parent_comment_id": "",
-      "author": "TF",
-      "content": "哪个上市公司？",
-      "likes": 0,
-      "created_at": "1792976454",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15037649520052148799",
       "parent_comment_id": "",
       "author": "东莞牛夫子美发有限公司",
@@ -231,18 +183,6 @@
       "content": "[强][强]",
       "likes": 0,
       "created_at": "1792571195",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030692040917322240",
-      "parent_comment_id": "",
-      "author": "JY善若",
-      "content": "快10年了",
-      "likes": 2,
-      "created_at": "1791798119",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -571,7 +511,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -731,18 +671,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003658098250221809",
-      "parent_comment_id": "",
-      "author": "阿豚",
-      "content": "20岁长这样基本上残了",
-      "likes": 1,
-      "created_at": "1788575422",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003651455332719499",
       "parent_comment_id": "",
       "author": "于荣珍",
@@ -777,7 +705,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -799,18 +727,6 @@
       "content": "木是砍掉的树",
       "likes": 1,
       "created_at": "1788766941",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003717103079725194",
-      "parent_comment_id": "",
-      "author": "狼叔2028",
-      "content": "不还是个老人吗？[捂脸][捂脸][捂脸]",
-      "likes": 6,
-      "created_at": "1788582456",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -839,7 +755,7 @@
       "media_only": false,
       "replies": 1,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -853,49 +769,25 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     }
   ],
-  "primary_count": 65,
+  "primary_count": 58,
   "reply_count": 5,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，共44条正面、19条中性、7条负面。正面评论集中赞美万董自律、身材好、家庭事业双赢并具榜样作用；负面评论质疑上市进展、成功与否及外貌；中性评论多为含义不明的普通陈述和提问。",
+    "overall": "本批评论以正面为主，多数表达对万董的赞美、支持和鼓励；少数中性评论含义不明或为普通提问；个别负面评论质疑跟随可能损失钱财。",
     "negatives": [
       {
-        "number": 4,
-        "reason": "质疑成功，贬低当前为浮云"
-      },
-      {
-        "number": 8,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 13,
-        "reason": "质疑需让伙伴拿到结果才算成功"
-      },
-      {
-        "number": 17,
-        "reason": "质疑上市公司"
-      },
-      {
-        "number": 20,
-        "reason": "暗示时间久进展慢"
-      },
-      {
-        "number": 61,
-        "reason": "贬损外貌"
-      },
-      {
-        "number": 67,
-        "reason": "嘲讽仍是老人"
+        "number": 2,
+        "reason": "暗示跟随可能损失钱财，质疑承诺"
       }
     ],
-    "positive_count": 44,
-    "neutral_count": 19,
-    "analyzed_count": 70,
+    "positive_count": 46,
+    "neutral_count": 16,
+    "analyzed_count": 63,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
