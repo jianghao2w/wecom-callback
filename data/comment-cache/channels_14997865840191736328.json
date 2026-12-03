@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14997865840191736328",
-  "started_at": 1796199637,
-  "completed_at": 1796199654,
+  "started_at": 1796292317,
+  "completed_at": 1796292334,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -86,7 +86,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论均为点赞、合十表情或对万董的慰问，整体情绪积极正面，无负面或中性内容。",
+    "overall": "本批评论均为点赞表情或对万董的慰问，整体为正面支持与赞美。",
     "negatives": [],
     "positive_count": 6,
     "neutral_count": 0,
