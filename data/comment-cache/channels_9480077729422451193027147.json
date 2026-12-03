@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9480077729422451193027147",
-  "started_at": 1796194283,
-  "completed_at": 1796194292,
+  "started_at": 1796275051,
+  "completed_at": 1796275073,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -247,7 +247,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -299,18 +299,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15045155678764932276",
-      "parent_comment_id": "",
-      "author": "小戴",
-      "content": "从敲钟上市到敲钟起航隔着十万八千里。。[捂脸]",
-      "likes": 0,
-      "created_at": "1793522319",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15045150942805302908",
       "parent_comment_id": "",
       "author": "叶洪英",
@@ -329,18 +317,6 @@
       "content": "是纳斯达克主板上市吗",
       "likes": 0,
       "created_at": "1793504408",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15045006460884162959",
-      "parent_comment_id": "15045005425409792372",
-      "author": "周春多1...",
-      "content": "我看宣传是下龙湾大会交易.不是主板上市没啥意思",
-      "likes": 0,
-      "created_at": "1793504531",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -371,36 +347,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15044515203363838509",
-      "parent_comment_id": "",
-      "author": "南宫雨燕6403",
-      "content": "这次真的能兑现了吗？",
-      "likes": 0,
-      "created_at": "1793445969",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15044463735016660510",
       "parent_comment_id": "",
       "author": "燕子",
       "content": "希望11月18号真的能上市[合十][合十][合十][合十][合十][合十][合十]",
       "likes": 0,
       "created_at": "1793439833",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15044332157424638656",
-      "parent_comment_id": "",
-      "author": "亮1111111666666",
-      "content": "我们前些买钱买的还好不好使也不知道。",
-      "likes": 0,
-      "created_at": "1793424148",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -549,7 +501,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -709,18 +661,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15037013780831734921",
-      "parent_comment_id": "",
-      "author": "王洪波",
-      "content": "真的假的啊[强]",
-      "likes": 0,
-      "created_at": "1792551729",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15036580917157502060",
       "parent_comment_id": "",
       "author": "涂二姐全民护眼视动力眼霜",
@@ -829,18 +769,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15035794328959000209",
-      "parent_comment_id": "",
-      "author": "坤泽",
-      "content": "万总什么时候发米！[合十]期待[强]加油",
-      "likes": 0,
-      "created_at": "1792406359",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15035767835508481425",
       "parent_comment_id": "",
       "author": "日出日落[emoji]美好时光",
@@ -887,7 +815,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -901,7 +829,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -915,7 +843,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -929,7 +857,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -943,7 +871,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -957,7 +885,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -971,7 +899,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -985,7 +913,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -999,7 +927,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1013,7 +941,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1027,7 +955,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1041,7 +969,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1055,7 +983,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1069,7 +997,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1083,7 +1011,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1097,7 +1025,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1111,7 +1039,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1125,7 +1053,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1139,7 +1067,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1153,7 +1081,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1167,7 +1095,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1181,7 +1109,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1195,7 +1123,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1209,7 +1137,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1223,7 +1151,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1237,7 +1165,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1251,7 +1179,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1265,7 +1193,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1279,7 +1207,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1293,7 +1221,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1307,7 +1235,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1321,7 +1249,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1335,7 +1263,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1349,19 +1277,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035525129537849439",
-      "parent_comment_id": "",
-      "author": "赵昂奶奶",
-      "content": "什么时候能兑现？？？",
-      "likes": 1,
-      "created_at": "1792374268",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1507,7 +1423,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1577,18 +1493,6 @@
       "content": "万总辛苦了",
       "likes": 2,
       "created_at": "1792241827",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15034412647651416253",
-      "parent_comment_id": "",
-      "author": "感恩遇见",
-      "content": "希望不是？？",
-      "likes": 0,
-      "created_at": "1792241650",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1667,18 +1571,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15034189255074454939",
-      "parent_comment_id": "",
-      "author": "飘里过海",
-      "content": "就这点场景就在那里玄、大的场景你没见过[捂脸]都是套路现象[呲牙]",
-      "likes": 2,
-      "created_at": "1792215020",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15034108364157032900",
       "parent_comment_id": "",
       "author": "王西梅",
@@ -1721,18 +1613,6 @@
       "content": "[强][强][强][强][强][合十][合十][合十][合十][合十]",
       "likes": 0,
       "created_at": "1791934252",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031535613406485718",
-      "parent_comment_id": "",
-      "author": "冰雨",
-      "content": "这么多亿万富翁",
-      "likes": 0,
-      "created_at": "1791898681",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1811,60 +1691,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15031305909026883956",
-      "parent_comment_id": "",
-      "author": "蔡荣运",
-      "content": "真真假假",
-      "likes": 2,
-      "created_at": "1791871298",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031289340864301126",
-      "parent_comment_id": "",
-      "author": "钓得乐8777",
-      "content": "年年日日在祝你[合十]也㊗我们自己的幸运能不能实现",
-      "likes": 0,
-      "created_at": "1791869323",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031284224560466042",
-      "parent_comment_id": "",
-      "author": "张记志",
-      "content": "启行的日子不远，但确不知哪年？十年的等待，有多少人倒下，又有多少人苦等？静静的夜晚，跟随的星星点点发光，不时有流星滑过……。",
-      "likes": 1,
-      "created_at": "1791868713",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15031249126369987966",
       "parent_comment_id": "",
       "author": "中登大叔之路",
       "content": "融资上市是个很伟大的事在普通人看来已经是金字塔了，可以学习之[呲牙]",
       "likes": 0,
       "created_at": "1791864529",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031249109838989645",
-      "parent_comment_id": "",
-      "author": "诚信使者",
-      "content": "等到十一月十八号看有没有结果，会员们等他一个月[捂脸][捂脸][捂脸][发怒][发怒][发怒][发怒][发怒][发怒]",
-      "likes": 1,
-      "created_at": "1791864527",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1913,18 +1745,6 @@
       "content": "加油，顶峰相见",
       "likes": 1,
       "created_at": "1791860856",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031196991071456485",
-      "parent_comment_id": "",
-      "author": "无为而为6192",
-      "content": "高调了，不知道去那里敲啊",
-      "likes": 0,
-      "created_at": "1791858314",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2025,7 +1845,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -2135,7 +1955,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -2150,78 +1970,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 157,
-  "reply_count": 15,
+  "primary_count": 143,
+  "reply_count": 14,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "整体评论情绪以正面为主，用户普遍表达对上市敲钟的期待、庆祝以及对万总的感谢与支持，同时包含点赞、感恩、慰问和鼓励等内容；中性评论多为普通提问或陈述；负面评论数量较少，主要质疑上市真实性、兑现能力，或表达催促与失望。",
-    "negatives": [
-      {
-        "number": 25,
-        "reason": "质疑敲钟上市与起航的差距，含嘲讽"
-      },
-      {
-        "number": 28,
-        "reason": "质疑不是主板上市，表达失望"
-      },
-      {
-        "number": 31,
-        "reason": "质疑能否兑现"
-      },
-      {
-        "number": 33,
-        "reason": "表达对投资是否有效的担忧和不确定"
-      },
-      {
-        "number": 59,
-        "reason": "质疑真假"
-      },
-      {
-        "number": 69,
-        "reason": "催促发米，表达急切"
-      },
-      {
-        "number": 107,
-        "reason": "催促兑现，表达质疑"
-      },
-      {
-        "number": 126,
-        "reason": "表达怀疑和担忧"
-      },
-      {
-        "number": 133,
-        "reason": "嘲讽场景小、套路现象"
-      },
-      {
-        "number": 138,
-        "reason": "嘲讽这么多亿万富翁"
-      },
-      {
-        "number": 145,
-        "reason": "质疑真假"
-      },
-      {
-        "number": 146,
-        "reason": "表达对幸运能否实现的怀疑"
-      },
-      {
-        "number": 147,
-        "reason": "表达漫长等待和失望"
-      },
-      {
-        "number": 149,
-        "reason": "催促看结果，表达愤怒"
-      },
-      {
-        "number": 154,
-        "reason": "质疑高调且不知道去哪敲钟"
-      }
-    ],
-    "positive_count": 91,
-    "neutral_count": 28,
-    "analyzed_count": 134,
+    "overall": "本批评论整体以正面支持为主，多数表达对万总的感谢、对上市的期待和庆祝；部分为普通提问或陈述，无明显负面；未发现明显负面评论。分类计数：正面86条，中性33条，负面0条。",
+    "negatives": [],
+    "positive_count": 86,
+    "neutral_count": 33,
+    "analyzed_count": 119,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
