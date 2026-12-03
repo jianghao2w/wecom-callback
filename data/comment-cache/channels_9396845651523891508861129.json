@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9396845651523891508861129",
-  "started_at": 1796195032,
-  "completed_at": 1796195066,
+  "started_at": 1796276491,
+  "completed_at": 1796276509,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -39,18 +39,6 @@
       "content": "[强][强][强][强][强][爱心][爱心][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1793570949",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15045181202593356230",
-      "parent_comment_id": "",
-      "author": ".",
-      "content": "万全通听都没听过[Facepalm]",
-      "likes": 0,
-      "created_at": "1793525362",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -188,22 +176,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 15,
+  "primary_count": 14,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体偏正面，以点赞表情和赞美为主，共10条正面、4条中性、1条负面；负面内容涉及对公司知名度的贬损，中性内容为普通提问。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "贬损公司，称没听过万全通"
-      }
-    ],
+    "overall": "本批评论整体呈正面态度，以点赞、爱心表情和口语化赞美为主，共10条正面、4条中性、0条负面；仅有个别普通提问，无明确负面内容。",
+    "negatives": [],
     "positive_count": 10,
     "neutral_count": 4,
-    "analyzed_count": 15,
+    "analyzed_count": 14,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
