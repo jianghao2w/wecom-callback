@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15050791608936172035",
-  "started_at": 1796201317,
-  "completed_at": 1796201384,
+  "started_at": 1796290037,
+  "completed_at": 1796290066,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -18,6 +18,18 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 10
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068365224663064122",
+      "parent_comment_id": "15050978970903972019",
+      "author": "老班长，蒋培模",
+      "content": "十年梦想！梦想成真，一切顺利，心想事成！[强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1796289113",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     },
     {
       "platform": "channels",
@@ -81,18 +93,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15060416111682457223",
-      "parent_comment_id": "15050978970903972019",
-      "author": "有缘人",
-      "content": "11月18号敲钟，敲没敲啊",
-      "likes": 0,
-      "created_at": "1795341505",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15060367170146934019",
       "parent_comment_id": "15050978970903972019",
       "author": "初心[emoji]",
@@ -145,23 +145,11 @@
       "parent_comment_id": "",
       "author": "梅",
       "content": "信万总时间能证明一切[强][强][强][强][强][强][强]",
-      "likes": 24,
+      "likes": 25,
       "created_at": "1794451051",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 4
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067533936405846626",
-      "parent_comment_id": "15052946442548026651",
-      "author": "A风光锂锗",
-      "content": "醒醒吧",
-      "likes": 0,
-      "created_at": "1796190015",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "replies": 3
     },
     {
       "platform": "channels",
@@ -209,19 +197,7 @@
       "created_at": "1794449295",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 2
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055779414609759569",
-      "parent_comment_id": "15052931716520353078",
-      "author": "我爱小石头2124",
-      "content": "再等十年",
-      "likes": 2,
-      "created_at": "1794788767",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "replies": 1
     },
     {
       "platform": "channels",
@@ -231,18 +207,6 @@
       "content": "这是什么平台",
       "likes": 0,
       "created_at": "1794644923",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15054178724820683300",
-      "parent_comment_id": "",
-      "author": "坚强吉祥191413",
-      "content": "恭喜恭喜！期待万总能公开回应前期投资者，股权还承认吗？本息能还给我们吗？这是大家的共同期待。",
-      "likes": 22,
-      "created_at": "1794597950",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -297,66 +261,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058046212396354060",
-      "parent_comment_id": "",
-      "author": "石炳根",
-      "content": "不是18号敲钟吗？！",
-      "likes": 9,
-      "created_at": "1795058991",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057548959680240386",
-      "parent_comment_id": "",
-      "author": "防城港北海房地产开发商直售楼盘",
-      "content": "今天不是上市吗？希望不要让这些人失望",
-      "likes": 9,
-      "created_at": "1794999713",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067069511997201335",
-      "parent_comment_id": "15057548959680240386",
-      "author": "刘玲妹",
-      "content": "[爱心][爱心][爱心][强][强][强][玫瑰][玫瑰][玫瑰][合十][OK][抱拳][拳头]",
-      "likes": 0,
-      "created_at": "1796134652",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059812920222878171",
-      "parent_comment_id": "",
-      "author": "玛雅besos",
-      "content": "21号了钟还没敲吗[呲牙]",
-      "likes": 8,
-      "created_at": "1795269598",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15064076218252527670",
-      "parent_comment_id": "15059812920222878171",
-      "author": "黄姐积累福报幸福生活",
-      "content": "感谢万董事长，太霸气了，等10年的等待，终于成功了[强][强][强][强][强]",
-      "likes": 2,
-      "created_at": "1795777823",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15052952889345186460",
       "parent_comment_id": "",
       "author": "蓝之梦",
@@ -393,6 +297,18 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15051881728533072851",
+      "parent_comment_id": "",
+      "author": "转角爱烧烤（东安店）",
+      "content": "十年追梦，感恩万总的辛苦付出[合十][合十][合十]",
+      "likes": 8,
+      "created_at": "1794324127",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15053171392138058269",
       "parent_comment_id": "",
       "author": "🌲🍒热爱生活[emoji]15979517008",
@@ -405,24 +321,194 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15051881728533072851",
+      "comment_id": "15053128759651405388",
       "parent_comment_id": "",
-      "author": "转角爱烧烤（东安店）",
-      "content": "十年追梦，感恩万总的辛苦付出[合十][合十][合十]",
-      "likes": 7,
-      "created_at": "1794324127",
+      "author": "野生海参长岛产地直供李日达",
+      "content": "[玫瑰][玫瑰][玫瑰][玫瑰][强][强][强][强]期待梦想成真🥰",
+      "likes": 6,
+      "created_at": "1794472784",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15053604480761662999",
+      "parent_comment_id": "15053128759651405388",
+      "author": "高会珍",
+      "content": "[强][强][强][爱心][爱心][爱心][合十][合十][合十][庆祝][庆祝][庆祝][庆祝][庆祝][庆祝][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 1,
+      "created_at": "1794529495",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
     },
     {
       "platform": "channels",
-      "comment_id": "15051489049020865140",
+      "comment_id": "15053044147853072427",
       "parent_comment_id": "",
-      "author": "润",
-      "content": "11月18日见[捂脸][捂脸][捂脸][捂脸][捂脸]",
-      "likes": 7,
-      "created_at": "1794277316",
+      "author": "刘金花",
+      "content": "[强][强][强][强][强][强][强][强][强][强]",
+      "likes": 5,
+      "created_at": "1794462698",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052955467762900271",
+      "parent_comment_id": "",
+      "author": "石有梅",
+      "content": "[强][强][强]",
+      "likes": 4,
+      "created_at": "1794452126",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15052219574091582590",
+      "parent_comment_id": "",
+      "author": "春暖花开，劉聪",
+      "content": "[合十][合十][合十][合十][合十][强][强][强][强][强]",
+      "likes": 4,
+      "created_at": "1794364401",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15051078861384649559",
+      "parent_comment_id": "",
+      "author": "刘永红4043",
+      "content": "十年追梦，感恩万总的辛苦付出[合十][合十][合十]",
+      "likes": 4,
+      "created_at": "1794228418",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068273505961974983",
+      "parent_comment_id": "",
+      "author": "张少英a",
+      "content": "[强][爱心][抱拳]",
+      "likes": 0,
+      "created_at": "1796278179",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068224754268248723",
+      "parent_comment_id": "",
+      "author": "彩月开心每一天",
+      "content": "[强]",
+      "likes": 0,
+      "created_at": "1796272367",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068172057118903758",
+      "parent_comment_id": "",
+      "author": "英",
+      "content": "[强][强][强][强][强][强][强][强][强][强][合十][合十][合十][合十][合十][合十][合十]",
+      "likes": 0,
+      "created_at": "1796266085",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068161089587646605",
+      "parent_comment_id": "",
+      "author": "潜龙勿用",
+      "content": "最近這些骗子又多出现了！沒人管！",
+      "likes": 0,
+      "created_at": "1796264778",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068080206051613667",
+      "parent_comment_id": "",
+      "author": "左瑞玲",
+      "content": "马到成功[爱心][爱心][爱心][爱心][爱心][爱心][强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796255136",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067994736321239420",
+      "parent_comment_id": "",
+      "author": "六耀星",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1796244947",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "已停用 TikHub 图片和表情补取"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067840743948754177",
+      "parent_comment_id": "",
+      "author": "优视2026",
+      "content": "抓",
+      "likes": 0,
+      "created_at": "1796226590",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067820069104717171",
+      "parent_comment_id": "",
+      "author": "我不是龙",
+      "content": "还没抓起来[Facepalm][Facepalm]",
+      "likes": 0,
+      "created_at": "1796224125",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067663403034942241",
+      "parent_comment_id": "",
+      "author": "合晶",
+      "content": "/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong[玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
+      "likes": 0,
+      "created_at": "1796205449",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067650119476582563",
+      "parent_comment_id": "",
+      "author": "声林",
+      "content": "又是一个发财梦。",
+      "likes": 0,
+      "created_at": "1796203865",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -435,18 +521,6 @@
       "content": "真的是穷了那么些年，往后的日子，煤矿石我也有份，真是谢谢四哥四嫂的努力",
       "likes": 0,
       "created_at": "1796181283",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067374084732816065",
-      "parent_comment_id": "",
-      "author": "马东东",
-      "content": "💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩💩",
-      "likes": 0,
-      "created_at": "1796170960",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -477,18 +551,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067051297903414916",
-      "parent_comment_id": "",
-      "author": "剑斩苍蝇",
-      "content": "牛逼大王[捂脸]",
-      "likes": 0,
-      "created_at": "1796132480",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15067023520475323952",
       "parent_comment_id": "",
       "author": "细水长流3F",
@@ -507,18 +569,6 @@
       "content": "领导们朋友们大家好！谢谢你们。[强][强][强][强][强][爱心][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1796109998",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066715361079728294",
-      "parent_comment_id": "",
-      "author": "孙绪来",
-      "content": "希望早点上市吧，都快十年了",
-      "likes": 0,
-      "created_at": "1796092434",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -597,48 +647,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15065667706401463737",
-      "parent_comment_id": "",
-      "author": "美好的结局",
-      "content": "18号过了，大家口袋里装满满了吧？",
-      "likes": 1,
-      "created_at": "1795967543",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15065630160964165074",
       "parent_comment_id": "",
       "author": "李亚琴",
       "content": "马到成功[合十][合十][合十]",
       "likes": 0,
       "created_at": "1795963068",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065584631639776436",
-      "parent_comment_id": "",
-      "author": "曰与火",
-      "content": "11月30日在那里上市[捂脸]菜市场吗",
-      "likes": 0,
-      "created_at": "1795957640",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066049148949237152",
-      "parent_comment_id": "15065584631639776436",
-      "author": "茶香酒情",
-      "content": "[破涕为笑][破涕为笑]",
-      "likes": 0,
-      "created_at": "1796013015",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -841,18 +855,6 @@
       "content": "这是那个平台[捂脸]",
       "likes": 0,
       "created_at": "1795701405",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15063380816897640786",
-      "parent_comment_id": "",
-      "author": "江...",
-      "content": "万总：已经十一年了，我们一直在期待，请不要让我们失望[捂脸][捂脸]",
-      "likes": 1,
-      "created_at": "1795694925",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1123,18 +1125,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15061282255997110463",
-      "parent_comment_id": "",
-      "author": "linda",
-      "content": "合法的股权什么时候能兑现呢？",
-      "likes": 1,
-      "created_at": "1795444757",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15061232346455088055",
       "parent_comment_id": "",
       "author": "张庙养猪厂1959",
@@ -1219,18 +1209,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15060912681984527134",
-      "parent_comment_id": "",
-      "author": "李永",
-      "content": "上市了吗[捂脸]",
-      "likes": 0,
-      "created_at": "1795400700",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15060899837801012614",
       "parent_comment_id": "",
       "author": "覃祖荣男",
@@ -1266,18 +1244,6 @@
       "content": "梦想成真",
       "likes": 0,
       "created_at": "1795398544",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060888257544783948",
-      "parent_comment_id": "",
-      "author": "绅男",
-      "content": "上市了？/::D/::D",
-      "likes": 0,
-      "created_at": "1795397789",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1332,18 +1298,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15060604558801046933",
-      "parent_comment_id": "",
-      "author": "路平6656",
-      "content": "但愿不负众望早日结果赶紧回报众生[合十][合十][合十][合十][合十][合十]",
-      "likes": 0,
-      "created_at": "1795363969",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15060583600148514864",
       "parent_comment_id": "",
       "author": "碧海蓝天",
@@ -1360,7 +1314,7 @@
       "parent_comment_id": "",
       "author": "纪力祥",
       "content": "祖国的企业家，人民企业家，华夏企业家",
-      "likes": 1,
+      "likes": 2,
       "created_at": "1795355994",
       "content_unavailable": false,
       "media_only": false,
@@ -1374,30 +1328,6 @@
       "content": "[强][强][强][玫瑰][玫瑰][玫瑰]",
       "likes": 1,
       "created_at": "1795355744",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060416861798076049",
-      "parent_comment_id": "",
-      "author": "有缘人",
-      "content": "11月18号敲没敲钟啊",
-      "likes": 2,
-      "created_at": "1795341594",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060409190448695639",
-      "parent_comment_id": "",
-      "author": "阳",
-      "content": "这是敲了钟啦？[捂脸][捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1795340679",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1422,30 +1352,6 @@
       "content": "[合十][合十][合十][强][强][强]",
       "likes": 0,
       "created_at": "1795335935",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060311130446433194",
-      "parent_comment_id": "",
-      "author": "张志强 车险 检车。",
-      "content": "永远30岁，地球还盛的下吗",
-      "likes": 1,
-      "created_at": "1795328990",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060276577567968003",
-      "parent_comment_id": "",
-      "author": "华哥",
-      "content": "10月18日见到什么了，啥都没看见？",
-      "likes": 0,
-      "created_at": "1795324871",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1536,18 +1442,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15059724820529089847",
-      "parent_comment_id": "",
-      "author": "梯子工厂老板",
-      "content": "你再说一下什么时候敲钟，我再等等",
-      "likes": 3,
-      "created_at": "1795259096",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15059719730940087300",
       "parent_comment_id": "",
       "author": "乐音扬",
@@ -1578,18 +1472,6 @@
       "content": "又开什么会了",
       "likes": 2,
       "created_at": "1795252670",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059589053053471054",
-      "parent_comment_id": "",
-      "author": "冉冉",
-      "content": "今天21号了一点消息也没有",
-      "likes": 0,
-      "created_at": "1795242911",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1668,42 +1550,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15059152844444211967",
-      "parent_comment_id": "",
-      "author": "山高人为峰",
-      "content": "上市了吗？",
-      "likes": 1,
-      "created_at": "1795190911",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059101952427628690",
-      "parent_comment_id": "",
-      "author": "木随土",
-      "content": "钟呢",
-      "likes": 0,
-      "created_at": "1795184845",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059100731359432055",
-      "parent_comment_id": "",
-      "author": "蓝月亮",
-      "content": "不知哪个18号[Worship]",
-      "likes": 0,
-      "created_at": "1795184699",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15059046516236426464",
       "parent_comment_id": "",
       "author": "青荷2382",
@@ -1716,36 +1562,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058952454521756432",
-      "parent_comment_id": "",
-      "author": "陈",
-      "content": "今天20号了，18号不是说敲钟吗",
-      "likes": 0,
-      "created_at": "1795167023",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058947859090377129",
       "parent_comment_id": "",
       "author": "年青到老不是梦",
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1795166475",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058930580602427963",
-      "parent_comment_id": "",
-      "author": "易灵师兄",
-      "content": "万董，我们也是以前的会员，交了钱的，现在不知道该找谁",
-      "likes": 0,
-      "created_at": "1795164415",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1788,36 +1610,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058676398747949290",
-      "parent_comment_id": "",
-      "author": "顾红妙",
-      "content": "11月18号有可能去美国敲钟上市吗？",
-      "likes": 0,
-      "created_at": "1795134115",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058626318513409657",
       "parent_comment_id": "",
       "author": "大吉大利",
       "content": "[强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1795128145",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058533807624948157",
-      "parent_comment_id": "",
-      "author": "高俊侠",
-      "content": "万董合发什么时候上市[合十][合十][合十][合十][合十][合十]",
-      "likes": 0,
-      "created_at": "1795117116",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1836,42 +1634,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058260493467459084",
-      "parent_comment_id": "",
-      "author": "郑菊莲",
-      "content": "今天19日上市了吗？",
-      "likes": 0,
-      "created_at": "1795084535",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058256462948801813",
-      "parent_comment_id": "",
-      "author": "飘扬LHB",
-      "content": "上市了吗？",
-      "likes": 0,
-      "created_at": "1795084054",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058253166254038672",
-      "parent_comment_id": "",
-      "author": "修行",
-      "content": "把他看住了，把他手里的钱盯住了！！！",
-      "likes": 3,
-      "created_at": "1795083661",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058166013839153716",
       "parent_comment_id": "",
       "author": "杰哥2958",
@@ -1882,20 +1644,8 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "猕猴面部特写，眼部噪点消失后张嘴露齿，无文字或评论，含义不清"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058165516777101888",
-      "parent_comment_id": "",
-      "author": "杰哥2958",
-      "content": "今天是19号了，大家有什么感想？",
-      "likes": 0,
-      "created_at": "1795073213",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     },
     {
       "platform": "channels",
@@ -1976,30 +1726,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057673508700233046",
-      "parent_comment_id": "",
-      "author": "新汇制药西汉养生口服液",
-      "content": "敲钟了吗？？",
-      "likes": 0,
-      "created_at": "1795014561",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057615211469998439",
-      "parent_comment_id": "",
-      "author": "智慧天下",
-      "content": "今天敲钟了没有？",
-      "likes": 4,
-      "created_at": "1795007611",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057594880144513206",
       "parent_comment_id": "",
       "author": "柴亚莲*",
@@ -2024,60 +1750,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15057546992968669927",
-      "parent_comment_id": "",
-      "author": "蒙根",
-      "content": "大爱？爱你的钱[捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1794999479",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057527528289410692",
-      "parent_comment_id": "",
-      "author": "曾经沧海",
-      "content": "敲钟了吗？是真的吗",
-      "likes": 0,
-      "created_at": "1794997159",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15058157946483706926",
-      "parent_comment_id": "15057527528289410692",
-      "author": "江山如此多娇",
-      "content": "没看到敲钟",
-      "likes": 0,
-      "created_at": "1795072310",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15057523409868757263",
       "parent_comment_id": "",
       "author": "宁静.悠然",
       "content": "[呲牙][偷笑]",
       "likes": 0,
       "created_at": "1794996668",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057511333900262211",
-      "parent_comment_id": "",
-      "author": "卢成伟",
-      "content": "今天合发上市了吗",
-      "likes": 0,
-      "created_at": "1794995228",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2102,18 +1780,6 @@
       "content": "期待[合十]",
       "likes": 0,
       "created_at": "1794992677",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057454854001199158",
-      "parent_comment_id": "",
-      "author": "方法+心态.",
-      "content": "敲钟了吗",
-      "likes": 0,
-      "created_at": "1794988495",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2162,18 +1828,6 @@
       "content": "[强][强][强][爱心][爱心][爱心][合十][合十][合十][合十][合十]",
       "likes": 0,
       "created_at": "1794966209",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057262703816546557",
-      "parent_comment_id": "",
-      "author": "紫荆花啤酒",
-      "content": "今天敲钟了吗",
-      "likes": 2,
-      "created_at": "1794965589",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2394,21 +2048,9 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15055813451586083121",
-      "parent_comment_id": "",
-      "author": "随遇而安",
-      "content": "好像分到了100万似的[捂脸]",
-      "likes": 0,
-      "created_at": "1794792825",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15055721901142903946",
       "parent_comment_id": "",
-      "author": "[emoji]琳琳[钱]深圳",
+      "author": "琳琳深圳",
       "content": "[动画表情]",
       "likes": 0,
       "created_at": "1794781911",
@@ -2416,13 +2058,13 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
       "comment_id": "15055721822239591599",
       "parent_comment_id": "",
-      "author": "[emoji]琳琳[钱]深圳",
+      "author": "琳琳深圳",
       "content": "[动画表情]",
       "likes": 0,
       "created_at": "1794781902",
@@ -2497,18 +2139,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15055332656656226363",
-      "parent_comment_id": "",
-      "author": "愚公移山",
-      "content": "这个能搞几年哈",
-      "likes": 0,
-      "created_at": "1794735509",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15055329048350558773",
       "parent_comment_id": "",
       "author": "温馨时光小神仙",
@@ -2539,18 +2169,6 @@
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1794728189",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15055144100895333879",
-      "parent_comment_id": "",
-      "author": "华哥",
-      "content": "看着总感觉有哪里不对劲[呲牙]",
-      "likes": 0,
-      "created_at": "1794713032",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -2736,18 +2354,6 @@
       "content": "十年梦想！梦想成真，一切顺利，心想事成！[强][强][强][强][强][强]感恩万总",
       "likes": 0,
       "created_at": "1794578035",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053986450382855474",
-      "parent_comment_id": "",
-      "author": "易易5421",
-      "content": "上市，市值？",
-      "likes": 0,
-      "created_at": "1794575029",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3006,36 +2612,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15053789165551688996",
-      "parent_comment_id": "",
-      "author": "阿珍6284",
-      "content": "我追梦8年不知道感谢哪个？一个平台没信息。",
-      "likes": 0,
-      "created_at": "1794551511",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15053779970971016762",
       "parent_comment_id": "",
       "author": "[emoji] 万紫千红[emoji]",
       "content": "[合十][合十][合十][合十][合十]时来运转，感恩感谢",
       "likes": 0,
       "created_at": "1794550415",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053765830774627073",
-      "parent_comment_id": "",
-      "author": "梅姐8100",
-      "content": "这是什么平台，我做了好多项目没有成功，年年亏钱，这日子没法过了[流泪]",
-      "likes": 0,
-      "created_at": "1794548729",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3160,7 +2742,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -3174,7 +2756,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -3220,18 +2802,6 @@
       "content": "[强][强][强][合十][合十][合十]",
       "likes": 0,
       "created_at": "1794530357",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053578870123335039",
-      "parent_comment_id": "",
-      "author": "行走天下",
-      "content": "11月18日快到了，什么时候去美国敲钟？",
-      "likes": 10,
-      "created_at": "1794526442",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3320,7 +2890,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -3544,7 +3114,7 @@
       "parent_comment_id": "",
       "author": "2025越来越发财",
       "content": "十年梦想！梦想成真，一切顺利，心想事成！[强][强][强][强][强][强]",
-      "likes": 1,
+      "likes": 2,
       "created_at": "1794488083",
       "content_unavailable": false,
       "media_only": false,
@@ -3616,7 +3186,7 @@
       "parent_comment_id": "",
       "author": "永不放弃",
       "content": "感恩万董，给自己鼓掌👏🏻熬过来了这么多年[强][强]",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1794485907",
       "content_unavailable": false,
       "media_only": false,
@@ -3852,30 +3422,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15053128759651405388",
-      "parent_comment_id": "",
-      "author": "野生海参长岛产地直供李日达",
-      "content": "[玫瑰][玫瑰][玫瑰][玫瑰][强][强][强][强]期待梦想成真🥰",
-      "likes": 6,
-      "created_at": "1794472784",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053604480761662999",
-      "parent_comment_id": "15053128759651405388",
-      "author": "高会珍",
-      "content": "[强][强][强][爱心][爱心][爱心][合十][合十][合十][庆祝][庆祝][庆祝][庆祝][庆祝][庆祝][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
-      "likes": 1,
-      "created_at": "1794529495",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15053120173447977567",
       "parent_comment_id": "",
       "author": "于兴波4361",
@@ -3983,18 +3529,6 @@
       "content": "[强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1794464844",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053044147853072427",
-      "parent_comment_id": "",
-      "author": "刘金花",
-      "content": "[强][强][强][强][强][强][强][强][强][强]",
-      "likes": 5,
-      "created_at": "1794462698",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -4149,7 +3683,7 @@
       "parent_comment_id": "",
       "author": "桂花年糕",
       "content": "静待11/18号敲钟上市公司成功，感谢万董，",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1794453544",
       "content_unavailable": false,
       "media_only": false,
@@ -4210,18 +3744,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15052955467762900271",
-      "parent_comment_id": "",
-      "author": "石有梅",
-      "content": "[强][强][强]",
-      "likes": 3,
-      "created_at": "1794452126",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15052943468574607561",
       "parent_comment_id": "",
       "author": "刘科玉1...",
@@ -4248,7 +3770,7 @@
       "platform": "channels",
       "comment_id": "15052934780895169809",
       "parent_comment_id": "",
-      "author": "丽萍[emoji]",
+      "author": "丽萍🌺",
       "content": "感恩董事长支持点赞[合十][合十][合十][爱心][爱心]",
       "likes": 1,
       "created_at": "1794449660",
@@ -4537,20 +4059,8 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "俯视雏鸟扑腾，上方成年鸟脚，无文字评论，视频文案为励志口号，画面与文案无明确讽刺或祝福关联"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15052219574091582590",
-      "parent_comment_id": "",
-      "author": "春暖花开，劉聪",
-      "content": "[合十][合十][合十][合十][合十][强][强][强][强][强]",
-      "likes": 4,
-      "created_at": "1794364401",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     },
     {
       "platform": "channels",
@@ -4750,7 +4260,7 @@
       "parent_comment_id": "",
       "author": "好人一生平安",
       "content": "[合十][合十][合十][强][强][强]",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1794237154",
       "content_unavailable": false,
       "media_only": false,
@@ -4764,18 +4274,6 @@
       "content": "[强][强][强][强]",
       "likes": 0,
       "created_at": "1794235087",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051078861384649559",
-      "parent_comment_id": "",
-      "author": "刘永红4043",
-      "content": "十年追梦，感恩万总的辛苦付出[合十][合十][合十]",
-      "likes": 4,
-      "created_at": "1794228418",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -4864,43 +4362,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "原图和可用预览均无法读取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067574624584994095",
-      "parent_comment_id": "",
-      "author": "喜，雨过天晴",
-      "content": "什么鬼，传销[捂脸]只有丧钟！",
-      "likes": 0,
-      "created_at": "1796194866",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067047586325470367",
-      "parent_comment_id": "",
-      "author": "一生无求",
-      "content": "韭菜盒子",
-      "likes": 0,
-      "created_at": "1796132038",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15065999910096408088",
-      "parent_comment_id": "",
-      "author": "龙吐珠",
-      "content": "万总，说话算数吗？会不会骗人？S说话不算数的领导。没有安全感。",
-      "likes": 0,
-      "created_at": "1796007145",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -4910,18 +4372,6 @@
       "content": "静待花开，美好如期而至，马到成功[强][强][强]",
       "likes": 0,
       "created_at": "1795422884",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059497727182375970",
-      "parent_comment_id": "",
-      "author": "衢州人在做洗碗机租赁",
-      "content": "这到底是什么样的一群人啊？天天活在虚幻里",
-      "likes": 1,
-      "created_at": "1795232025",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -4999,243 +4449,87 @@
       "replies": 0
     }
   ],
-  "primary_count": 383,
-  "reply_count": 27,
+  "primary_count": 343,
+  "reply_count": 21,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情感为主，大量使用点赞、爱心、合十等表情表达对万总/万董的感恩、支持与期待上市成功；负面评论集中在质疑敲钟上市承诺、催促股权本息兑现、抱怨项目亏损及嘲讽拖延、传销等；中性评论主要为普通提问或含义不明的陈述。",
+    "overall": "本批评论整体以正面情绪为主，大量表达感恩、祝福、支持与期待，常使用点赞、爱心、合十等表情鼓励万董及项目；负面评论虽少但集中指向承诺未兑现、催促资金返还、质疑上市及指责骗子等；中性评论多为提问或陈述。",
     "negatives": [
       {
-        "number": 7,
-        "reason": "质疑敲钟未兑现"
+        "number": 36,
+        "reason": "指责骗子多，无人管，含贬损和质疑"
       },
       {
-        "number": 13,
-        "reason": "嘲讽质疑"
-      },
-      {
-        "number": 18,
-        "reason": "嘲讽拖延"
-      },
-      {
-        "number": 20,
-        "reason": "质疑股权本息兑现"
-      },
-      {
-        "number": 25,
-        "reason": "质疑敲钟"
-      },
-      {
-        "number": 26,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 28,
-        "reason": "嘲讽未敲钟"
-      },
-      {
-        "number": 35,
-        "reason": "嘲讽日期"
-      },
-      {
-        "number": 37,
-        "reason": "恶意刷屏贬损"
+        "number": 39,
+        "reason": "催促抓人，含负面情绪"
       },
       {
         "number": 40,
-        "reason": "嘲讽贬损"
+        "reason": "质疑还没抓起来，含嘲讽和催促"
       },
       {
-        "number": 43,
-        "reason": "催促失望"
+        "number": 42,
+        "reason": "嘲讽是发财梦，含贬损"
       },
       {
-        "number": 50,
-        "reason": "嘲讽兑现"
+        "number": 120,
+        "reason": "催促敲钟，结合语境含质疑和催促"
       },
       {
-        "number": 52,
-        "reason": "嘲讽上市地点"
+        "number": 122,
+        "reason": "暗示承诺日期已过，表达催促和失望"
       },
       {
-        "number": 53,
-        "reason": "嘲讽附和"
+        "number": 123,
+        "reason": "强调日期已到，暗示承诺未兑现，表达催促"
       },
       {
-        "number": 70,
-        "reason": "催促失望"
+        "number": 128,
+        "reason": "强调日期已过，暗示承诺未兑现，表达催促"
       },
       {
-        "number": 93,
-        "reason": "质疑股权兑现"
-      },
-      {
-        "number": 101,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 105,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 110,
-        "reason": "催促回报"
-      },
-      {
-        "number": 114,
-        "reason": "质疑敲钟"
-      },
-      {
-        "number": 115,
-        "reason": "嘲讽敲钟"
-      },
-      {
-        "number": 118,
-        "reason": "嘲讽"
-      },
-      {
-        "number": 119,
-        "reason": "质疑未兑现"
-      },
-      {
-        "number": 127,
-        "reason": "对敲钟承诺的质疑和催促"
-      },
-      {
-        "number": 131,
-        "reason": "对无消息的失望和催促"
-      },
-      {
-        "number": 138,
-        "reason": "对上市进展的质疑"
-      },
-      {
-        "number": 139,
-        "reason": "对敲钟承诺的质疑和催促"
-      },
-      {
-        "number": 140,
-        "reason": "对18号敲钟的嘲讽和质疑"
-      },
-      {
-        "number": 142,
-        "reason": "对18号敲钟承诺未兑现的质疑"
-      },
-      {
-        "number": 144,
-        "reason": "表达找不到人、对公司的失望和质疑"
+        "number": 134,
+        "reason": "仅提日期，结合语境暗示催促承诺兑现"
       },
       {
         "number": 148,
-        "reason": "对上市可能性的质疑"
-      },
-      {
-        "number": 150,
-        "reason": "催促上市，隐含质疑"
+        "reason": "询问投资回报，暗示对资金收获的质疑和催促"
       },
       {
         "number": 152,
-        "reason": "对上市进展的质疑"
+        "reason": "“看明天啥结果”暗示对承诺结果的质疑和观望"
       },
       {
-        "number": 153,
-        "reason": "对上市进展的质疑"
+        "number": 155,
+        "reason": "“明天就18号了看看吧”暗示对承诺日期的观望和质疑"
       },
       {
-        "number": 154,
-        "reason": "警惕性言论，隐含不信任"
+        "number": 159,
+        "reason": "强调日期已到，结合父评论点赞，暗示催促承诺兑现"
       },
       {
-        "number": 156,
-        "reason": "暗示日期已过，嘲讽质疑"
+        "number": 189,
+        "reason": "“11月17日马上到了”暗示对承诺日期的观望和催促"
       },
       {
-        "number": 163,
-        "reason": "用户指定的负面评论"
+        "number": 281,
+        "reason": "质疑上市承诺兑现的真实性"
       },
       {
-        "number": 164,
-        "reason": "对敲钟承诺的质疑"
-      },
-      {
-        "number": 167,
-        "reason": "嘲讽“大爱”实为爱钱"
-      },
-      {
-        "number": 168,
-        "reason": "对敲钟真实性的质疑"
-      },
-      {
-        "number": 169,
-        "reason": "指出没看到敲钟，质疑"
-      },
-      {
-        "number": 171,
-        "reason": "对上市进展的质疑"
-      },
-      {
-        "number": 174,
-        "reason": "用户指定的负面评论"
-      },
-      {
-        "number": 179,
-        "reason": "对敲钟承诺的质疑"
-      },
-      {
-        "number": 197,
-        "reason": "嘲讽好像分到了100万似的"
-      },
-      {
-        "number": 205,
-        "reason": "质疑能搞几年，隐含不信任"
-      },
-      {
-        "number": 209,
-        "reason": "感觉不对劲，表达质疑"
-      },
-      {
-        "number": 225,
-        "reason": "质疑上市和市值"
-      },
-      {
-        "number": 247,
-        "reason": "表达追梦多年无信息，隐含失望"
-      },
-      {
-        "number": 249,
-        "reason": "抱怨项目不成功、年年亏钱，表达失望"
-      },
-      {
-        "number": 265,
-        "reason": "质疑敲钟时间，催促"
-      },
-      {
-        "number": 400,
-        "reason": "称传销、丧钟，贬损嘲讽"
-      },
-      {
-        "number": 401,
-        "reason": "韭菜盒子，嘲讽贬损"
-      },
-      {
-        "number": 402,
-        "reason": "质疑领导说话不算数、骗人、没安全感"
-      },
-      {
-        "number": 404,
-        "reason": "嘲讽这群人活在虚幻里"
+        "number": 317,
+        "reason": "催促投资的钱早点回来，表达对资金进展的质疑和催促"
       }
     ],
-    "positive_count": 299,
-    "neutral_count": 50,
-    "analyzed_count": 404,
+    "positive_count": 303,
+    "neutral_count": 40,
+    "analyzed_count": 359,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 6
+    "unavailable_count": 5
   },
   "video": {
     "description": "风浪面前 同心同行,我们信万董事长,时间会证明一切,静待美好如期而至。#万全通 #新健康运动 #健康运动 ",
