@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15050939675710130699",
-  "started_at": 1796201257,
-  "completed_at": 1796201278,
+  "started_at": 1796289977,
+  "completed_at": 1796289996,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,54 +15,6 @@
       "content": "一桌没一个让他看得起的",
       "likes": 26,
       "created_at": "1794240503",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051259448818273849",
-      "parent_comment_id": "",
-      "author": "胥光天",
-      "content": "健身的其实没有一个是长寿的[捂脸]",
-      "likes": 25,
-      "created_at": "1794249945",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 3
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051457788973025827",
-      "parent_comment_id": "15051259448818273849",
-      "author": "万董健身日记",
-      "content": "还是得控制饮食 没有三高是最好的/:strong",
-      "likes": 0,
-      "created_at": "1794273589",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051553058660617784",
-      "parent_comment_id": "15051259448818273849",
-      "author": "胥光天",
-      "content": "我爷爷从不健身，一天天吃肥肉，今年已经97了[捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1794284946",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15051451994695404005",
-      "parent_comment_id": "15051259448818273849",
-      "author": "秃成一个奔儿头",
-      "content": "呵呵",
-      "likes": 0,
-      "created_at": "1794272898",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -139,7 +91,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "男子抬手遮眼露齿，无文字评论，结合健康饮食文案，含义不清"
     },
     {
@@ -455,27 +407,71 @@
       "replies": 0
     }
   ],
-  "primary_count": 30,
-  "reply_count": 7,
+  "primary_count": 29,
+  "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪偏中性，包含部分正面支持与鼓励，负面评论较少，主要为对健身的贬损。",
+    "overall": "本批评论共33条，其中正面7条、中性14条、负面12条。正面评论主要表达对董事长自律的赞美和支持；负面评论多嘲讽有钱人怕死、活得小心翼翼或质疑视频真实性；中性评论多为普通提问或含义不明。",
     "negatives": [
       {
-        "number": 2,
-        "reason": "贬损健身，含嘲讽意味"
+        "number": 1,
+        "reason": "贬损同桌人，暗示董事长看不起他们"
+      },
+      {
+        "number": 4,
+        "reason": "否定锻炼和控制饮食的作用，质疑健康理念"
+      },
+      {
+        "number": 8,
+        "reason": "嘲讽董事长怕被下毒，含贬损意味"
+      },
+      {
+        "number": 10,
+        "reason": "嘲讽有钱人怕死，含贬损意味"
+      },
+      {
+        "number": 11,
+        "reason": "质疑视频真实性，暗示作秀"
+      },
+      {
+        "number": 15,
+        "reason": "嘲讽有钱人怕死，含贬损意味"
+      },
+      {
+        "number": 17,
+        "reason": "暗示视频中董事长不低调，含贬损意味"
+      },
+      {
+        "number": 18,
+        "reason": "嘲讽视频内容夸大，表示不屑"
+      },
+      {
+        "number": 21,
+        "reason": "嘲讽有钱人怕死，含贬损意味"
+      },
+      {
+        "number": 27,
+        "reason": "嘲讽有钱人活得小心翼翼，含贬损意味"
+      },
+      {
+        "number": 28,
+        "reason": "质疑行为必要性，含贬损意味"
+      },
+      {
+        "number": 32,
+        "reason": "嘲讽做人辛苦，含贬损意味"
       }
     ],
-    "positive_count": 9,
-    "neutral_count": 26,
-    "analyzed_count": 36,
+    "positive_count": 7,
+    "neutral_count": 14,
+    "analyzed_count": 33,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "身价上亿的董事长，出差饭局应酬不碰酒杯，只吃自带的减脂餐！！！#万全通 #新健康运动 #健康运动",
