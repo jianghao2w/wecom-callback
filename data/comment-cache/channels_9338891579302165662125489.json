@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9338891579302165662125489",
-  "started_at": 1796194877,
-  "completed_at": 1796194879,
+  "started_at": 1796276131,
+  "completed_at": 1796276148,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -222,36 +222,24 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15014810985716714977",
-      "parent_comment_id": "",
-      "author": "越兴",
-      "content": "吹",
-      "likes": 4,
-      "created_at": "1789904950",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 19,
+  "primary_count": 18,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞表情和正面鼓励、感谢为主，共16条正面评论；另有2条中性评论，包括一条普通提问和一条含义不明的陈述；仅1条简短嘲讽性负面评论。",
+    "overall": "本批评论整体氛围积极，以点赞表情和正面鼓励为主，共16条正面评论；另有1条中性普通提问和1条对外貌的贬损性负面评论。",
     "negatives": [
       {
-        "number": 19,
-        "reason": "“吹”含嘲讽贬损意味，质疑对方夸大"
+        "number": 18,
+        "reason": "评论外貌显老，含贬损意味"
       }
     ],
     "positive_count": 16,
-    "neutral_count": 2,
-    "analyzed_count": 19,
+    "neutral_count": 1,
+    "analyzed_count": 18,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
