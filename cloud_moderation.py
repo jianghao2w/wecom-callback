@@ -224,6 +224,7 @@ class CloudModeration:
         self.active = self.store.cloud_enabled(account_key)
         self.armed = self.store.cloud_enrollment_armed(account_key)
         self.reads = Queue()
+        self.restore_login_notice()
 
     def read(self, operation, timeout=90):
         """Run a read on the thread that owns the authorized browser session."""
@@ -251,10 +252,25 @@ class CloudModeration:
             if isinstance(exc, LoginRequired):
                 self.notify_login_required()
 
-    def issue_login(self):
+    def restore_login_notice(self):
+        with self.lock:
+            saved = self.store.cloud_login_notice(self.account_key)
+            if saved:
+                digest, expires_at, next_notice_at = saved
+                self.challenge = (digest, expires_at) if digest else None
+                self.next_login_notice = next_notice_at
+
+    def issue_login(self, *, automatic=False):
         token = secrets.token_urlsafe(32)
         with self.lock:
-            self.challenge = (hashlib.sha256(token.encode()).digest(), time.monotonic() + LOGIN_TTL)
+            now = time.time()
+            if automatic and (now < self.next_login_notice or (self.challenge and self.status != 'ready'
+                                                               and now < self.challenge[1])):
+                return None
+            challenge = (hashlib.sha256(token.encode()).digest(), now + LOGIN_TTL)
+            next_notice = challenge[1] + LOGIN_NOTICE_INTERVAL if automatic else self.next_login_notice
+            self.store.save_cloud_login_notice(self.account_key, challenge, next_notice)
+            self.challenge, self.next_login_notice = challenge, next_notice
             self.png = None
             self.status = 'opening'
             self.reset = True
@@ -262,12 +278,10 @@ class CloudModeration:
         return self.origin + '/cloud-login#' + token
 
     def notify_login_required(self):
-        now = time.monotonic()
-        with self.lock:
-            if now < self.next_login_notice or (self.challenge and self.status != 'ready'
-                                               and now < self.challenge[1]):
-                return
-        link = self.issue_login()
+        link = self.issue_login(automatic=True)
+        if not link:
+            return
+        announced_digest = hashlib.sha256(link.rsplit('#', 1)[1].encode()).digest()
         try:
             self.notice(f'【视频号监控｜扫码授权】「{self.account}」的云端登录已过期。\n'
                         '授权用于同步视频号新作品、采集评论和回复，并按现有规则处理负面评论。'
@@ -277,12 +291,12 @@ class CloudModeration:
                         '入口过期后若仍需授权，系统会等 30 分钟再发送新入口。')
         except Exception as error:
             with self.lock:
-                self.challenge = None
-                self.next_login_notice = now + 60
+                if self.challenge and self.challenge[0] == announced_digest:
+                    next_notice = time.time() + 60
+                    self.store.save_cloud_login_notice(self.account_key, None, next_notice)
+                    self.challenge, self.next_login_notice = None, next_notice
             print(f'云端登录提醒发送失败: {type(error).__name__}', flush=True)
         else:
-            with self.lock:
-                self.next_login_notice = self.challenge[1] + LOGIN_NOTICE_INTERVAL
             print('已发送视频号云端登录提醒', flush=True)
 
     def arm_enrollment(self):
@@ -305,7 +319,7 @@ class CloudModeration:
     def qr_response(self, token):
         with self.lock:
             challenge = self.challenge
-            if not challenge or time.monotonic() >= challenge[1] or not hmac.compare_digest(
+            if not challenge or time.time() >= challenge[1] or not hmac.compare_digest(
                 hashlib.sha256(token.encode()).digest(), challenge[0]
             ):
                 return None
@@ -319,6 +333,9 @@ class CloudModeration:
         with self.lock:
             if self.reset:
                 return
+            if status == 'ready' and (self.challenge or self.next_login_notice):
+                self.store.save_cloud_login_notice(self.account_key, None, 0)
+                self.next_login_notice = 0
             self.status, self.png = status, png
 
     def process(self, browser, batch_id):
@@ -402,6 +419,7 @@ class CloudModeration:
         self.profile.mkdir(mode=0o700, parents=True, exist_ok=True)
         with self.profile.with_suffix('.lock').open('a') as guard:
             fcntl.flock(guard, fcntl.LOCK_EX)
+            self.restore_login_notice()
             if self.store.recover_cloud(self.account_key):
                 try:
                     self.notice('云端执行曾中断，结果不明的批次已停止，请核对视频号后台。')
@@ -426,9 +444,9 @@ class CloudModeration:
                         print(f'删除结果通知发送失败: {type(error).__name__}', flush=True)
                 with self.lock:
                     challenge, status = self.challenge, self.status
-                    retry_notice = time.monotonic() >= self.next_login_notice
+                    retry_notice = time.time() >= self.next_login_notice
                     reset, self.reset = self.reset, False
-                pending_login = challenge and status != 'ready' and time.monotonic() < challenge[1]
+                pending_login = challenge and status != 'ready' and time.time() < challenge[1]
                 batches = self.store.confirmed_batches(self.account_key if self.capacity is not None else None) if self.active else []
                 waiting = self.active and self.store.cloud_waiting(self.account_key)
                 deletion_work = (batches or waiting) and (status == 'ready' or retry_notice)
@@ -490,8 +508,6 @@ class CloudModeration:
                         verified = browser.generation
                         self.publish_status('ready')
                         self.store.requeue_cloud_owner(self.anchor_id, self.account_key)
-                        with self.lock:
-                            self.next_login_notice = 0
                         if self.active:
                             self.store.resume_cloud(self.account_key)
                     if browser.auth is None and pending_login:

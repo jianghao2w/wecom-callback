@@ -36,6 +36,9 @@ class ApprovalStore:
             connection.execute('''CREATE TABLE IF NOT EXISTS cloud_accounts (
                 account_key TEXT PRIMARY KEY, name TEXT NOT NULL, anchor_id TEXT NOT NULL UNIQUE,
                 enabled INTEGER NOT NULL DEFAULT 0, armed INTEGER NOT NULL DEFAULT 0)''')
+            connection.execute('''CREATE TABLE IF NOT EXISTS cloud_login_notices (
+                account_key TEXT PRIMARY KEY, token_digest BLOB, expires_at REAL NOT NULL,
+                next_notice_at REAL NOT NULL)''')
             connection.execute('''CREATE TABLE IF NOT EXISTS cloud_video_bindings (
                 video_id TEXT PRIMARY KEY, account_key TEXT NOT NULL)''')
             connection.execute('''CREATE TABLE IF NOT EXISTS automatic_deletions (
@@ -54,6 +57,17 @@ class ApprovalStore:
                 yield connection
         finally:
             connection.close()
+
+    def cloud_login_notice(self, account_key):
+        with self._connect() as db:
+            return db.execute('SELECT token_digest, expires_at, next_notice_at FROM cloud_login_notices WHERE account_key=?',
+                              (account_key,)).fetchone()
+
+    def save_cloud_login_notice(self, account_key, challenge, next_notice_at):
+        digest, expires_at = challenge or (None, 0)
+        with self._connect() as db:
+            db.execute('INSERT OR REPLACE INTO cloud_login_notices VALUES (?,?,?,?)',
+                       (account_key, digest, expires_at, next_notice_at))
 
     def create(self, chat_id, comments, *, announcing=False):
         if not isinstance(chat_id, str) or not chat_id.strip():
