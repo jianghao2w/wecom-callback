@@ -2,11 +2,23 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15036384775673022969",
-  "started_at": 1796197596,
-  "completed_at": 1796197615,
+  "started_at": 1796290277,
+  "completed_at": 1796290295,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15068220080214841351",
+      "parent_comment_id": "",
+      "author": "小福子",
+      "content": "感恩万董好不容易[合十][合十][合十][合十][合十][合十]",
+      "likes": 0,
+      "created_at": "1796271810",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
     {
       "platform": "channels",
       "comment_id": "15057546265087249606",
@@ -15,18 +27,6 @@
       "content": "祝万董父母福如东海长流水寿比南山不老松，祝万董夫妻身体健康恩爱一生，孩子们茁壮成长",
       "likes": 0,
       "created_at": "1794999392",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15057290593487948547",
-      "parent_comment_id": "",
-      "author": "记忆枕&乳胶枕-曹宇",
-      "content": "这走路感觉好无力",
-      "likes": 1,
-      "created_at": "1794968914",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -254,14 +254,9 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以正面祝福、点赞和支持为主，夹杂少量负面评价和中性陈述。共20条评论，其中正面17条、中性2条、负面1条。",
-    "negatives": [
-      {
-        "number": 2,
-        "reason": "评价走路无力，含贬损意味"
-      }
-    ],
-    "positive_count": 17,
+    "overall": "本批评论绝大多数为正面赞美、祝福和支持，仅两条中性评论，无负面内容。",
+    "negatives": [],
+    "positive_count": 18,
     "neutral_count": 2,
     "analyzed_count": 20,
     "classification_valid": true,
