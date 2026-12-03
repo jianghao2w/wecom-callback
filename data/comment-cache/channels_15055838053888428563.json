@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15055838053888428563",
-  "started_at": 1796200837,
-  "completed_at": 1796200841,
+  "started_at": 1796289499,
+  "completed_at": 1796289516,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -850,10 +850,47 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪高度正面，以点赞、感恩、期待上市敲钟及赞美万总为主；另有少量普通提问或含义不明的陈述，未见明显负面评论。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，多数表达对万总的感谢、赞美和鼓励；部分评论以敲钟、18号等催促兑现上市承诺，含质疑和催促，判为负面；少数为普通提问或含义不明，判为中性。分类计数：正面56条，中性3条，负面9条。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "以“18号敲钟吗”质疑上市承诺，结合语境为催促和质疑"
+      },
+      {
+        "number": 7,
+        "reason": "以“还有两天18号了”催促兑现敲钟承诺"
+      },
+      {
+        "number": 8,
+        "reason": "以“18号等的领钱”催促分红/兑现，含质疑和催促"
+      },
+      {
+        "number": 14,
+        "reason": "以“要记得18号敲钟哦”催促兑现承诺，含质疑"
+      },
+      {
+        "number": 16,
+        "reason": "以“我等18号敲钟，等等”表达等待和催促，含质疑"
+      },
+      {
+        "number": 27,
+        "reason": "追问“哪一年说了没”，质疑上市时间承诺"
+      },
+      {
+        "number": 28,
+        "reason": "“熬吧”含无奈和消极等待，结合语境对进展失望"
+      },
+      {
+        "number": 30,
+        "reason": "“今天18号敲钟”以陈述形式催促兑现，含质疑"
+      },
+      {
+        "number": 43,
+        "reason": "“明天敲钟上市”以陈述形式催促兑现，含质疑"
+      }
+    ],
     "positive_count": 56,
-    "neutral_count": 12,
+    "neutral_count": 3,
     "analyzed_count": 68,
     "classification_valid": true,
     "themes": [],
