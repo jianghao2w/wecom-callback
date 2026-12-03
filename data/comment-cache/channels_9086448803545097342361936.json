@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9086448803545097342361936",
-  "started_at": 1796195615,
-  "completed_at": 1796195624,
+  "started_at": 1796277481,
+  "completed_at": 1796277504,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -17,19 +17,7 @@
       "created_at": "1787396655",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 3
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14999515799762963447",
-      "parent_comment_id": "14993769885749938704",
-      "author": "彩姐",
-      "content": "说是过年底能兑现不知道是不真的",
-      "likes": 0,
-      "created_at": "1788081622",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "replies": 2
     },
     {
       "platform": "channels",
@@ -91,7 +79,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -161,18 +149,6 @@
       "content": "相信万总一定会让加入全球家的会员能获取效益[强][强][强]",
       "likes": 4,
       "created_at": "1787456834",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15005717837427448631",
-      "parent_comment_id": "14994274703685130812",
-      "author": "郭幽燕",
-      "content": "明天都在期待，期待很多年了",
-      "likes": 1,
-      "created_at": "1788820962",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -333,7 +309,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -451,18 +427,6 @@
       "content": "公司上市了[强][强][强]",
       "likes": 0,
       "created_at": "1790549445",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15019954866682403184",
-      "parent_comment_id": "",
-      "author": "暖夕",
-      "content": "有成绩有红利有真实结果了才算成功，愿我们能赢，期待",
-      "likes": 0,
-      "created_at": "1790518148",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -839,7 +803,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -1093,7 +1057,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -1107,7 +1071,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -1121,7 +1085,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -1436,54 +1400,30 @@
       "replies": 0
     }
   ],
-  "primary_count": 109,
-  "reply_count": 9,
+  "primary_count": 108,
+  "reply_count": 7,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以正面为主，大量赞美、感恩和支持万董的内容；少数负面评论涉及对兑现承诺、上市进展的质疑和等待的失望，以及个别嘲讽；中性评论多为普通提问或含义不明。",
+    "overall": "本批评论整体以正面为主，包含大量赞美、感恩和支持万董的内容；同时有部分中性提问和陈述；少数负面评论涉及对上市进展的质疑、对分红承诺的失望以及对他人的嘲讽。",
     "negatives": [
       {
-        "number": 2,
-        "reason": "对年底兑现承诺表示怀疑"
-      },
-      {
-        "number": 14,
-        "reason": "表达长期等待的失望和质疑"
-      },
-      {
-        "number": 38,
-        "reason": "对成功持条件性质疑，隐含催促和失望"
-      },
-      {
-        "number": 50,
-        "reason": "嘲讽质疑深蹲一千个的说法"
-      },
-      {
-        "number": 53,
-        "reason": "表达厌烦和嘲讽"
+        "number": 82,
+        "reason": "质疑分红承诺，表达多年等待的失望"
       },
       {
         "number": 85,
-        "reason": "对长期等待表示质疑和失望"
+        "reason": "希望长寿等投资上市，隐含对上市进展的质疑和催促"
       },
       {
-        "number": 88,
-        "reason": "隐含对上市进展的失望和催促"
-      },
-      {
-        "number": 94,
-        "reason": "嘲讽调侃"
-      },
-      {
-        "number": 118,
-        "reason": "纠正并嘲讽对方乱说"
+        "number": 115,
+        "reason": "质疑对方乱说，指出马云阿里巴巴7年上市，带有嘲讽和贬损"
       }
     ],
-    "positive_count": 94,
-    "neutral_count": 9,
-    "analyzed_count": 112,
+    "positive_count": 90,
+    "neutral_count": 16,
+    "analyzed_count": 109,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
