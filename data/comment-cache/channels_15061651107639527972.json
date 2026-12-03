@@ -1,12 +1,36 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15061651107639527972",
-  "started_at": 1796285238,
-  "completed_at": 1796200556,
+  "started_at": 1796289259,
+  "completed_at": 1796289278,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15068011527084120963",
+      "parent_comment_id": "",
+      "author": "恒达",
+      "content": "28号万",
+      "likes": 0,
+      "created_at": "1796246949",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067622627293596039",
+      "parent_comment_id": "",
+      "author": "夕阳红",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1796200588",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
     {
       "platform": "channels",
       "comment_id": "15066982858922920060",
@@ -84,7 +108,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "男子表情从平静扭曲为紧闭双眼皱鼻露齿，画面无文字，评论为空，无法判断态度"
     },
     {
@@ -139,7 +163,7 @@
       "platform": "channels",
       "comment_id": "15064009842535893315",
       "parent_comment_id": "",
-      "author": "志超[emoji]福纳[emoji][emoji][轿车][emoji]",
+      "author": "🇨🇳福纳🚙💰🚗💰",
       "content": "[动画表情]",
       "likes": 1,
       "created_at": "1795769911",
@@ -457,7 +481,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "动态图展示婴儿被手指挤压脸部变形，配文“你这家伙 太坏了”，结合文案语境为调侃式互动，无明确讽刺或贬损含义。"
     },
     {
@@ -473,27 +497,26 @@
       "replies": 0
     }
   ],
-  "primary_count": 37,
+  "primary_count": 39,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体氛围积极，以点赞、加油、祝福等正面鼓励为主，共32条正面评论；另有3条中性评论，仅含一条普通提问；无负面评论。",
+    "overall": "本批评论以正面支持为主，包含大量点赞、鼓励和祝福表情，另有少数中性提问或含义不明的内容，无负面评论。分类计数为正面33条、中性6条、负面0条。",
     "negatives": [],
-    "positive_count": 32,
-    "neutral_count": 3,
-    "analyzed_count": 35,
+    "positive_count": 33,
+    "neutral_count": 6,
+    "analyzed_count": 39,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 2
+    "unavailable_count": 0
   },
   "video": {
     "description": "大道之行 贵在坚持，心有方向 不惧外界杂音，根基扎得越深，后面走得才会越稳！！#万全通 #新健康运动 #健康运动 #健康",
     "create_time": 1795488728,
     "account_name": "万董健身日记"
-  },
-  "error": "Locator.screenshot: Timeout 1995ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
+  }
 }
