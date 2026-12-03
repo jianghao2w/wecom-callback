@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14995609886702307836",
-  "started_at": 1796199877,
-  "completed_at": 1796199895,
+  "started_at": 1796292557,
+  "completed_at": 1796292575,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -43,7 +43,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "像素风红玫瑰花苞动画，无文字评论，视频文案讨论功成名就后是否继续奋斗，评论缺失无法判断态度"
     },
     {
@@ -461,16 +461,21 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪高度正面，以点赞表情及对万董的赞美、感恩为主，共34条正面；另有2条中性评论，其中一条为普通反问、一条含义不明；无负面评论。",
-    "negatives": [],
-    "positive_count": 34,
-    "neutral_count": 2,
-    "analyzed_count": 36,
+    "overall": "本批评论整体氛围积极，绝大多数为正面赞美和支持，共33条正面评论；另有3条中性评论和1条质疑性负面评论。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "质疑健身与赚钱的关系，隐含嘲讽"
+      }
+    ],
+    "positive_count": 33,
+    "neutral_count": 3,
+    "analyzed_count": 37,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "如果你已经功成名就，你会选择躺平享受，还是像他一样继续拼命挑战自我？#万全通 #wff #奋斗不停",
