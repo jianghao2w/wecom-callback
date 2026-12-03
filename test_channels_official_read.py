@@ -65,7 +65,7 @@ class OfficialReadTest(unittest.TestCase):
                 current = dict(media)
                 app.hydrate_official_media([current], 'export', metadata, {}, 57599)
                 self.assertEqual(fetch.call_count, 1)
-                self.assertEqual(current['media_reason'], 'TikHub 未能补取图片或表情')
+                self.assertEqual(current['media_reason'], 'TikHub 接口响应失败或格式异常')
                 ScheduleStore(path).save_account_media(metadata['id'], {'123': {'attempted_at': 100}})
                 current = dict(media)
                 app.hydrate_official_media([current], 'export', metadata, {}, 57599)

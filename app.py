@@ -791,6 +791,28 @@ def fetch_all_replies(platform, content_id, primary_comments, video_context=''):
 MEDIA_CACHE_FIELDS = ('media_status', 'media_reason', 'media_description', 'visual_sentiment', 'analysis_content')
 
 
+class MediaLookupError(RuntimeError):
+    pass
+
+
+def fetch_tikhub_media_page(endpoint, payload):
+    url = 'https://api.tikhub.io/api/v1/wechat_channels/v2/' + endpoint
+    for attempt in range(2):
+        try:
+            return tikhub_json(url, payload)
+        except urllib.error.HTTPError as error:
+            reason = f'TikHub 接口返回 HTTP {error.code}'
+            retryable = error.code in (408, 502, 503, 504)
+        except (urllib.error.URLError, TimeoutError):
+            reason = 'TikHub 接口连接失败或超时'
+            retryable = True
+        except (RuntimeError, ValueError):
+            raise MediaLookupError('TikHub 接口响应失败或格式异常') from None
+        if not retryable or attempt:
+            raise MediaLookupError(reason)
+        time.sleep(2)
+
+
 def hydrate_official_media(comments, export_id, metadata, previous, started):
     content_id = metadata['id']
     store = ScheduleStore(APPROVAL_DB_PATH)
@@ -798,11 +820,12 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
     for item in previous.get('comments') or []:
         if item.get('media_status') in ('analyzed', 'partial') and item.get('visual_sentiment') in ('positive', 'neutral', 'negative'):
             saved.setdefault(item['comment_id'], {key: item[key] for key in MEDIA_CACHE_FIELDS if key in item})
-        elif item.get('media_status') in ('partial', 'unavailable') and item.get('media_reason') in (
+        elif item.get('media_status') in ('partial', 'unavailable') and (
+                str(item.get('media_reason') or '').startswith('TikHub ') or item.get('media_reason') in (
                 '资源地址不可用', '画面语义不明确', '部分画面语义不明确', '图片获取或视觉分析失败',
                 '原图和可用预览均无法读取', '已取到图片，无法识别画面', '画面含义待确认',
-                'TikHub 未能补取图片或表情', 'TikHub 未返回此图片或表情', '已尝试补取，图片或表情无法读取',
-                '部分图片或表情缺少可用地址'):
+                '已尝试补取，图片或表情无法读取',
+                '部分图片或表情缺少可用地址')):
             saved.setdefault(item['comment_id'], {**{key: item[key] for key in MEDIA_CACHE_FIELDS if key in item},
                                                   'attempted_at': previous.get('started_at') or started})
     wanted = {}
@@ -830,18 +853,22 @@ def hydrate_official_media(comments, export_id, metadata, previous, started):
         try:
             native_id = metadata.get('tikhub_id') or (content_id if len(content_id) < 25 else '')
             if not native_id:
-                detail = (tikhub_json('https://api.tikhub.io/api/v1/wechat_channels/v2/fetch_video_detail',
+                detail = (fetch_tikhub_media_page('fetch_video_detail',
                                       {'export_id': export_id, 'raw': False}).get('data') or {})
                 if detail.get('username') != MONITORED_CHANNEL or safe_int(detail.get('create_time')) != metadata['create_time']:
-                    raise ValueError('补取图片的作品归属无法核验')
+                    raise MediaLookupError('TikHub 返回的作品归属或发布时间无法核验')
                 native_id = str(detail.get('id') or '')
                 if not re.fullmatch(r'\d{15,25}', native_id):
-                    raise ValueError('补取图片缺少作品编号')
+                    raise MediaLookupError('TikHub 未返回可核验的作品编号')
             hydrate_channel_pages(native_id, comments, pending, attempts, metadata['description'])
             for cid in pending:
                 attempts[cid]['media_reason'] = 'TikHub 未返回此图片或表情'
+        except MediaLookupError as error:
+            for cid in pending:
+                attempts[cid]['media_reason'] = str(error)
+            print(f'官方评论图片补取失败: channels {content_id}，剩余 {len(pending)} 条，{error}', flush=True)
         except Exception as error:
-            print(f'官方评论图片补取失败: {type(error).__name__}', flush=True)
+            print(f'官方评论图片补取失败: channels {content_id}，剩余 {len(pending)} 条，{type(error).__name__}', flush=True)
         for cid in pending:
             pending[cid]['media_reason'] = attempts[cid]['media_reason']
         store.save_account_media(content_id, attempts)
@@ -864,8 +891,11 @@ def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
             if cursor:
                 body['last_buffer'] = cursor
             budget -= 1
-            payload = tikhub_json('https://api.tikhub.io/api/v1/wechat_channels/v2/fetch_video_comments', body)
-            rows, more, cursor = channel_page(payload.get('data'))
+            payload = fetch_tikhub_media_page('fetch_video_comments', body)
+            try:
+                rows, more, cursor = channel_page(payload.get('data'))
+            except RuntimeError:
+                raise MediaLookupError('TikHub 评论列表或分页数据异常') from None
             for row in rows:
                 cid = str(first_value(row, 'commentId', 'comment_id', 'id') or '')
                 item = wanted.get(cid)
@@ -879,7 +909,7 @@ def hydrate_channel_pages(native_id, comments, wanted, attempts, video_context):
             if not more:
                 break
             if not cursor or cursor in seen:
-                raise RuntimeError('图片补取分页游标异常')
+                raise MediaLookupError('TikHub 评论分页无法继续')
             seen.add(cursor)
 
 def collect_target(platform, content_id, chat_id="", on_complete=None, first_run=False, *, official_only=False, on_error=None):
