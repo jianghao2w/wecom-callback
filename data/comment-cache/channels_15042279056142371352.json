@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15042279056142371352",
-  "started_at": 1796197476,
-  "completed_at": 1796197494,
+  "started_at": 1796290157,
+  "completed_at": 1796290173,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -27,18 +27,6 @@
       "content": "感恩万董",
       "likes": 0,
       "created_at": "1795734726",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15061609634700068884",
-      "parent_comment_id": "",
-      "author": "封岗",
-      "content": "这个玩意在我们医疗行业早都开始推广了，不是新东西",
-      "likes": 0,
-      "created_at": "1795483784",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -104,22 +92,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 8,
+  "primary_count": 7,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，共7条正面、0条中性、1条负面；仅有一条评论对产品新颖性提出贬损质疑。",
-    "negatives": [
-      {
-        "number": 3,
-        "reason": "贬损称不是新东西，质疑价值"
-      }
-    ],
+    "overall": "所有评论均为正面表达，包含点赞、感恩和鼓励，无负面或中性内容。",
+    "negatives": [],
     "positive_count": 7,
     "neutral_count": 0,
-    "analyzed_count": 8,
+    "analyzed_count": 7,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
