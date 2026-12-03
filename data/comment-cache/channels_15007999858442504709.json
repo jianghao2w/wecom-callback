@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15007999858442504709",
-  "started_at": 1796198797,
-  "completed_at": 1796198814,
+  "started_at": 1796291477,
+  "completed_at": 1796291493,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -134,10 +134,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞表情和鼓励感谢为主，仅有一条中性建议，无负面评论。",
-    "negatives": [],
+    "overall": "本批评论整体以正面为主，包含点赞表情和鼓励性内容；仅有一条评论对自我宣传提出批评，属于负面反馈。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "批评其自我宣传，建议多宣传企业，含贬损与质疑"
+      }
+    ],
     "positive_count": 9,
-    "neutral_count": 1,
+    "neutral_count": 0,
     "analyzed_count": 10,
     "classification_valid": true,
     "themes": [],
