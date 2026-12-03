@@ -269,8 +269,12 @@ class CloudModeration:
                 return
         link = self.issue_login()
         try:
-            self.notice(f'【视频号监控】「{self.account}」需要重新授权。请在 5 分钟内打开链接，用微信扫码并确认。\n{link}\n'
-                        '授权成功后系统会自动续跑，无需在群里回复或手动重跑。')
+            self.notice(f'【视频号监控｜扫码授权】「{self.account}」的云端登录已过期。\n'
+                        '授权用于同步视频号新作品、采集评论和回复，并按现有规则处理负面评论。'
+                        '图片和表情的释义会连同评论和作品语境交给 DeepSeek 判断。\n'
+                        f'请在 5 分钟内打开链接，用微信扫码并确认：\n{link}\n'
+                        '授权成功后任务会自动续跑，无需回复群消息或手动重跑。'
+                        '入口过期后若仍需授权，系统会等 30 分钟再发送新入口。')
         except Exception as error:
             with self.lock:
                 self.challenge = None
@@ -278,7 +282,7 @@ class CloudModeration:
             print(f'云端登录提醒发送失败: {type(error).__name__}', flush=True)
         else:
             with self.lock:
-                self.next_login_notice = now + LOGIN_NOTICE_INTERVAL
+                self.next_login_notice = self.challenge[1] + LOGIN_NOTICE_INTERVAL
             print('已发送视频号云端登录提醒', flush=True)
 
     def arm_enrollment(self):
