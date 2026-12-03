@@ -990,9 +990,7 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
                 try:
                     store = ApprovalStore(APPROVAL_DB_PATH)
                     store.clear_unconfirmed(approval_chat, platform, content_id)
-                    automatic, review = moderation_candidates(result)
-                    if store.enqueue_automatic(approval_chat, automatic) and cloud_moderation:
-                        cloud_moderation.wake.set()
+                    review = moderation_candidates(result)
                     if review:
                         batch_id = store.create(approval_chat, review, announcing=True)
                         threading.Thread(target=announce_approval_batch, args=(store, batch_id, review),
@@ -1151,7 +1149,8 @@ def reply_to_group(message):
 @app.route('/healthz', methods=['GET'])
 def health():
     return jsonify({"ok": True, "service": "wecom-callback", "targets": len(load_targets()),
-                    "monitoring_paused": MONITORING_PAUSED, "channels_official_read": CHANNELS_OFFICIAL_READ})
+                    "monitoring_paused": MONITORING_PAUSED, "channels_official_read": CHANNELS_OFFICIAL_READ,
+                    "automatic_deletion": False})
 
 @app.route('/targets', methods=['GET'])
 def targets_api():
@@ -1206,8 +1205,7 @@ def send_moderation_webhook(message):
 
 def announce_approval_batch(store, batch_id, comments, *, use_overview=False, image_sources=None):
     try:
-        title = '含义不明确的图片评论' if image_sources is not None else None
-        for message in approval_messages(comments, use_overview=use_overview, title=title):
+        for message in approval_messages(comments, use_overview=use_overview):
             send_approval_message(message)
         if image_sources is not None:
             for index, comment in enumerate(comments, 1):
@@ -1774,6 +1772,9 @@ if __name__ == '__main__':
     print(f"端口: {port}")
     print(f"Webhook: {'已配置' if WECOM_BOT_WEBHOOK else '未配置'}")
     print(f"Dify API: {'已配置' if DIFY_API_URL else '未配置'}")
+    if APPROVAL_DB_PATH:
+        cancelled = ApprovalStore(APPROVAL_DB_PATH).cancel_automatic_batches()
+        print(f'自动删除已关闭，已停止 {cancelled} 个未结束的自动删除批次。', flush=True)
     if APPROVAL_DB_PATH and APPROVAL_API_TOKEN and APPROVAL_CHAT_ID and WECOM_BOT_WEBHOOK and os.environ.get('RAILWAY_PUBLIC_DOMAIN'):
         cloud_moderation = CloudAccounts(APPROVAL_DB_PATH,
             os.environ.get('CHANNELS_CLOUD_ACCOUNT', '万董健身日记'),

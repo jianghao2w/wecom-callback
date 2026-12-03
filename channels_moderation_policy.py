@@ -1,11 +1,11 @@
-"""Turn a completed, numbered analysis into automatic and manual actions."""
+"""List comments that can be reviewed for manual approval."""
 
 
 def moderation_candidates(result):
     analysis = result.get('analysis') or {}
     reasons = {item['number']: item.get('reason') or '明确负面' for item in analysis.get('negatives', [])
                if isinstance(item, dict) and type(item.get('number')) is int} if analysis.get('classification_valid') is True else {}
-    automatic, review = [], []
+    review = []
     for number, row in enumerate(result.get('comments') or [], 1):
         if not row.get('comment_id') or not str(row.get('content') or '').strip():
             continue
@@ -19,5 +19,5 @@ def moderation_candidates(result):
                 'media_description': row.get('media_description') or '',
                 'work_title': (result.get('video') or {}).get('description') or '',
                 'reason': (row.get('media_reason') or '图片语义待确认') if ambiguous else reasons[number]}
-        (review if ambiguous else automatic).append(item)
-    return automatic, review
+        review.append(item)
+    return review

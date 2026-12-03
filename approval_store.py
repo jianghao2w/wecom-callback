@@ -41,9 +41,6 @@ class ApprovalStore:
                 next_notice_at REAL NOT NULL)''')
             connection.execute('''CREATE TABLE IF NOT EXISTS cloud_video_bindings (
                 video_id TEXT PRIMARY KEY, account_key TEXT NOT NULL)''')
-            connection.execute('''CREATE TABLE IF NOT EXISTS automatic_deletions (
-                chat_id TEXT NOT NULL, object_id TEXT NOT NULL, comment_id TEXT NOT NULL,
-                PRIMARY KEY(chat_id,object_id,comment_id))''')
             connection.execute('''CREATE TABLE IF NOT EXISTS deletion_receipts (
                 batch_id TEXT NOT NULL, comment_id TEXT NOT NULL, account_key TEXT NOT NULL,
                 PRIMARY KEY(batch_id,comment_id))''')
@@ -83,25 +80,15 @@ class ApprovalStore:
             )
         return batch_id
 
-    def enqueue_automatic(self, chat_id, comments):
-        if not comments:
-            return None
-        batch_id, now = secrets.token_hex(6), int(time.time())
+    def cancel_automatic_batches(self):
         with self._connect() as db:
-            db.execute('BEGIN IMMEDIATE')
-            queued = []
-            for item in comments:
-                added = db.execute('INSERT OR IGNORE INTO automatic_deletions VALUES(?,?,?)',
-                                   (chat_id, item['object_id'], item['comment_id'])).rowcount
-                if added:
-                    queued.append(item)
-            if not queued:
-                return None
-            db.execute('''INSERT INTO deletion_batches
-                (batch_id,chat_id,payload,state,created_at,confirmed_by,confirmed_at)
-                VALUES(?,?,?,'confirmed',?,'automatic_policy',?)''',
-                (batch_id, chat_id, json.dumps(queued, ensure_ascii=False), now, now))
-        return batch_id
+            return db.execute('''UPDATE deletion_batches
+                SET state='finished', result=json_object(
+                    'status', 'automatic_deletion_disabled',
+                    'deleted', json(COALESCE((SELECT deleted FROM cloud_jobs WHERE batch_id=deletion_batches.batch_id), '[]')),
+                    'uncertain', (SELECT inflight FROM cloud_jobs WHERE batch_id=deletion_batches.batch_id))
+                WHERE confirmed_by='automatic_policy'
+                  AND state IN ('confirmed','waiting_login','waiting_owner','executing')''').rowcount
 
     def mark_announced(self, batch_id):
         with self._connect() as connection:
@@ -145,6 +132,7 @@ class ApprovalStore:
         with self._connect() as connection:
             cursor = connection.execute(
                 """UPDATE deletion_batches SET state='executing' WHERE batch_id=? AND state='confirmed'
+                   AND confirmed_by IS NOT 'automatic_policy'
                    AND NOT EXISTS (SELECT 1 FROM cloud_settings WHERE name='enabled')
                    AND NOT EXISTS (SELECT 1 FROM cloud_jobs WHERE batch_id=?)
                    AND NOT EXISTS (SELECT 1 FROM cloud_routes WHERE batch_id=?)""",
@@ -154,7 +142,7 @@ class ApprovalStore:
 
     def confirmed_batches(self, account_key=None):
         with self._connect() as connection:
-            sql = "SELECT batch_id FROM deletion_batches WHERE state='confirmed'"
+            sql = "SELECT batch_id FROM deletion_batches WHERE state='confirmed' AND confirmed_by IS NOT 'automatic_policy'"
             if account_key is not None:
                 sql += ' AND batch_id IN (SELECT batch_id FROM cloud_routes WHERE account_key=?)'
             rows = connection.execute(sql+' ORDER BY confirmed_at', (account_key,) if account_key is not None else ()).fetchall()
@@ -281,7 +269,8 @@ class ApprovalStore:
             old_job = db.execute('SELECT account_key FROM cloud_jobs WHERE batch_id=?',(batch_id,)).fetchone()
             if (routed and not route) or (route and route[0] != account_key) or (old_job and old_job[0] != account_key):
                 return None
-            result = db.execute("UPDATE deletion_batches SET state='executing' WHERE batch_id=? AND state='confirmed'", (batch_id,))
+            result = db.execute('''UPDATE deletion_batches SET state='executing'
+                WHERE batch_id=? AND state='confirmed' AND confirmed_by IS NOT 'automatic_policy' ''', (batch_id,))
             if result.rowcount != 1:
                 return None
             db.execute('INSERT OR IGNORE INTO cloud_jobs (batch_id,account_key) VALUES (?,?)', (batch_id,account_key))
@@ -293,8 +282,11 @@ class ApprovalStore:
 
     def begin_cloud_item(self, batch_id, comment_id):
         with self._connect() as db:
-            if db.execute('UPDATE cloud_jobs SET inflight=? WHERE batch_id=? AND inflight IS NULL', (comment_id, batch_id)).rowcount != 1:
-                raise RuntimeError('云端任务已有未确认的删除')
+            if db.execute('''UPDATE cloud_jobs SET inflight=? WHERE batch_id=? AND inflight IS NULL
+                AND EXISTS (SELECT 1 FROM deletion_batches WHERE batch_id=cloud_jobs.batch_id
+                            AND state='executing' AND confirmed_by IS NOT 'automatic_policy')''',
+                          (comment_id, batch_id)).rowcount != 1:
+                raise RuntimeError('云端任务当前不可删除或已有未确认的删除')
 
     def complete_cloud_item(self, batch_id, comment_id):
         with self._connect() as db:
