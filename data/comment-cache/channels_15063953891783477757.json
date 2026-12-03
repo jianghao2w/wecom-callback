@@ -1,9 +1,9 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15063953891783477757",
-  "started_at": 1796288239,
-  "completed_at": 1796200379,
+  "started_at": 1796288959,
+  "completed_at": 1796288979,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -13,20 +13,8 @@
       "parent_comment_id": "",
       "author": "锦绣窗帘3061",
       "content": "相信财富就拥有财富[合十][合十][合十][合十][合十][合十]",
-      "likes": 6,
+      "likes": 7,
       "created_at": "1795768137",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15066747805608581696",
-      "parent_comment_id": "15063994961160248800",
-      "author": "DY",
-      "content": "谢谢，我已经收到5000块钱的分红了。当初只投了10000块钱很值得[强][强][强]赞赞赞！！！万钱通万岁万岁万万岁！！！",
-      "likes": 0,
-      "created_at": "1796096301",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -63,6 +51,30 @@
       "content": "这背景音乐，真正的印记了万百万十几年的经历，不达目的不罢休的意志！他真的太辛苦了",
       "likes": 3,
       "created_at": "1795784949",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068200024781494659",
+      "parent_comment_id": "",
+      "author": "梦如南筏6663",
+      "content": "敲钟的呢？",
+      "likes": 0,
+      "created_at": "1796269419",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067713097676033495",
+      "parent_comment_id": "",
+      "author": "何松林7255",
+      "content": "这是哪个平台？",
+      "likes": 0,
+      "created_at": "1796211373",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -808,7 +820,7 @@
       "platform": "channels",
       "comment_id": "15064114875964198157",
       "parent_comment_id": "",
-      "author": "丽萍[emoji]",
+      "author": "丽萍🌺",
       "content": "[强][强][强][合十][合十][合十][爱心][爱心]",
       "likes": 2,
       "created_at": "1795782432",
@@ -990,17 +1002,26 @@
       "replies": 0
     }
   ],
-  "primary_count": 80,
-  "reply_count": 1,
+  "primary_count": 82,
+  "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论绝大多数为正面，表达对万董的感恩、信任和支持，以及投资分红的喜悦；少数为中性提问或陈述；无负面评论。",
-    "negatives": [],
-    "positive_count": 71,
+    "overall": "本批评论整体以正面为主，多数表达对万董的信任、感恩和支持，使用点赞、爱心等表情；少数中性提问涉及投资、平台和会议；负面评论仅两条，质疑上市进展和敲钟，带有催促和嘲讽意味。",
+    "negatives": [
+      {
+        "number": 5,
+        "reason": "质疑敲钟，催促上市进展"
+      },
+      {
+        "number": 18,
+        "reason": "质疑11.18上市，带有嘲讽意味"
+      }
+    ],
+    "positive_count": 70,
     "neutral_count": 10,
-    "analyzed_count": 81,
+    "analyzed_count": 82,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
@@ -1011,6 +1032,5 @@
     "description": "所有难熬的时刻，都是登顶前最后的考验，同心聚力 沉心深耕，相信万总 相信我们团队！#万全通 #新健康运动 #健康运动",
     "create_time": 1795763241,
     "account_name": "万董健身日记"
-  },
-  "error": "Locator.screenshot: Timeout 1996ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
+  }
 }
