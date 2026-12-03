@@ -30,6 +30,8 @@ PROMPT = ('根据画面观察、画中文字、评论文字、父评论和作品
           '明确讽刺、质疑、催促、辱骂或贬损可判 negative；含义不清不要猜测，判 unknown。'
           '只返回 JSON：{"description":"简短中文描述","sentiment":"positive|neutral|negative|unknown"}。')
 EXACT_MEDIA_RULES = {
+    '641283582dfd466586b0ba3e6efdd4d91a25e18974c0c8777a110153ead2a2fa': (
+        '手用刀割下一把韭菜；在业务评论中常用来讽刺参与者被收割。', 'negative'),
     '0bfb071d7085271f4bae6d2dd29c9dfc2ba0cc3cd18ffba7c95a5ab6854926ab': ('手写文字“呸”，表达轻蔑。', 'negative'),
     'b2e43479add40f91cb62b8c75f7b4416c9d62186c4194e7d31b0e18e8260f6ed': ('钓鱼表情：手握鱼竿和鱼钩。', 'negative'),
 }
@@ -166,7 +168,7 @@ def analyze_image(url, api_url, api_key, model='deepseek-flash', context='', par
                 'frame_count': len(frames), 'interpretation_failed': True}
     evidence_text=description+' '+scene+' '+text
     if '韭菜' in evidence_text and any(word in evidence_text for word in ('割', '切', '收割', '收获')):
-        description, sentiment = '割韭菜', 'negative'
+        description, sentiment = '画面表现割韭菜；在业务评论中常用来讽刺参与者被收割。', 'negative'
     elif specified := specified_media_sentiment(scene, text, description, len(frames)):
         sentiment = specified
     elif sentiment == 'unknown' and not context and not parent and any(word in text for word in ('平安吉祥', '感恩')):
