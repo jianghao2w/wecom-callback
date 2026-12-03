@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9461778814507536360439580",
-  "started_at": 1796194772,
-  "completed_at": 1796194789,
+  "started_at": 1796275831,
+  "completed_at": 1796275850,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,42 +15,6 @@
       "content": "你自己出产品，那才叫厉害",
       "likes": 25,
       "created_at": "1790812978",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022576369497217958",
-      "parent_comment_id": "",
-      "author": "田明雪",
-      "content": "公司上市了，我们投了5万块钱，怎么一分都没有分到",
-      "likes": 23,
-      "created_at": "1790830656",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 2
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022635771593629156",
-      "parent_comment_id": "15022576369497217958",
-      "author": "平安健康",
-      "content": "你不回家，怎么拿钱",
-      "likes": 5,
-      "created_at": "1790837737",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022671689188708001",
-      "parent_comment_id": "15022576369497217958",
-      "author": "汤姐618",
-      "content": "说的对/:strong",
-      "likes": 3,
-      "created_at": "1790842019",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -81,18 +45,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15022472709701176853",
-      "parent_comment_id": "",
-      "author": "用户0571629789",
-      "content": "他们的家庭子孙后代上市了",
-      "likes": 15,
-      "created_at": "1790818299",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15022369184514772596",
       "parent_comment_id": "",
       "author": "瑞雪才艺表演86378",
@@ -111,18 +63,6 @@
       "content": "祝万董国庆节快乐！合家团聚欢乐！[强][强][强]",
       "likes": 13,
       "created_at": "1790826169",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022416682642901954",
-      "parent_comment_id": "",
-      "author": "山也还是那座山984",
-      "content": "这孙子真孝顺[捂脸][捂脸][捂脸]",
-      "likes": 13,
-      "created_at": "1790811620",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -213,6 +153,42 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15022606386412789252",
+      "parent_comment_id": "",
+      "author": "平安健康",
+      "content": "[强][强][强][强][强]",
+      "likes": 5,
+      "created_at": "1790834234",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15022498602741402399",
+      "parent_comment_id": "",
+      "author": "小燕",
+      "content": "万懂幸福的一家[强][强][强][强][强][强][强][强]",
+      "likes": 5,
+      "created_at": "1790821385",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15022483794774001730",
+      "parent_comment_id": "",
+      "author": "唐连勋",
+      "content": "祝万董国庆节快乐！合家团聚欢乐！[强][强][强][爱心][爱心][爱心]",
+      "likes": 5,
+      "created_at": "1790819620",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15029388505809095517",
       "parent_comment_id": "",
       "author": "张兰英1SY zwy",
@@ -283,19 +259,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15023908343315963306",
-      "parent_comment_id": "",
-      "author": "脑力激荡",
-      "content": "你什么时候上市了？？。",
-      "likes": 2,
-      "created_at": "1790989439",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -345,7 +309,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -423,22 +387,10 @@
       "platform": "channels",
       "comment_id": "15022840838946887702",
       "parent_comment_id": "",
-      "author": "财朵朵[emoji]",
+      "author": "财朵朵🍷",
       "content": "祝万董合家幸福快乐[爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1790862183",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022814198470610410",
-      "parent_comment_id": "",
-      "author": "承祐8868",
-      "content": "上市公司？哪一家啊？怎么我没听过咧",
-      "likes": 3,
-      "created_at": "1790859007",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -613,18 +565,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15022606386412789252",
-      "parent_comment_id": "",
-      "author": "平安健康",
-      "content": "[强][强][强][强][强]",
-      "likes": 5,
-      "created_at": "1790834234",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15022529756676229692",
       "parent_comment_id": "",
       "author": "王姝文141313",
@@ -673,36 +613,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15022498602741402399",
-      "parent_comment_id": "",
-      "author": "小燕",
-      "content": "万懂幸福的一家[强][强][强][强][强][强][强][强]",
-      "likes": 5,
-      "created_at": "1790821385",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15022495932138723716",
       "parent_comment_id": "",
       "author": "毛姑妈",
       "content": "[强][强][强][强][强][强][强][强]万董幸福",
       "likes": 4,
       "created_at": "1790821067",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022483794774001730",
-      "parent_comment_id": "",
-      "author": "唐连勋",
-      "content": "祝万董国庆节快乐！合家团聚欢乐！[强][强][强][爱心][爱心][爱心]",
-      "likes": 5,
-      "created_at": "1790819620",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -803,7 +719,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1094,38 +1010,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 87,
-  "reply_count": 3,
+  "primary_count": 82,
+  "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共74条正面评论，多表达对万董的节日祝福，并称赞其孝顺与家庭幸福；负面评论5条，主要质疑公司上市真实性或表达投资不满；中性评论8条，多为普通提问或含义不明。",
-    "negatives": [
-      {
-        "number": 2,
-        "reason": "质疑公司上市后投资未分红，表达不满"
-      },
-      {
-        "number": 7,
-        "reason": "嘲讽语气，暗示上市是虚假的"
-      },
-      {
-        "number": 10,
-        "reason": "使用“孙子”贬称，嘲讽语气"
-      },
-      {
-        "number": 24,
-        "reason": "质疑上市真实性，带嘲讽语气"
-      },
-      {
-        "number": 36,
-        "reason": "质疑上市公司真实性，带嘲讽"
-      }
-    ],
-    "positive_count": 74,
+    "overall": "本批评论整体情绪非常正面，绝大多数为祝福和赞美，另有少量中性提问和陈述，未出现负面评论。",
+    "negatives": [],
+    "positive_count": 72,
     "neutral_count": 8,
-    "analyzed_count": 87,
+    "analyzed_count": 80,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
