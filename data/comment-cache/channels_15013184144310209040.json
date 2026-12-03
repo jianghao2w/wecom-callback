@@ -2,11 +2,47 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15013184144310209040",
-  "started_at": 1796198317,
-  "completed_at": 1796198335,
+  "started_at": 1796290997,
+  "completed_at": 1796291015,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15068122573855988965",
+      "parent_comment_id": "",
+      "author": "小小",
+      "content": "你们怕是还要等几个十年哦，天上掉馅饼也有人信，只有靠自己劳动创造的财富才是自己的。",
+      "likes": 0,
+      "created_at": "1796260186",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067896928355162594",
+      "parent_comment_id": "",
+      "author": "暖春6049",
+      "content": "希望能成为胖东来这样的企业家。",
+      "likes": 0,
+      "created_at": "1796233287",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067702200952035841",
+      "parent_comment_id": "",
+      "author": "快乐人生",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796210074",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
     {
       "platform": "channels",
       "comment_id": "15067506322102880760",
@@ -131,7 +167,7 @@
       "platform": "channels",
       "comment_id": "15058612934043110719",
       "parent_comment_id": "",
-      "author": "丽萍[emoji]",
+      "author": "丽萍🌺",
       "content": "[合十][合十][合十][强][强][强][爱心][爱心]",
       "likes": 0,
       "created_at": "1795126549",
@@ -428,17 +464,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 34,
+  "primary_count": 37,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞、爱心、合十等表情及对董事长的慰问祝福为主，仅个别为普通提问或含义不明的中性陈述，无负面评论。分类计数：正面30条，中性5条，负面0条。",
-    "negatives": [],
-    "positive_count": 30,
+    "overall": "本批评论以正面支持为主，多数为点赞、爱心等表情表达鼓励和祝福，少数中性提问或陈述，仅有一条负面质疑公司承诺。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "质疑公司承诺，嘲讽天上掉馅饼，暗示不可信"
+      }
+    ],
+    "positive_count": 32,
     "neutral_count": 5,
-    "analyzed_count": 35,
+    "analyzed_count": 38,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
