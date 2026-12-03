@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15002253666328578570",
-  "started_at": 1796199337,
-  "completed_at": 1796199356,
+  "started_at": 1796292017,
+  "completed_at": 1796292046,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -55,7 +55,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -69,7 +69,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -251,7 +251,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞、爱心、拳头等表情和吉祥祝福为主，共16条正面、1条中性、0条负面；仅有一条捂脸表情含义不明，判为中性。",
+    "overall": "本批评论以点赞、爱心、拳头等表情为主，整体为对作品的认可、鼓励与正面祝福，仅一条捂脸表情含义不明判中性，无负面评论。共16条正面、1条中性、0条负面。",
     "negatives": [],
     "positive_count": 16,
     "neutral_count": 1,
