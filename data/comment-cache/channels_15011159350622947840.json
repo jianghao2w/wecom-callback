@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15011159350622947840",
-  "started_at": 1796198497,
-  "completed_at": 1796198515,
+  "started_at": 1796291177,
+  "completed_at": 1796291196,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -93,18 +93,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15066542644477233204",
-      "parent_comment_id": "",
-      "author": "W",
-      "content": "高科技电脑算命",
-      "likes": 0,
-      "created_at": "1796071844",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15063701984803818188",
       "parent_comment_id": "",
       "author": "征在路上&",
@@ -163,7 +151,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -249,7 +237,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -263,7 +251,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -333,30 +321,6 @@
       "content": "还得练",
       "likes": 0,
       "created_at": "1791893553",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030840317934701128",
-      "parent_comment_id": "",
-      "author": "李芳：1...",
-      "content": "那么保养，他可真是不年轻",
-      "likes": 0,
-      "created_at": "1791815795",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030587784192200794",
-      "parent_comment_id": "",
-      "author": "翕容",
-      "content": "有钱心情好，精神更好[捂脸][呲牙]",
-      "likes": 0,
-      "created_at": "1791785691",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -595,30 +559,42 @@
       "replies": 0
     }
   ],
-  "primary_count": 47,
+  "primary_count": 44,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体偏正面，以点赞表情和赞美鼓励为主，共27条正面；另有15条中性评论，多为普通提问或含义不明；负面评论3条，个别含嘲讽贬损。",
+    "overall": "本批评论整体以正面赞美和支持为主，多使用点赞表情和鼓励话语；少数负面评论质疑健康状态、外表真实性或含嘲讽意味；另有部分为中性提问或陈述。分类计数：正面28条，中性8条，负面6条。",
     "negatives": [
       {
+        "number": 1,
+        "reason": "贬损视频中人物的身体状态，质疑其实际健康"
+      },
+      {
+        "number": 2,
+        "reason": "质疑外表年轻是医美效果，含贬损意味"
+      },
+      {
         "number": 8,
-        "reason": "嘲讽为高科技电脑算命"
+        "reason": "含嘲讽意味，暗示对方低调或别炫耀"
       },
       {
-        "number": 28,
-        "reason": "贬损其保养了也不年轻"
+        "number": 14,
+        "reason": "质疑行为影响他人，含负面倾向"
       },
       {
-        "number": 29,
-        "reason": "嘲讽有钱才精神好"
+        "number": 22,
+        "reason": "质疑健身能否长寿，含贬损意味"
+      },
+      {
+        "number": 38,
+        "reason": "用“工人阶级”“跨栏背心”嘲讽穿着，含贬损意味"
       }
     ],
-    "positive_count": 27,
-    "neutral_count": 15,
-    "analyzed_count": 45,
+    "positive_count": 28,
+    "neutral_count": 8,
+    "analyzed_count": 42,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
