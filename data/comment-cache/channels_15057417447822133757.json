@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15057417447822133757",
-  "started_at": 1796200717,
-  "completed_at": 1796200738,
+  "started_at": 1796289379,
+  "completed_at": 1796289398,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -67,7 +67,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "评论仅补充时差信息并带表情，无褒贬或讽刺含义"
     },
     {
@@ -132,6 +132,30 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15068160720255064228",
+      "parent_comment_id": "",
+      "author": "A37号...",
+      "content": "这又是那个什么总",
+      "likes": 0,
+      "created_at": "1796264734",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068105847909129729",
+      "parent_comment_id": "",
+      "author": "钟",
+      "content": "上市了吗？",
+      "likes": 0,
+      "created_at": "1796258193",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15066804179461671348",
       "parent_comment_id": "",
       "author": "世界和平",
@@ -153,7 +177,7 @@
       "parent_comment_id": "",
       "author": "世界和平",
       "content": "[动画表情]",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1796103018",
       "content_unavailable": false,
       "media_only": true,
@@ -392,7 +416,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "俯视雏鸟张翅摆动，上方有成年鸟脚，无文字评论，视频文案为励志宣传。"
     },
     {
@@ -757,6 +781,18 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15067632781425511169",
+      "parent_comment_id": "",
+      "author": "大程",
+      "content": "梭哈哥已经进去了",
+      "likes": 0,
+      "created_at": "1796201799",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15057999372739743334",
       "parent_comment_id": "",
       "author": "秋实2760",
@@ -768,22 +804,27 @@
       "replies": 0
     }
   ],
-  "primary_count": 58,
+  "primary_count": 61,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，正面评论占多数，用户大量使用点赞、爱心等表情表达支持、赞美与期待；另有少量中性提问或陈述，未出现负面评论。",
-    "negatives": [],
-    "positive_count": 45,
-    "neutral_count": 16,
-    "analyzed_count": 61,
+    "overall": "本批评论整体以正面支持为主，包含大量点赞表情和鼓励祝福；另有部分中性提问，负面评论极少，仅个别提及负面事件。",
+    "negatives": [
+      {
+        "number": 64,
+        "reason": "提及梭哈哥进去了，暗示负面事件，质疑或嘲讽"
+      }
+    ],
+    "positive_count": 44,
+    "neutral_count": 20,
+    "analyzed_count": 65,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "喜讯不断 大势已成，相信团队 相信方向，所有默默沉淀，都是为了这一刻的高光！！！#万全通 #新健康运动 #健康运动 ",
