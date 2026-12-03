@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9953999069484913360903214",
-  "started_at": 1796195405,
-  "completed_at": 1796195425,
+  "started_at": 1796277181,
+  "completed_at": 1796277202,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -165,30 +165,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15035693552352497258",
-      "parent_comment_id": "",
-      "author": "李昌宝",
-      "content": "万总合发什么时候能看到结果？[微笑]",
-      "likes": 0,
-      "created_at": "1792394346",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15034209182846879973",
-      "parent_comment_id": "",
-      "author": "上善若水",
-      "content": "上市了吗？",
-      "likes": 0,
-      "created_at": "1792217395",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030900997639900040",
       "parent_comment_id": "",
       "author": "李东英",
@@ -249,18 +225,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15024076183803009983",
-      "parent_comment_id": "",
-      "author": "小雅",
-      "content": "什么时候上市",
-      "likes": 1,
-      "created_at": "1791009448",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15022430508586768867",
       "parent_comment_id": "",
       "author": "蓉蓉0257",
@@ -279,18 +243,6 @@
       "content": "[强][强][强][合十][合十][合十][爱心][爱心][爱心][爱心][爱心][爱心]",
       "likes": 0,
       "created_at": "1789632827",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010901116007745567",
-      "parent_comment_id": "",
-      "author": "任圣艺",
-      "content": "万总太帅了/:strong/:strong/:strong什么时候上市呀",
-      "likes": 0,
-      "created_at": "1789438857",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -321,18 +273,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15010272141944495587",
-      "parent_comment_id": "",
-      "author": "杨利娟8486",
-      "content": "希望有生之年看到上市，我们一直在期待[合十][合十][合十]",
-      "likes": 2,
-      "created_at": "1789363878",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15009677711178734823",
       "parent_comment_id": "",
       "author": "吴方敏",
@@ -351,30 +291,6 @@
       "content": "钱挣够了嘛",
       "likes": 1,
       "created_at": "1789223938",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15008388294391699706",
-      "parent_comment_id": "",
-      "author": "霞姐",
-      "content": "万董，什么时候上市？",
-      "likes": 1,
-      "created_at": "1789139305",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010818776060790899",
-      "parent_comment_id": "15008388294391699706",
-      "author": "小缪1462",
-      "content": "你没看到吗？上市公司",
-      "likes": 0,
-      "created_at": "1789429041",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -465,18 +381,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15005830881701334535",
-      "parent_comment_id": "",
-      "author": "照现生态6688",
-      "content": "哎，跟着万总投了5个W，不知道什么时候有回报[捂脸]",
-      "likes": 1,
-      "created_at": "1788834438",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15005830604734335262",
       "parent_comment_id": "",
       "author": "陶彩云1...",
@@ -561,18 +465,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15005000793315875940",
-      "parent_comment_id": "",
-      "author": "人生如歌，（平安健康）",
-      "content": "着急也不行啊，只有等了",
-      "likes": 1,
-      "created_at": "1788735484",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003939739934265024",
       "parent_comment_id": "",
       "author": "程浩",
@@ -595,7 +487,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -841,7 +733,7 @@
       "platform": "channels",
       "comment_id": "15001706690017890788",
       "parent_comment_id": "",
-      "author": "💜芯芯💜",
+      "author": "[emoji]芯芯[emoji]",
       "content": "人生赢家[强][强][强][强][强][强]历害",
       "likes": 0,
       "created_at": "1788342796",
@@ -1088,84 +980,32 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006840853252409611",
-      "parent_comment_id": "",
-      "author": "燕楠敏君",
-      "content": "可笑可恨",
-      "likes": 0,
-      "created_at": "1788954836",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15005368704230628444",
-      "parent_comment_id": "",
-      "author": "贾维伦",
-      "content": "五个孩子五个爹",
-      "likes": 1,
-      "created_at": "1788779342",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 88,
-  "reply_count": 4,
+  "primary_count": 78,
+  "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面赞美和祝福为主，同时包含多条对上市进展的质疑、催促和失望情绪，以及个别贬损和诽谤性言论。",
+    "overall": "本批评论整体以正面情绪为主，包含大量赞美与祝福，另有部分中性提问和调侃，负面评论较少，主要涉及催促上市或对承诺的依赖。",
     "negatives": [
       {
-        "number": 14,
-        "reason": "质疑进展，催促结果"
+        "number": 2,
+        "reason": "催促上市，表达期盼和质疑"
       },
       {
-        "number": 15,
-        "reason": "质疑上市进展"
+        "number": 3,
+        "reason": "将安度晚年寄托于万总，隐含对承诺的依赖和催促"
       },
       {
-        "number": 21,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 24,
-        "reason": "赞美后质疑上市进展"
-      },
-      {
-        "number": 27,
-        "reason": "表达失望和无奈，质疑上市"
-      },
-      {
-        "number": 30,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 39,
-        "reason": "表达失望和质疑回报"
-      },
-      {
-        "number": 47,
-        "reason": "表达无奈和失望"
-      },
-      {
-        "number": 91,
-        "reason": "贬损嘲讽"
-      },
-      {
-        "number": 92,
-        "reason": "恶意诽谤"
+        "number": 6,
+        "reason": "将安度晚年寄托于万总，隐含对承诺的依赖和催促"
       }
     ],
-    "positive_count": 60,
-    "neutral_count": 21,
-    "analyzed_count": 91,
+    "positive_count": 59,
+    "neutral_count": 18,
+    "analyzed_count": 80,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
