@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15008107082354657823",
-  "started_at": 1796198737,
-  "completed_at": 1796198739,
+  "started_at": 1796291417,
+  "completed_at": 1796291435,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -11,7 +11,7 @@
       "platform": "channels",
       "comment_id": "15008112355360512151",
       "parent_comment_id": "",
-      "author": "🌻天使的翅膀🌻",
+      "author": "[emoji]天使的翅膀[emoji]",
       "content": "不在乎别人的眼光，朝着自己的目标努力奋斗/::D/::D/::D/::D/::D/::D[666][666][666][666][666][666][666][666][666]",
       "likes": 3,
       "created_at": "1789106411",
@@ -55,7 +55,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "资源地址不可用"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -179,7 +179,7 @@
       "platform": "channels",
       "comment_id": "15008111663096207528",
       "parent_comment_id": "",
-      "author": "🌻天使的翅膀🌻",
+      "author": "[emoji]天使的翅膀[emoji]",
       "content": "是的！我的榜样！将来的某天我会和你一样站在大舞台上，让国人刮目相看！加油！/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong[Worship][Worship][Worship][Worship][Worship][Worship][Worship][Worship]",
       "likes": 2,
       "created_at": "1789106328",
@@ -206,7 +206,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论均为正面赞美、支持或祝福，无负面内容。",
+    "overall": "所有评论均为正面赞美、鼓励与祝福，无负面或中性内容。",
     "negatives": [],
     "positive_count": 14,
     "neutral_count": 0,
