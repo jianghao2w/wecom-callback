@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9156206677048040809292243",
-  "started_at": 1796194848,
-  "completed_at": 1796194856,
+  "started_at": 1796276011,
+  "completed_at": 1796276031,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -91,7 +91,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -364,10 +364,59 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以表情点赞和调侃为主，多数为正面支持或中性陈述，无明显负面评论。整体情感倾向积极，正面评论10条，中性评论18条，负面评论0条。",
-    "negatives": [],
-    "positive_count": 10,
-    "neutral_count": 18,
+    "overall": "本批评论共28条，其中正面9条、中性7条、负面12条。正面评论多为表情支持或直接鼓励；负面评论集中嘲讽董事长身份、气质和视频内容，如暗示身份造假、像美发师、演技好等；中性评论包括普通提问和含义不明的笑声。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "嘲讽视频内容搞笑"
+      },
+      {
+        "number": 2,
+        "reason": "用捂脸表情嘲讽博士后身份"
+      },
+      {
+        "number": 4,
+        "reason": "暗示身份是装的，讽刺"
+      },
+      {
+        "number": 8,
+        "reason": "用捂脸表情暗示一天200块钱，嘲讽"
+      },
+      {
+        "number": 10,
+        "reason": "质疑博士后身份，嘲讽"
+      },
+      {
+        "number": 12,
+        "reason": "反讽人才，嘲讽"
+      },
+      {
+        "number": 14,
+        "reason": "讽刺演技好，暗示做作"
+      },
+      {
+        "number": 15,
+        "reason": "嘲讽式互动，暗示表演"
+      },
+      {
+        "number": 16,
+        "reason": "用托尼老师称呼嘲讽像美发师"
+      },
+      {
+        "number": 19,
+        "reason": "用哈亚木嘲讽董事长身份"
+      },
+      {
+        "number": 20,
+        "reason": "嘲讽像美发店总监"
+      },
+      {
+        "number": 23,
+        "reason": "嘲讽气质需要沉淀"
+      }
+    ],
+    "positive_count": 9,
+    "neutral_count": 7,
     "analyzed_count": 28,
     "classification_valid": true,
     "themes": [],
