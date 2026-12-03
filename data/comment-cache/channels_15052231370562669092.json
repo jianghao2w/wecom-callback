@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15052231370562669092",
-  "started_at": 1796201077,
-  "completed_at": 1796201095,
+  "started_at": 1796289797,
+  "completed_at": 1796289815,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -13,11 +13,11 @@
       "parent_comment_id": "",
       "author": "invisible4286",
       "content": "啥时候敲钟[捂脸]",
-      "likes": 30,
+      "likes": 32,
       "created_at": "1794409519",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 5
+      "replies": 3
     },
     {
       "platform": "channels",
@@ -27,18 +27,6 @@
       "content": "十一月十八号",
       "likes": 11,
       "created_at": "1794448879",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067601173791706017",
-      "parent_comment_id": "15052598047709399262",
-      "author": "龙城划划线",
-      "content": "说18号，又没说哪个月，哪一年哈哈",
-      "likes": 0,
-      "created_at": "1796198031",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -63,18 +51,6 @@
       "content": "十八号了",
       "likes": 1,
       "created_at": "1795093661",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067064292856503748",
-      "parent_comment_id": "15052598047709399262",
-      "author": "半山",
-      "content": "今天1号",
-      "likes": 0,
-      "created_at": "1796134029",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -231,18 +207,6 @@
       "content": "呵呵/::)",
       "likes": 0,
       "created_at": "1794922136",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15054581501393701105",
-      "parent_comment_id": "",
-      "author": "阿静8280",
-      "content": "[抠鼻][抠鼻][抠鼻]",
-      "likes": 0,
-      "created_at": "1794645965",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -463,18 +427,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15052437402466261040",
-      "parent_comment_id": "",
-      "author": "卢金莲",
-      "content": "什么时候上市哈？",
-      "likes": 1,
-      "created_at": "1794390368",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15052378523863158063",
       "parent_comment_id": "",
       "author": "我们身边的健康小故事",
@@ -558,82 +510,70 @@
       "replies": 0
     }
   ],
-  "primary_count": 36,
-  "reply_count": 9,
+  "primary_count": 34,
+  "reply_count": 7,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "评论围绕“敲钟上市”话题，整体情绪偏负面，以催促、质疑和嘲讽为主；同时存在对董事长健美与自律的正面赞美，另有少量普通提问与表情陈述。",
+    "overall": "本批评论围绕董事长健美形象和公司上市敲钟承诺展开。部分评论赞美董事长自律和状态，表达支持；但大量评论催促敲钟、质疑上市进展和真实性，带有嘲讽和失望情绪，整体负面倾向明显。分类计数显示正面18条、中性10条、负面13条。",
     "negatives": [
       {
         "number": 1,
-        "reason": "以捂脸表情追问敲钟，含催促与质疑意味"
+        "reason": "催促敲钟，质疑公司上市进展"
       },
       {
         "number": 3,
-        "reason": "嘲讽上市日期含糊、迟迟不敲钟"
+        "reason": "期待看如何应对，带有质疑和嘲讽意味"
       },
       {
-        "number": 5,
-        "reason": "暗示18号已到却未敲钟，含催促质疑"
+        "number": 4,
+        "reason": "强调18号已到，暗示未敲钟，质疑进展"
       },
       {
         "number": 6,
-        "reason": "以“今天1号”暗讽日期说法，含嘲讽"
+        "reason": "强调18号已到，暗示未敲钟，质疑进展"
       },
       {
-        "number": 8,
-        "reason": "以捂脸重复“18号了”，暗讽未敲钟"
+        "number": 9,
+        "reason": "质疑上市真实性，要求提供材料，表达不信任"
       },
       {
         "number": 11,
-        "reason": "质疑上市真实性，要求出示辅导材料"
+        "reason": "引用他人言论，带有嘲讽意味"
       },
       {
-        "number": 13,
-        "reason": "以狗头表情嘲讽其自比马云"
+        "number": 12,
+        "reason": "质疑18号未敲钟，表达失望"
       },
       {
-        "number": 14,
-        "reason": "反问18号钟没敲响，含嘲讽质疑"
+        "number": 16,
+        "reason": "催促敲钟，质疑进展"
       },
       {
-        "number": 18,
-        "reason": "催促并质疑敲钟进展"
+        "number": 17,
+        "reason": "呵呵表达嘲讽和质疑"
       },
       {
-        "number": 19,
-        "reason": "“呵呵”含嘲讽意味"
+        "number": 33,
+        "reason": "催促敲钟，质疑上市进展"
       },
       {
-        "number": 20,
-        "reason": "抠鼻表情含轻蔑嘲讽"
-      },
-      {
-        "number": 36,
-        "reason": "以呲牙表情追问敲钟，含催促质疑"
+        "number": 37,
+        "reason": "嘲讽自己叫自己董事长，表达贬损"
       },
       {
         "number": 38,
-        "reason": "追问上市时间，含催促质疑"
+        "reason": "提醒18号，暗示敲钟承诺，质疑进展"
       },
       {
         "number": 41,
-        "reason": "嘲讽其自称董事长"
-      },
-      {
-        "number": 42,
-        "reason": "提醒18号，暗含催促质疑"
-      },
-      {
-        "number": 45,
-        "reason": "反问钟还敲不敲，含催促质疑"
+        "reason": "催促敲钟，质疑是否还会敲钟"
       }
     ],
     "positive_count": 18,
-    "neutral_count": 11,
-    "analyzed_count": 45,
+    "neutral_count": 10,
+    "analyzed_count": 41,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
