@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9319036262684412907062626",
-  "started_at": 1796195261,
-  "completed_at": 1796195274,
+  "started_at": 1796276971,
+  "completed_at": 1796276991,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15006713259163061399",
-      "parent_comment_id": "",
-      "author": "独曲wany0u",
-      "content": "好长时间了没消息了，是真的吗",
-      "likes": 7,
-      "created_at": "1788939626",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15005921740831856707",
@@ -123,18 +111,6 @@
       "content": "很棒万董[强][强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1789031027",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007468324112042204",
-      "parent_comment_id": "",
-      "author": "张晓明",
-      "content": "上市上市上市让我们过上好日子[合十][合十][合十][合十][合十][合十][合十][合十][合十][合十][合十][合十]",
-      "likes": 0,
-      "created_at": "1789029636",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -267,18 +243,6 @@
       "content": "加油万总",
       "likes": 0,
       "created_at": "1788956458",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006846349349293012",
-      "parent_comment_id": "",
-      "author": "心平气和",
-      "content": "万总你好，什么时候咱公司上市了，我什么不知道呢[捂脸][捂脸][捂脸][呲牙][呲牙]",
-      "likes": 0,
-      "created_at": "1788955491",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -487,7 +451,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -694,30 +658,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 54,
+  "primary_count": 51,
   "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪偏正面，以点赞表情和正面鼓励为主，多为投资者表达祝福与期待；少数质疑上市进展、催促或嘲讽的评论为负面，其余提问和简短陈述为中性。分类计数：正面34条、中性20条、负面3条。",
+    "overall": "本批评论整体以正面赞美和支持为主，多数使用[强]等表情表达鼓励；部分评论涉及投资和上市询问，其中一条催促上市变现判为负面，其余中性。统计结果为正面34条、中性19条、负面1条。",
     "negatives": [
       {
-        "number": 1,
-        "reason": "质疑长时间没消息，含不信任与催促意味"
-      },
-      {
-        "number": 11,
-        "reason": "反复催促上市，含催促与施压意味"
-      },
-      {
-        "number": 23,
-        "reason": "质疑上市消息，含嘲讽与不满"
+        "number": 2,
+        "reason": "催促上市变现，质疑公司进展"
       }
     ],
     "positive_count": 34,
-    "neutral_count": 20,
-    "analyzed_count": 57,
+    "neutral_count": 19,
+    "analyzed_count": 54,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
