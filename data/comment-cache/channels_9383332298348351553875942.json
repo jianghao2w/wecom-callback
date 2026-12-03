@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9383332298348351553875942",
-  "started_at": 1796194736,
-  "completed_at": 1796194747,
+  "started_at": 1796275711,
+  "completed_at": 1796275728,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -194,10 +194,19 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以点赞表情为主，整体情绪积极；仅有一条普通提问和两条含义不明的陈述，无负面评论。共计15条，其中正面12条、中性3条、负面0条。",
-    "negatives": [],
-    "positive_count": 12,
-    "neutral_count": 3,
+    "overall": "本批评论整体以正面支持为主，多数为点赞表情；少数评论对“上市公司”身份提出质疑或反讽，属负面；其余为中性陈述。总计正面11条、中性2条、负面2条。",
+    "negatives": [
+      {
+        "number": 1,
+        "reason": "质疑上市公司真实性，追问在哪里上市，含质疑倾向"
+      },
+      {
+        "number": 6,
+        "reason": "“上市了人人皆知”结合语境为反讽质疑上市真实性"
+      }
+    ],
+    "positive_count": 11,
+    "neutral_count": 2,
     "analyzed_count": 15,
     "classification_valid": true,
     "themes": [],
