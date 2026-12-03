@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15058846813045721612",
-  "started_at": 1796200657,
-  "completed_at": 1796200677,
+  "started_at": 1796289319,
+  "completed_at": 1796289338,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -13,7 +13,7 @@
       "parent_comment_id": "",
       "author": "周丽君6059",
       "content": "现在什么情况？原来的期权还有用吗？",
-      "likes": 7,
+      "likes": 8,
       "created_at": "1795164946",
       "content_unavailable": false,
       "media_only": false,
@@ -39,6 +39,42 @@
       "content": "我们家人们跟着上市公司（万全通）是一个好榜样，家人们一起为你点赞！[合十][合十][合十][合十][合十][爱心][爱心][爱心][爱心][爱心]。",
       "likes": 5,
       "created_at": "1795159700",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068083418330564914",
+      "parent_comment_id": "",
+      "author": "飞天侠",
+      "content": "先说明一下11/18在哪个交易所敲钟的",
+      "likes": 1,
+      "created_at": "1796255519",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068298119542217424",
+      "parent_comment_id": "15068083418330564914",
+      "author": "王景胜",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1796281113",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068064090276825897",
+      "parent_comment_id": "",
+      "author": "oOcean",
+      "content": "上市是个好日子",
+      "likes": 0,
+      "created_at": "1796253215",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -583,26 +619,31 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "黄色像素表情半睁眼张嘴笑并带汗滴，评论为空，视频文案为团队鼓劲打气，无明确讽刺或负面指向。"
     }
   ],
-  "primary_count": 47,
-  "reply_count": 1,
+  "primary_count": 49,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，绝大多数为点赞、加油、感恩等正面支持表达，少数为简单应答或含义不明的表情，无负面内容。",
-    "negatives": [],
-    "positive_count": 39,
-    "neutral_count": 8,
-    "analyzed_count": 47,
+    "overall": "本批评论整体情绪高度正面，共44条正面、6条中性、1条负面。正面评论多为点赞、鼓励和感谢；中性评论主要是含义不明的表情；负面评论则质疑上市承诺。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "质疑敲钟交易所，隐含对上市承诺的怀疑"
+      }
+    ],
+    "positive_count": 44,
+    "neutral_count": 6,
+    "analyzed_count": 51,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "人心齐 泰山移 稳住心态，属于我们的好日子来了，相信团队 相信方向，静待这份惊喜到来！！！#万全通 #新健康运动 #健康运动",
