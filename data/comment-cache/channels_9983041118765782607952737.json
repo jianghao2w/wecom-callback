@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9983041118765782607952737",
-  "started_at": 1796195144,
-  "completed_at": 1796195172,
+  "started_at": 1796276791,
+  "completed_at": 1796276811,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,66 +15,6 @@
       "content": "从来就没有忘过",
       "likes": 5,
       "created_at": "1789377864",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006116192190466585",
-      "parent_comment_id": "",
-      "author": "佳曦紫薇银河",
-      "content": "上市了？啥时候上市了",
-      "likes": 10,
-      "created_at": "1788868450",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 3
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15039553481462516890",
-      "parent_comment_id": "15006116192190466585",
-      "author": "。",
-      "content": "上市场公司",
-      "likes": 0,
-      "created_at": "1792854485",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006739072728176826",
-      "parent_comment_id": "15006116192190466585",
-      "author": "万炁堂四川",
-      "content": "11月份上市，你们光在叫，为什么不回公看一下，公司发展的这么好",
-      "likes": 2,
-      "created_at": "1788942703",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15039551702955134495",
-      "parent_comment_id": "15006116192190466585",
-      "author": "西德姆&通力  电梯 林河",
-      "content": "纳斯达克？",
-      "likes": 0,
-      "created_at": "1792854273",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006103012226571032",
-      "parent_comment_id": "",
-      "author": "G-LM",
-      "content": "也太高调了吧",
-      "likes": 9,
-      "created_at": "1788866879",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -105,72 +45,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15006113863995759234",
-      "parent_comment_id": "",
-      "author": "京城小龙女",
-      "content": "哪上市了",
-      "likes": 6,
-      "created_at": "1788868172",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010375734872053936",
-      "parent_comment_id": "",
-      "author": "清洋",
-      "content": "万总啊，天天看你的视频，总是秀肌肉，肌肉秀多了有好处啊，我们的股东都急死",
-      "likes": 4,
-      "created_at": "1789376227",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010389032555514361",
-      "parent_comment_id": "15010375734872053936",
-      "author": "万董健身日记",
-      "content": "很快就有反馈le/::D",
-      "likes": 1,
-      "created_at": "1789377812",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15006540331766257900",
       "parent_comment_id": "",
       "author": "缪缪9821",
       "content": "股票代码多少",
       "likes": 4,
       "created_at": "1788919011",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006505131189999772",
-      "parent_comment_id": "",
-      "author": "年年有余",
-      "content": "怎么上市了？[捂脸]",
-      "likes": 4,
-      "created_at": "1788914815",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006503429126097723",
-      "parent_comment_id": "",
-      "author": "雨璐（威海地产丁店长）",
-      "content": "这么开心，你钱就有希望了",
-      "likes": 4,
-      "created_at": "1788914612",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -201,51 +81,53 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15008069820857129054",
+      "comment_id": "15006899838426090066",
       "parent_comment_id": "",
-      "author": "徐建凤",
-      "content": "等到上市的那天。才来发这个场景。",
+      "author": "诗酒&田园",
+      "content": "哪个上市公司？",
       "likes": 3,
-      "created_at": "1789101340",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15008690340064464003",
-      "parent_comment_id": "15008069820857129054",
-      "author": "yhq739722767yhq",
-      "content": "[强]",
-      "likes": 0,
-      "created_at": "1789175312",
+      "created_at": "1788961868",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
     },
     {
       "platform": "channels",
-      "comment_id": "15008003098314804159",
+      "comment_id": "15006060252728135424",
       "parent_comment_id": "",
-      "author": "袁梦76876",
-      "content": "打鸡血[捂脸]",
+      "author": "祭酒",
+      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
       "likes": 3,
-      "created_at": "1789093386",
+      "created_at": "1788861781",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
     },
     {
       "platform": "channels",
-      "comment_id": "15008002743611165627",
+      "comment_id": "15006059548412219098",
       "parent_comment_id": "",
-      "author": "袁梦76876",
-      "content": "什么时候上市了",
+      "author": "祭酒",
+      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
       "likes": 3,
-      "created_at": "1789093344",
+      "created_at": "1788861697",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15006055325273955194",
+      "parent_comment_id": "",
+      "author": "珍妮[emoji] [玫瑰]",
+      "content": "[动画表情]",
+      "likes": 3,
+      "created_at": "1788861194",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -255,18 +137,6 @@
       "content": "看看万总高兴的像个小孩子。感恩公司，感恩万董。[合十][合十][合十]",
       "likes": 0,
       "created_at": "1792844474",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15039445651837487476",
-      "parent_comment_id": "",
-      "author": "柯",
-      "content": "是不是在所谓的纳斯达克",
-      "likes": 0,
-      "created_at": "1792841631",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -291,30 +161,6 @@
       "content": "这是我哥马克斯",
       "likes": 0,
       "created_at": "1792528263",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15036109319761889585",
-      "parent_comment_id": "",
-      "author": "勇于...",
-      "content": "笑死🤣",
-      "likes": 0,
-      "created_at": "1792443909",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035248004876802118",
-      "parent_comment_id": "",
-      "author": "奋斗不止邓",
-      "content": "现在还是开心的",
-      "likes": 0,
-      "created_at": "1792341232",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -351,18 +197,6 @@
       "content": "哦豁，这个冬天不太冷",
       "likes": 0,
       "created_at": "1791533231",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15028240208345369162",
-      "parent_comment_id": "",
-      "author": "鼠标",
-      "content": "[Facepalm][Facepalm]",
-      "likes": 0,
-      "created_at": "1791505838",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -441,18 +275,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15015355020740070662",
-      "parent_comment_id": "",
-      "author": "杜",
-      "content": "好久没看到直销场面了[捂脸]",
-      "likes": 1,
-      "created_at": "1789969804",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15014483504936656159",
       "parent_comment_id": "",
       "author": "孙",
@@ -489,21 +311,9 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15014051686770023289",
-      "parent_comment_id": "",
-      "author": "美玲2779",
-      "content": "服了",
-      "likes": 0,
-      "created_at": "1789814434",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15013913889322244447",
       "parent_comment_id": "",
-      "author": "品茶：品人生[膜拜] [膜拜] [膜拜] [玫瑰]",
+      "author": "品茶：品人生🙏 🙏 🙏 🌹",
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1789798008",
@@ -543,18 +353,6 @@
       "content": "肯定会的/:heart",
       "likes": 0,
       "created_at": "1789711877",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15012551496147213567",
-      "parent_comment_id": "",
-      "author": "太行",
-      "content": "起高楼宴宾客",
-      "likes": 0,
-      "created_at": "1789635598",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -645,48 +443,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15010150626246728388",
-      "parent_comment_id": "",
-      "author": "陈艳～中医体质调理",
-      "content": "我们的钱能回来吗",
-      "likes": 2,
-      "created_at": "1789349392",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010390328440064503",
-      "parent_comment_id": "15010150626246728388",
-      "author": "万董健身日记",
-      "content": "很快就有反馈了",
-      "likes": 2,
-      "created_at": "1789377966",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15010148063194127252",
       "parent_comment_id": "",
       "author": "咖啡",
       "content": "这样的公司，跟的也是应该的[合十][捂脸]",
       "likes": 0,
       "created_at": "1789349086",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010142648340253903",
-      "parent_comment_id": "",
-      "author": "WUmh行者",
-      "content": "宝气",
-      "likes": 0,
-      "created_at": "1789348441",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -765,48 +527,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15008994549283167442",
-      "parent_comment_id": "",
-      "author": "云淡风轻",
-      "content": "呵呵[偷笑]",
-      "likes": 0,
-      "created_at": "1789211577",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15008814412699338813",
-      "parent_comment_id": "",
-      "author": "记忆无边李淑青",
-      "content": "上市了吗？",
-      "likes": 0,
-      "created_at": "1789190103",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15008790751101721651",
       "parent_comment_id": "",
       "author": "用户1317359011",
       "content": "自己成功了",
       "likes": 0,
       "created_at": "1789187282",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15008746537218349602",
-      "parent_comment_id": "",
-      "author": "吉祥彩云8468",
-      "content": "啥时候股东拿分红米",
-      "likes": 2,
-      "created_at": "1789182011",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -855,18 +581,6 @@
       "content": "加油加油",
       "likes": 0,
       "created_at": "1789137932",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15008305787333384844",
-      "parent_comment_id": "",
-      "author": "五行缺肉难瘦",
-      "content": "上市公司董事长？什么公司啊？什么时候上市的？在哪上市的？市值多少？",
-      "likes": 2,
-      "created_at": "1789129470",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -955,19 +669,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007654034365422933",
-      "parent_comment_id": "",
-      "author": "祖龍君ZQ",
-      "content": "哪个板？某地区交易所吗？",
-      "likes": 2,
-      "created_at": "1789051775",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1007,18 +709,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15007442029650840562",
-      "parent_comment_id": "",
-      "author": "杰学长MrHuang",
-      "content": "为啥不光膀子？",
-      "likes": 0,
-      "created_at": "1789026502",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15007157109521975703",
       "parent_comment_id": "",
       "author": "年青到老不是梦",
@@ -1043,18 +733,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15006899838426090066",
-      "parent_comment_id": "",
-      "author": "诗酒&田园",
-      "content": "哪个上市公司？",
-      "likes": 3,
-      "created_at": "1788961868",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15006882590417886505",
       "parent_comment_id": "",
       "author": "贺春玲1025",
@@ -1073,18 +751,6 @@
       "content": "[强][强][强]",
       "likes": 1,
       "created_at": "1788958939",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006820659393534081",
-      "parent_comment_id": "",
-      "author": "帅觉",
-      "content": "什么嘛",
-      "likes": 2,
-      "created_at": "1788952429",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1137,7 +803,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1171,18 +837,6 @@
       "content": "为万总点赞！[强][强][强][强][强][强][强][强][强][强]",
       "likes": 1,
       "created_at": "1788928619",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006583206917310643",
-      "parent_comment_id": "",
-      "author": "东方笑笑生",
-      "content": "打鸡血的",
-      "likes": 3,
-      "created_at": "1788924122",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1405,18 +1059,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15006121707288926429",
-      "parent_comment_id": "",
-      "author": "心态常乐",
-      "content": "也许万总心里🈶底了[捂脸][呲牙][呲牙][呲牙][呲牙][呲牙][呲牙][呲牙]才这么高调",
-      "likes": 2,
-      "created_at": "1788869107",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15006117704111167861",
       "parent_comment_id": "",
       "author": "何玲芳",
@@ -1439,7 +1081,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1461,56 +1103,6 @@
       "content": "激情可嘉[强]",
       "likes": 1,
       "created_at": "1788867064",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006060252728135424",
-      "parent_comment_id": "",
-      "author": "祭酒",
-      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
-      "likes": 3,
-      "created_at": "1788861781",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006059548412219098",
-      "parent_comment_id": "",
-      "author": "祭酒",
-      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
-      "likes": 3,
-      "created_at": "1788861697",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006055325273955194",
-      "parent_comment_id": "",
-      "author": "珍妮[emoji] [玫瑰]",
-      "content": "[动画表情]",
-      "likes": 3,
-      "created_at": "1788861194",
-      "content_unavailable": true,
-      "media_only": true,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15034099484571142334",
-      "parent_comment_id": "",
-      "author": "豐",
-      "content": "屁！[捂脸]",
-      "likes": 0,
-      "created_at": "1792204318",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1541,72 +1133,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15006890289259420267",
-      "parent_comment_id": "",
-      "author": "辉仪瑶茹",
-      "content": "[捂脸][捂脸][捂脸]好肉酸",
-      "likes": 1,
-      "created_at": "1788960729",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006537634307513817",
-      "parent_comment_id": "",
-      "author": "不忘初心",
-      "content": "堂堂董事长整体跟个猴一样",
-      "likes": 4,
-      "created_at": "1788918690",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007228260578232824",
-      "parent_comment_id": "15006537634307513817",
-      "author": "万董健身日记",
-      "content": "那是我们董事长 身强力壮 55岁还可以保持20岁的状态",
-      "likes": 2,
-      "created_at": "1789001019",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15006509946850450264",
       "parent_comment_id": "",
       "author": "王波5097",
       "content": "打鸡血[偷笑]",
       "likes": 3,
       "created_at": "1788915389",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006188620186717173",
-      "parent_comment_id": "",
-      "author": "トウサマ",
-      "content": "跳梁[强]",
-      "likes": 3,
-      "created_at": "1788877084",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006153220034399040",
-      "parent_comment_id": "",
-      "author": "宁静致远",
-      "content": "[吐][吐][吐][吐][吐]",
-      "likes": 0,
-      "created_at": "1788872864",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1624,146 +1156,30 @@
       "replies": 0
     }
   ],
-  "primary_count": 125,
-  "reply_count": 9,
+  "primary_count": 93,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "总体来看，评论情绪分化明显，正面、中性、负面数量接近（正面66、中性32、负面32）。正面评论表达赞美、感恩和支持；负面情绪集中在上市真实性、分红催促及对董事长和高调行为的贬损嘲讽；中性评论多为表情和简短口语等含义不明的表达。",
+    "overall": "本批评论整体以正面情绪为主，包含大量表情符号表达的赞美与鼓励；中性评论多为普通提问或含义不明；负面评论数量很少，主要使用“乐极生悲”“打鸡血”等表达讽刺或负面预期。",
     "negatives": [
       {
-        "number": 2,
-        "reason": "质疑上市真实性"
+        "number": 92,
+        "reason": "用乐极生悲表达负面预期"
       },
       {
-        "number": 6,
-        "reason": "批评高调"
+        "number": 94,
+        "reason": "用打鸡血讽刺"
       },
       {
-        "number": 9,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 10,
-        "reason": "表达股东焦急，质疑秀肌肉"
-      },
-      {
-        "number": 13,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 14,
-        "reason": "嘲讽语气"
-      },
-      {
-        "number": 17,
-        "reason": "质疑上市时间"
-      },
-      {
-        "number": 19,
-        "reason": "嘲讽打鸡血"
-      },
-      {
-        "number": 20,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 22,
-        "reason": "质疑上市地点"
-      },
-      {
-        "number": 25,
-        "reason": "嘲讽"
-      },
-      {
-        "number": 26,
-        "reason": "暗示未来可能不开心"
-      },
-      {
-        "number": 30,
-        "reason": "负面表情"
-      },
-      {
-        "number": 37,
-        "reason": "嘲讽直销场面"
-      },
-      {
-        "number": 41,
-        "reason": "表达无奈"
-      },
-      {
-        "number": 46,
-        "reason": "引用诗句暗示可能崩塌"
-      },
-      {
-        "number": 54,
-        "reason": "质疑资金返还"
-      },
-      {
-        "number": 57,
-        "reason": "贬损性词语"
-      },
-      {
-        "number": 64,
-        "reason": "嘲讽语气"
-      },
-      {
-        "number": 65,
-        "reason": "质疑上市"
-      },
-      {
-        "number": 67,
-        "reason": "催促分红"
-      },
-      {
-        "number": 72,
-        "reason": "连续质疑上市信息"
-      },
-      {
-        "number": 80,
-        "reason": "质疑上市板块"
-      },
-      {
-        "number": 84,
-        "reason": "嘲讽调侃"
-      },
-      {
-        "number": 90,
-        "reason": "表达不满"
-      },
-      {
-        "number": 98,
-        "reason": "嘲讽打鸡血"
-      },
-      {
-        "number": 117,
-        "reason": "质疑高调"
-      },
-      {
-        "number": 125,
-        "reason": "“屁！”为粗俗否定用语，含贬损"
-      },
-      {
-        "number": 128,
-        "reason": "“好肉酸”为贬损嘲讽"
-      },
-      {
-        "number": 129,
-        "reason": "将董事长比作猴，属人身贬损"
-      },
-      {
-        "number": 132,
-        "reason": "“跳梁”暗指跳梁小丑，属贬损"
-      },
-      {
-        "number": 133,
-        "reason": "连续呕吐表情，表达厌恶贬损"
+        "number": 95,
+        "reason": "用乐极生悲表达负面预期"
       }
     ],
-    "positive_count": 66,
-    "neutral_count": 32,
-    "analyzed_count": 130,
+    "positive_count": 60,
+    "neutral_count": 28,
+    "analyzed_count": 91,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
