@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15000592718152403459",
-  "started_at": 1796199457,
-  "completed_at": 1796199474,
+  "started_at": 1796292137,
+  "completed_at": 1796292155,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -218,10 +218,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞和爱心表情为主，普遍表达支持与赞美；仅有一条含义不明判为中性，无负面评论。",
-    "negatives": [],
+    "overall": "本批评论绝大多数为点赞表情，表达对健美付出与万董的肯定支持，仅一条“不知所谓”含贬损意味，整体以正面为主。",
+    "negatives": [
+      {
+        "number": 12,
+        "reason": "“不知所谓”贬损作品内容不知所云"
+      }
+    ],
     "positive_count": 16,
-    "neutral_count": 1,
+    "neutral_count": 0,
     "analyzed_count": 17,
     "classification_valid": true,
     "themes": [],
