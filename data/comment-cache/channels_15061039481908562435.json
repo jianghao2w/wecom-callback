@@ -1,9 +1,9 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15061039481908562435",
-  "started_at": 1796280257,
-  "completed_at": 1796200614,
+  "started_at": 1796289139,
+  "completed_at": 1796289157,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -229,7 +229,7 @@
       "parent_comment_id": "",
       "author": "何玲芳",
       "content": "[强][强][强][爱心][爱心][爱心][福][福][福]",
-      "likes": 1,
+      "likes": 2,
       "created_at": "1795432850",
       "content_unavailable": false,
       "media_only": false,
@@ -420,7 +420,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞表情和明确赞美支持为主，共26条正面评论；另有7条为普通提问或含义不明的表情，属中性；无任何负面评论。",
+    "overall": "本批评论以正面支持为主，多数为点赞表情或明确鼓励赞美；少数中性提问或含义不明；无负面评论。",
     "negatives": [],
     "positive_count": 26,
     "neutral_count": 7,
@@ -435,6 +435,5 @@
     "description": "同心聚力 同心同行，方向坚定 步履不停，所有努力都不会白费，不必被负面声音影响！！！！#万全通 #新健康运动 #健康运动 ",
     "create_time": 1795415816,
     "account_name": "万董健身日记"
-  },
-  "error": "Locator.screenshot: Timeout 1990ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
+  }
 }
