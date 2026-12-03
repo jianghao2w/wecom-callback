@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15053763208703380001",
-  "started_at": 1796197356,
-  "completed_at": 1796197375,
+  "started_at": 1796289677,
+  "completed_at": 1796289694,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -242,18 +242,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058153498151292229",
-      "parent_comment_id": "",
-      "author": "银川原始点疗法",
-      "content": "啥情况？敲钟了吗？",
-      "likes": 0,
-      "created_at": "1795071780",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15058008031790762872",
       "parent_comment_id": "",
       "author": "张兆顺",
@@ -456,7 +444,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "评论用四个“一”字成语接龙并配动画表情，与画面“感恩在心”及励志文案无明显关联，含义不清"
     },
     {
@@ -733,7 +721,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -748,22 +736,42 @@
       "replies": 0
     }
   ],
-  "primary_count": 57,
+  "primary_count": 56,
   "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，共46条正面评论，多数表达对万总和公司上市的期待与鼓励；中性评论12条，多为提问或陈述；负面评论1条，质疑敲钟进展。",
+    "overall": "本批评论整体以正面支持为主，多数表达对万总及公司上市的期待和鼓励；少数评论对上市承诺提出质疑或催促，判为负面；个别陈述和提问无明确倾向，判为中性。分类计数为正面46条、中性6条、负面6条。",
     "negatives": [
       {
-        "number": 20,
-        "reason": "质疑敲钟进展"
+        "number": 6,
+        "reason": "质疑上市真假，隐含对承诺的怀疑"
+      },
+      {
+        "number": 7,
+        "reason": "提及敲钟上市，结合语境带有质疑或催促意味"
+      },
+      {
+        "number": 8,
+        "reason": "声称今天上市，结合语境可能为反讽或质疑"
+      },
+      {
+        "number": 10,
+        "reason": "提及真相，隐含对承诺的质疑"
+      },
+      {
+        "number": 13,
+        "reason": "质疑上市日期，隐含对承诺的怀疑"
+      },
+      {
+        "number": 29,
+        "reason": "质问明天18号怎么说，隐含对承诺的质疑"
       }
     ],
     "positive_count": 46,
-    "neutral_count": 12,
-    "analyzed_count": 59,
+    "neutral_count": 6,
+    "analyzed_count": 58,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
