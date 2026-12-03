@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9897973407015641693567383",
-  "started_at": 1796194400,
-  "completed_at": 1796194469,
+  "started_at": 1796275291,
+  "completed_at": 1796275313,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -17,7 +17,7 @@
       "created_at": "1791756360",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 11
+      "replies": 7
     },
     {
       "platform": "channels",
@@ -45,18 +45,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15031309485780045152",
-      "parent_comment_id": "15030341742644763982",
-      "author": "YALX",
-      "content": "先打点关系才能修路[捂脸]",
-      "likes": 5,
-      "created_at": "1791871724",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15031265227030662094",
       "parent_comment_id": "15030341742644763982",
       "author": "工程机械",
@@ -69,36 +57,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15030590566021667334",
-      "parent_comment_id": "15030341742644763982",
-      "author": "A李恒8886",
-      "content": "道路是你想修就能修的？",
-      "likes": 5,
-      "created_at": "1791786022",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030518304273733731",
       "parent_comment_id": "15030341742644763982",
       "author": "「我心飞翔」♪♪♪",
       "content": "这路也可以啊！干嘛要翻新啊？",
       "likes": 0,
       "created_at": "1791777408",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030508273153869857",
-      "parent_comment_id": "15030341742644763982",
-      "author": "奔波路途不忘读书",
-      "content": "你根本不知道[Facepalm]等你真回去修路的时候你就懂了/:strong",
-      "likes": 3,
-      "created_at": "1791776212",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -123,18 +87,6 @@
       "content": "[强][强][强][强]通透",
       "likes": 3,
       "created_at": "1791772439",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030544833636469599",
-      "parent_comment_id": "15030341742644763982",
-      "author": "善and源",
-      "content": "因为我修过的，把我伤了",
-      "likes": 3,
-      "created_at": "1791780571",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -283,7 +235,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -359,33 +311,9 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15030700728656726960",
-      "parent_comment_id": "",
-      "author": "徐家倪",
-      "content": "从没见过要上市的老板这么高调的，何况还没上市[捂脸]还是纳斯达克[捂脸][捂脸][捂脸]",
-      "likes": 7,
-      "created_at": "1791799155",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15039900961400621058",
-      "parent_comment_id": "15030700728656726960",
-      "author": "地瓜",
-      "content": "人家个人介绍里写着是美股上市公司董事局主席，多少留点面子。。[捂脸][捂脸][捂脸]",
-      "likes": 1,
-      "created_at": "1792895908",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030657272531257726",
       "parent_comment_id": "",
-      "author": "董辰伟[emoji]",
+      "author": "董辰伟",
       "content": "是安徽人就对了",
       "likes": 4,
       "created_at": "1791793974",
@@ -419,24 +347,24 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15045524027039682109",
+      "comment_id": "15030523938516311349",
       "parent_comment_id": "",
-      "author": "张哥稳",
-      "content": "刚刚好",
-      "likes": 0,
-      "created_at": "1793566230",
+      "author": "夏庆雨企业环保一站式服务",
+      "content": "肥东哪里的，能说吗",
+      "likes": 4,
+      "created_at": "1791778080",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
     },
     {
       "platform": "channels",
-      "comment_id": "15043865456227388976",
+      "comment_id": "15045524027039682109",
       "parent_comment_id": "",
-      "author": "我就是我",
-      "content": "给近家乡做了什么贡献",
+      "author": "张哥稳",
+      "content": "刚刚好",
       "likes": 0,
-      "created_at": "1793368513",
+      "created_at": "1793566230",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -473,18 +401,6 @@
       "content": "是要为老家做什么贡献吗",
       "likes": 0,
       "created_at": "1793285044",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15042761558256197119",
-      "parent_comment_id": "",
-      "author": "一切完美8098",
-      "content": "是肥东，又能怎样，能不能把我们肥东搞几个项目[撇嘴]",
-      "likes": 0,
-      "created_at": "1793236918",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -533,30 +449,6 @@
       "content": "视频里的主人公是万全通博士，55岁的企业家，公司已在美股上市。他最近还以55岁\"高龄\"跨界参加WFF亚太健身健美冠军赛，拿下了牛仔先生冠军和职业运动员卡，算是位挺传奇的人物。",
       "likes": 0,
       "created_at": "1792937089",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15040145803798322123",
-      "parent_comment_id": "",
-      "author": "牛牛",
-      "content": "我的股权能变现了吗",
-      "likes": 0,
-      "created_at": "1792925096",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15039988917444812170",
-      "parent_comment_id": "",
-      "author": "许小刚6163",
-      "content": "哪家上市公司的董事长？股票代码多少？",
-      "likes": 0,
-      "created_at": "1792906393",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -719,18 +611,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15034862003832561064",
-      "parent_comment_id": "",
-      "author": "老李",
-      "content": "许家印也是董事长！",
-      "likes": 0,
-      "created_at": "1792295217",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15034818261519834182",
       "parent_comment_id": "",
       "author": "杨国平9211",
@@ -741,7 +621,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -781,30 +661,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15034337481917536603",
-      "parent_comment_id": "",
-      "author": "顺风",
-      "content": "干什么好事了？",
-      "likes": 0,
-      "created_at": "1792232690",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15034299523274706314",
-      "parent_comment_id": "",
-      "author": "徐明和",
-      "content": "安徽农村还过着八九年代的生活吗",
-      "likes": 0,
-      "created_at": "1792228165",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15034184410095161055",
       "parent_comment_id": "",
       "author": "冬季中",
@@ -829,18 +685,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15031831238358998160",
-      "parent_comment_id": "",
-      "author": "丹青墨宝7452",
-      "content": "还是搞点钱把老家整整吧",
-      "likes": 0,
-      "created_at": "1791933922",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15031827693300419803",
       "parent_comment_id": "",
       "author": "肥东博芋食品林福传",
@@ -859,18 +703,6 @@
       "content": "肥东早先出来包工头大都发了。",
       "likes": 0,
       "created_at": "1791932480",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031753125889837360",
-      "parent_comment_id": "",
-      "author": "AAA明明4935",
-      "content": "上市[Facepalm]？那个公司",
-      "likes": 0,
-      "created_at": "1791924610",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -931,18 +763,6 @@
       "content": "看来肥东县有发展了/::D",
       "likes": 0,
       "created_at": "1791855787",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031092672945850421",
-      "parent_comment_id": "",
-      "author": "小马哥",
-      "content": "真敢说",
-      "likes": 0,
-      "created_at": "1791845878",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1105,30 +925,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15030627175328061483",
-      "parent_comment_id": "",
-      "author": "用户1759395282",
-      "content": "哪里上市了",
-      "likes": 0,
-      "created_at": "1791790387",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030623667267767836",
-      "parent_comment_id": "",
-      "author": "廖华文",
-      "content": "哪里上市的",
-      "likes": 0,
-      "created_at": "1791789968",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030620733918481336",
       "parent_comment_id": "",
       "author": "玉峰7280",
@@ -1201,36 +997,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15030543004525664764",
-      "parent_comment_id": "",
-      "author": "程书林",
-      "content": "在哪上市的？肥东菜市？",
-      "likes": 2,
-      "created_at": "1791780353",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030537380328769912",
       "parent_comment_id": "",
       "author": "万能钥匙",
       "content": "其实合肥周边好多人在江浙沪当小老板以前都是出去打工的  现在基本上合肥人很少出去打工",
       "likes": 1,
       "created_at": "1791779682",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030523938516311349",
-      "parent_comment_id": "",
-      "author": "夏庆雨企业环保一站式服务",
-      "content": "肥东哪里的，能说吗",
-      "likes": 4,
-      "created_at": "1791778080",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1267,42 +1039,6 @@
       "content": "才二代人",
       "likes": 1,
       "created_at": "1791776937",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030511323537608347",
-      "parent_comment_id": "",
-      "author": "Kris1844",
-      "content": "哪个公司？请说清楚",
-      "likes": 4,
-      "created_at": "1791776576",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 2
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15036231733802568271",
-      "parent_comment_id": "15030511323537608347",
-      "author": "啊啊啊啊啊啊啊不不",
-      "content": "你只需知道是上市公司就行了具体是那个你就不要问了",
-      "likes": 1,
-      "created_at": "1792458502",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035246161171520151",
-      "parent_comment_id": "15030511323537608347",
-      "author": "฿",
-      "content": "上市公司",
-      "likes": 1,
-      "created_at": "1792341013",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1405,36 +1141,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15030474681419438657",
-      "parent_comment_id": "",
-      "author": "於本辉",
-      "content": "看女人穿红戴绿，看子女，才那么大。\n人发财后，一个德行。娶小娇妻，生娃。",
-      "likes": 0,
-      "created_at": "1791772208",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030472922748554849",
       "parent_comment_id": "",
       "author": "爱看花人",
       "content": "这是衣锦还乡！/:strong/:strong/:strong/:strong",
       "likes": 0,
       "created_at": "1791771998",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030470760639109839",
-      "parent_comment_id": "",
-      "author": "林荫小道",
-      "content": "应该是看一下就走！",
-      "likes": 0,
-      "created_at": "1791771740",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1523,7 +1235,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1537,7 +1249,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1563,7 +1275,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1675,18 +1387,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15030027922145152603",
-      "parent_comment_id": "",
-      "author": "星光一号",
-      "content": "什么公司，还上市公司",
-      "likes": 2,
-      "created_at": "1791718950",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15030023228299615296",
       "parent_comment_id": "",
       "author": "唐绪祥",
@@ -1745,7 +1445,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1866,132 +1566,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15030454681653153169",
-      "parent_comment_id": "",
-      "author": "上海家具飞哥",
-      "content": "哪个上市公司？真是人才，年轻有为[强]牛逼",
-      "likes": 0,
-      "created_at": "1791769824",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 132,
-  "reply_count": 23,
+  "primary_count": 113,
+  "reply_count": 16,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "两批评论整体情绪以中性为主，包含较多提问和一般性陈述；正面评论多表达赞美、支持和鼓励，并以点赞表情和正面鼓励为主；负面评论主要涉及对公司上市信息的质疑、对修路可行性的嘲讽、对贡献的催促和失望，以及个别讽刺性言论。分类计数为正面47条、中性77条、负面25条。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "暗示修路需打点关系，含质疑和讽刺"
-      },
-      {
-        "number": 6,
-        "reason": "反问质疑修路的可行性"
-      },
-      {
-        "number": 8,
-        "reason": "嘲讽对方不懂实际情况"
-      },
-      {
-        "number": 11,
-        "reason": "表达修路受伤的负面经历"
-      },
-      {
-        "number": 30,
-        "reason": "嘲讽高调且未上市"
-      },
-      {
-        "number": 31,
-        "reason": "讽刺公司上市信息，含质疑"
-      },
-      {
-        "number": 36,
-        "reason": "质疑对家乡的贡献"
-      },
-      {
-        "number": 40,
-        "reason": "表达失望和催促，要求搞项目"
-      },
-      {
-        "number": 45,
-        "reason": "质疑股权变现，含不信任"
-      },
-      {
-        "number": 46,
-        "reason": "质疑上市公司身份，要求股票代码"
-      },
-      {
-        "number": 60,
-        "reason": "提及许家印，含讽刺质疑"
-      },
-      {
-        "number": 65,
-        "reason": "质疑做了什么好事"
-      },
-      {
-        "number": 66,
-        "reason": "嘲讽安徽农村落后"
-      },
-      {
-        "number": 69,
-        "reason": "催促搞钱建设老家，含质疑"
-      },
-      {
-        "number": 72,
-        "reason": "质疑上市公司，含讽刺"
-      },
-      {
-        "number": 78,
-        "reason": "嘲讽对方敢说"
-      },
-      {
-        "number": 92,
-        "reason": "质疑上市地点"
-      },
-      {
-        "number": 93,
-        "reason": "质疑上市地点"
-      },
-      {
-        "number": 100,
-        "reason": "嘲讽上市地点，含质疑"
-      },
-      {
-        "number": 106,
-        "reason": "质疑公司身份，要求说清楚"
-      },
-      {
-        "number": 107,
-        "reason": "回避问题，含讽刺"
-      },
-      {
-        "number": 117,
-        "reason": "讽刺发财后娶小娇妻"
-      },
-      {
-        "number": 119,
-        "reason": "质疑只是看看就走"
-      },
-      {
-        "number": 139,
-        "reason": "质疑公司是否上市"
-      },
-      {
-        "number": 155,
-        "reason": "质疑公司是否上市"
-      }
-    ],
-    "positive_count": 47,
-    "neutral_count": 77,
-    "analyzed_count": 149,
+    "overall": "整体评论以正面和中性为主，正面评论表达对主人公回乡的赞美、支持与祝福，中性评论多为提问、陈述或观察，无负面评论。",
+    "negatives": [],
+    "positive_count": 48,
+    "neutral_count": 75,
+    "analyzed_count": 123,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
