@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14996592253855468069",
-  "started_at": 1796199757,
-  "completed_at": 1796199775,
+  "started_at": 1796292437,
+  "completed_at": 1796292455,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -67,7 +67,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "评论为空，无法判断含义"
     },
     {
@@ -370,16 +370,16 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论以正面赞赏为主，多为点赞、强、爱心等表情及对万董的称赞感谢；少数为中性提问或调侃，无负面评论。总计正面25条、中性3条、负面0条。",
+    "overall": "本批评论绝大多数为正面赞美和支持，仅少数为中性提问或陈述，无负面评论。",
     "negatives": [],
     "positive_count": 25,
-    "neutral_count": 3,
-    "analyzed_count": 28,
+    "neutral_count": 4,
+    "analyzed_count": 29,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "5个孩子的父亲，公司家庭两头扛，别人享福的年纪，他选择站上健美赛场！#万全通 #wff #新健康运动 #健美 ",
