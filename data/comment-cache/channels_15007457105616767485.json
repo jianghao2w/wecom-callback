@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15007457105616767485",
-  "started_at": 1796198917,
-  "completed_at": 1796198935,
+  "started_at": 1796291597,
+  "completed_at": 1796291615,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -331,10 +331,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞、爱心等表情和正面鼓励为主，仅有个别含义不明或中性陈述；分类计数为正面24条、中性2条、负面0条。",
-    "negatives": [],
+    "overall": "本批评论绝大多数为正面表情或赞美，表达对视频内容的支持与鼓励；仅有一条质疑给钱才是真道理，判为负面；一条捂脸表情含义不明判中性。总体以正面为主，共24条正面、1条中性、1条负面。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "质疑公司或承诺，强调给钱才是真道理，隐含对空谈的不满"
+      }
+    ],
     "positive_count": 24,
-    "neutral_count": 2,
+    "neutral_count": 1,
     "analyzed_count": 26,
     "classification_valid": true,
     "themes": [],
