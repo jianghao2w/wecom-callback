@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14992959917601720856",
-  "started_at": 1796200237,
-  "completed_at": 1796200257,
+  "started_at": 1796292917,
+  "completed_at": 1796292937,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -331,7 +331,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -393,7 +393,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -714,10 +714,10 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论绝大多数为正面支持与赞美，少量中性提问或含义不明表情，无负面评论。",
+    "overall": "本批评论以正面赞美、支持和鼓励为主，共49条；中性提问或陈述7条；无负面评论。",
     "negatives": [],
-    "positive_count": 48,
-    "neutral_count": 8,
+    "positive_count": 49,
+    "neutral_count": 7,
     "analyzed_count": 56,
     "classification_valid": true,
     "themes": [],
