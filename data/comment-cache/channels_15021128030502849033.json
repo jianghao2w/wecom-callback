@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15021128030502849033",
-  "started_at": 1796197836,
-  "completed_at": 1796197855,
+  "started_at": 1796290517,
+  "completed_at": 1796290535,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -316,7 +316,7 @@
       "platform": "channels",
       "comment_id": "15021385203618548633",
       "parent_comment_id": "",
-      "author": "越来越好[Onfire][emoji]",
+      "author": "越来越好[怒火][emoji]",
       "content": "[动画表情]",
       "likes": 0,
       "created_at": "1790688658",
@@ -333,7 +333,7 @@
       "platform": "channels",
       "comment_id": "15021385132197284611",
       "parent_comment_id": "",
-      "author": "越来越好[Onfire][emoji]",
+      "author": "越来越好[怒火][emoji]",
       "content": "希望今年过肥年。",
       "likes": 0,
       "created_at": "1790688649",
@@ -444,10 +444,19 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量点赞、爱心表情和节日祝福；少数中性评论含义不明或表达希望；无负面评论。分类计数：正面27条，中性8条，负面0条。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，包含大量点赞、祝福和鼓励；少数为中性提问或含义不明；个别评论催促上市进展，判为负面。总计正面27条、中性6条、负面2条。",
+    "negatives": [
+      {
+        "number": 31,
+        "reason": "诗中“等待钟声振宇现”暗示等待上市敲钟，结合语境有催促和质疑进展之意"
+      },
+      {
+        "number": 35,
+        "reason": "“希望今天上市”直接催促上市进展，结合语境为负面催促"
+      }
+    ],
     "positive_count": 27,
-    "neutral_count": 8,
+    "neutral_count": 6,
     "analyzed_count": 35,
     "classification_valid": true,
     "themes": [],
