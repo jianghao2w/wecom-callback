@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9408866402286205791416582",
-  "started_at": 1796194208,
-  "completed_at": 1796194248,
+  "started_at": 1796274931,
+  "completed_at": 1796274951,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -19,7 +19,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -69,7 +69,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -83,7 +83,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -108,36 +108,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15031325115026573372",
-      "parent_comment_id": "",
-      "author": "王无敌.",
-      "content": "感觉这个老板刚接触健身..目前正是新手膨胀期[Facepalm][Facepalm]",
-      "likes": 2,
-      "created_at": "1791873587",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 9,
+  "primary_count": 8,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面期待和支持为主，共5条正面、0条中性、1条负面，负面内容为对老板的嘲讽性评论。",
-    "negatives": [
-      {
-        "number": 9,
-        "reason": "嘲讽老板是健身新手膨胀期，含贬损意味"
-      }
-    ],
+    "overall": "所有评论均为正面支持与期待，无负面或中性内容。",
+    "negatives": [],
     "positive_count": 5,
     "neutral_count": 0,
-    "analyzed_count": 6,
+    "analyzed_count": 5,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
