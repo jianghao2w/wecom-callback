@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15002073477082122779",
-  "started_at": 1796199397,
-  "completed_at": 1796199416,
+  "started_at": 1796292077,
+  "completed_at": 1796292097,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -211,7 +211,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -337,7 +337,7 @@
       "platform": "channels",
       "comment_id": "15020440000879859744",
       "parent_comment_id": "",
-      "author": "[emoji] [emoji][emoji] 张崇继老水手",
+      "author": " 🇨🇳 张崇继老水手",
       "content": "[握手][握手][握手][握手][握手][握手][强][强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1790575981",
@@ -386,7 +386,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "猫闭眼被挤压脸颊的搞笑表情，配文强调选择大于努力，评论为空，含义不清。"
     },
     {
@@ -736,24 +736,41 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067761091928923576",
+      "parent_comment_id": "",
+      "author": "小桥流水",
+      "content": "怎么不抓进去？缓刑期间继续招摇撞骗可以收监执行[捂脸][捂脸]",
+      "likes": 0,
+      "created_at": "1796217094",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
-  "primary_count": 59,
+  "primary_count": 60,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞、合十、爱心等表情及赞美董事长、认同“选择大于努力”的正面内容为主，共52条正面评论；另有6条为普通提问或含义不明的中性评论，无负面评论。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，包含大量点赞、合十、爱心表情及认同观点的评论；少数为中性提问或陈述；仅有一条负面评论质疑并指责招摇撞骗。",
+    "negatives": [
+      {
+        "number": 61,
+        "reason": "质疑并指责招摇撞骗，建议收监，属恶意诽谤和贬损"
+      }
+    ],
     "positive_count": 52,
-    "neutral_count": 6,
-    "analyzed_count": 58,
+    "neutral_count": 7,
+    "analyzed_count": 60,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 2
+    "unavailable_count": 1
   },
   "video": {
     "description": "你拼命努力了十年，不如别人选对了一次！！!#万全通 #新健康运动 #健康运动 #创业",
