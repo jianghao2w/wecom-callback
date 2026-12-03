@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9667578536761075480153314",
-  "started_at": 1796193873,
-  "completed_at": 1796193878,
+  "started_at": 1796274511,
+  "completed_at": 1796274530,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -55,7 +55,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -105,7 +105,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -119,7 +119,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -133,7 +133,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -147,7 +147,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -161,7 +161,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -175,7 +175,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -189,7 +189,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -199,18 +199,6 @@
       "content": "哪家上市公司",
       "likes": 1,
       "created_at": "1792283699",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15035265164764646217",
-      "parent_comment_id": "15034765381399939124",
-      "author": "mdd123q",
-      "content": "不敢说名字",
-      "likes": 1,
-      "created_at": "1792343278",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -241,21 +229,16 @@
     }
   ],
   "primary_count": 17,
-  "reply_count": 1,
+  "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，主要表现为正面表情和赞美孝道；另有少量中性提问，以及一条质疑嘲讽的负面评论。",
-    "negatives": [
-      {
-        "number": 16,
-        "reason": "质疑对方不敢说名字，含贬损嘲讽意味"
-      }
-    ],
+    "overall": "本批评论整体情绪积极，以正面赞美为主，多条使用[强][爱心][福]表情表达支持，另有一条长文赞美孝顺榜样；中性评论为两条普通提问，分别询问公司人数与名称；无负面评论。",
+    "negatives": [],
     "positive_count": 7,
     "neutral_count": 2,
-    "analyzed_count": 10,
+    "analyzed_count": 9,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
