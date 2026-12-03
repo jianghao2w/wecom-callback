@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9730838673230618004436791",
-  "started_at": 1796194887,
-  "completed_at": 1796194902,
+  "started_at": 1796276191,
+  "completed_at": 1796276209,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -51,18 +51,6 @@
       "content": "把健康事业做好，是对所有相信我的人最好的交代/:heart",
       "likes": 1,
       "created_at": "1789709482",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15029168335992462696",
-      "parent_comment_id": "",
-      "author": "张",
-      "content": "猴年马月",
-      "likes": 3,
-      "created_at": "1791616479",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -129,18 +117,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15029756165678631392",
-      "parent_comment_id": "",
-      "author": "含羞草",
-      "content": "上市了，老百姓的投资怎么还没有看到希望？",
-      "likes": 2,
-      "created_at": "1791686554",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15029336234449182155",
       "parent_comment_id": "",
       "author": "安仲平",
@@ -177,18 +153,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15024001550785645460",
-      "parent_comment_id": "",
-      "author": "云淡风轻",
-      "content": "苦海无涯，回头是岸。",
-      "likes": 2,
-      "created_at": "1791000551",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15023530047581460635",
       "parent_comment_id": "",
       "author": "莎莎女土",
@@ -219,18 +183,6 @@
       "content": "掌管哪个上市企业了，你给说说。",
       "likes": 2,
       "created_at": "1790851114",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15022118720638754139",
-      "parent_comment_id": "",
-      "author": "大展宏图",
-      "content": "掌管上市企业就是不上市",
-      "likes": 2,
-      "created_at": "1790776100",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -500,34 +452,26 @@
       "replies": 0
     }
   ],
-  "primary_count": 39,
+  "primary_count": 35,
   "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，用户多通过点赞、爱心、合十等表情表达对万董辛苦的称赞；少数负面评论质疑上市进展、嘲讽不上市或劝退；另有少量普通提问和含义不明内容，判为中性。",
+    "overall": "本批评论整体以正面支持为主，多数使用强、爱心等表情表达赞美和鼓励；少数评论质疑公司上市情况，属于负面；个别含义不明判为中性。总计正面34条、中性1条、负面2条。",
     "negatives": [
       {
-        "number": 5,
-        "reason": "“猴年马月”嘲讽进展遥遥无期"
-      },
-      {
-        "number": 11,
-        "reason": "质疑上市后投资未见希望"
-      },
-      {
         "number": 15,
-        "reason": "“苦海无涯，回头是岸”暗含劝退贬损"
+        "reason": "质疑掌管哪个上市企业，要求说明，属于对公司或进展的质疑。"
       },
       {
-        "number": 19,
-        "reason": "嘲讽掌管上市企业却不上市"
+        "number": 22,
+        "reason": "质疑哪个上市公司，属于对公司或进展的质疑。"
       }
     ],
-    "positive_count": 33,
-    "neutral_count": 4,
-    "analyzed_count": 41,
+    "positive_count": 34,
+    "neutral_count": 1,
+    "analyzed_count": 37,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
