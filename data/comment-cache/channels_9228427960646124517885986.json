@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9228427960646124517885986",
-  "started_at": 1796194254,
-  "completed_at": 1796194272,
+  "started_at": 1796274991,
+  "completed_at": 1796275012,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -261,18 +261,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15036599489149930899",
-      "parent_comment_id": "",
-      "author": "生意兴隆",
-      "content": "是真的吗？是真的敲钟了吗？[捂脸][捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1792502342",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15036205640113261400",
       "parent_comment_id": "",
       "author": "徐桂珍ST3",
@@ -307,7 +295,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -325,7 +313,7 @@
       "platform": "channels",
       "comment_id": "15035828651688724972",
       "parent_comment_id": "",
-      "author": "芬珠 [气球] [剪刀手]",
+      "author": "芬珠  ",
       "content": "[强][强][强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1792410451",
@@ -801,7 +789,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -912,22 +900,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 74,
+  "primary_count": 73,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，多为点赞、合十、爱心等表情及鼓励期待的表达；少数为普通提问或含义不明，个别质疑是否真的敲钟。",
-    "negatives": [
-      {
-        "number": 22,
-        "reason": "质疑是否真的敲钟，含怀疑"
-      }
-    ],
-    "positive_count": 55,
-    "neutral_count": 17,
-    "analyzed_count": 73,
+    "overall": "本批评论整体以正面支持为主，多数使用点赞、合十、爱心等表情表达鼓励和信任；部分为普通提问或含义不明，未发现明显负面评论。分类计数显示正面57条、中性15条、负面0条。",
+    "negatives": [],
+    "positive_count": 57,
+    "neutral_count": 15,
+    "analyzed_count": 72,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
