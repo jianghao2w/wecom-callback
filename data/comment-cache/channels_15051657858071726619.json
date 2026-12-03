@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15051657858071726619",
-  "started_at": 1796201137,
-  "completed_at": 1796201156,
+  "started_at": 1796289857,
+  "completed_at": 1796289876,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -13,7 +13,7 @@
       "parent_comment_id": "",
       "author": "兴",
       "content": "上亿身家卖减肥餐的",
-      "likes": 115,
+      "likes": 117,
       "created_at": "1794342483",
       "content_unavailable": false,
       "media_only": false,
@@ -37,7 +37,7 @@
       "parent_comment_id": "",
       "author": "大师兄",
       "content": "出门之外身份都是自己给的。",
-      "likes": 16,
+      "likes": 17,
       "created_at": "1794359445",
       "content_unavailable": false,
       "media_only": false,
@@ -818,79 +818,115 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论围绕某自称上亿身价、吃减肥餐的老板展开，多为质疑、嘲讽其吹牛、上市敲钟说法及生活方式，少量正面鼓励与祝福，整体负面倾向明显。分类计数显示正面11条、中性26条、负面30条，负面评论占比最高。",
+    "overall": "本批评论整体负面倾向明显，多数用户质疑视频中董事长的上亿身价和健康饮食行为，认为其作秀、吹牛或生活方式无趣，部分评论带有嘲讽和人身攻击；少数正面评论支持健康理念或表达鼓励。分类计数显示正面12条、中性15条、负面40条。",
     "negatives": [
       {
+        "number": 1,
+        "reason": "质疑其身份，暗示只是卖减肥餐的"
+      },
+      {
+        "number": 4,
+        "reason": "用津巴布韦币讽刺身价虚假"
+      },
+      {
+        "number": 6,
+        "reason": "质疑其自称身价"
+      },
+      {
+        "number": 7,
+        "reason": "质疑其生活方式，暗示赚钱无意义"
+      },
+      {
+        "number": 8,
+        "reason": "质疑身价是自封的"
+      },
+      {
         "number": 9,
-        "reason": "以省略号暗示质疑其气质与身价不符"
+        "reason": "嘲讽其气质不像上亿身价"
       },
       {
         "number": 11,
-        "reason": "质疑上市进展"
+        "reason": "催促质疑上市进展"
+      },
+      {
+        "number": 12,
+        "reason": "嘲讽其不吃饭"
       },
       {
         "number": 13,
-        "reason": "嘲讽对方尴尬"
+        "reason": "嘲讽其行为尴尬"
       },
       {
         "number": 15,
-        "reason": "以捂脸表情嘲讽敲钟上市说法"
+        "reason": "用捂脸表情嘲讽上市敲钟"
       },
       {
         "number": 17,
-        "reason": "嘲讽网上吹嘘身价"
+        "reason": "讽刺网络上吹牛身价"
+      },
+      {
+        "number": 18,
+        "reason": "质疑其行为动机，暗示卖减肥餐或作秀"
       },
       {
         "number": 20,
-        "reason": "嘲笑对方"
+        "reason": "嘲笑，表示讽刺"
       },
       {
         "number": 21,
-        "reason": "质疑敲钟上市的真实性"
+        "reason": "质疑上市敲钟的真实性"
       },
       {
         "number": 22,
-        "reason": "语带讽刺"
+        "reason": "嘲讽其高档做派"
+      },
+      {
+        "number": 24,
+        "reason": "质疑谁应酬谁，暗示身份虚假"
       },
       {
         "number": 25,
-        "reason": "以捂脸表情嘲讽吹牛"
+        "reason": "用捂脸表情嘲讽其吹牛"
       },
       {
         "number": 30,
-        "reason": "贬损其所谓上亿身价"
+        "reason": "讽刺身价是日元，暗示虚假"
       },
       {
         "number": 31,
-        "reason": "质疑能否敲钟上市"
+        "reason": "催促质疑上市敲钟"
       },
       {
         "number": 34,
-        "reason": "嘲讽身份是自己吹的"
+        "reason": "讽刺身份是自己给的"
       },
       {
         "number": 35,
-        "reason": "嘲讽吹牛"
+        "reason": "质疑其吹牛"
       },
       {
         "number": 39,
-        "reason": "质疑是摆拍收费"
+        "reason": "质疑是付费拍摄，暗示作秀"
       },
       {
         "number": 40,
-        "reason": "嘲讽身份是自己给的"
+        "reason": "讽刺身份是自己给的"
+      },
+      {
+        "number": 42,
+        "reason": "嘲讽赛道不好混"
       },
       {
         "number": 44,
-        "reason": "质疑嘲讽其健康说法"
+        "reason": "嘲讽其活不到120岁"
       },
       {
         "number": 45,
-        "reason": "嘲讽网上富豪多"
+        "reason": "用表情讽刺网上富豪多"
       },
       {
         "number": 46,
-        "reason": "贬损其生活方式白活"
+        "reason": "贬损其白活，不懂享受美食"
       },
       {
         "number": 48,
@@ -898,7 +934,11 @@
       },
       {
         "number": 49,
-        "reason": "嘲讽其活不到120"
+        "reason": "嘲讽其活不过120岁"
+      },
+      {
+        "number": 51,
+        "reason": "贬损其自律是偏执"
       },
       {
         "number": 54,
@@ -906,7 +946,7 @@
       },
       {
         "number": 57,
-        "reason": "讽刺其饮食方式"
+        "reason": "嘲讽其饮食方式"
       },
       {
         "number": 58,
@@ -918,11 +958,11 @@
       },
       {
         "number": 62,
-        "reason": "暗讽其不愿买单"
+        "reason": "暗示其不想买单"
       },
       {
         "number": 63,
-        "reason": "人身攻击其没家教"
+        "reason": "人身攻击，骂其没家教"
       },
       {
         "number": 64,
@@ -930,19 +970,19 @@
       },
       {
         "number": 65,
-        "reason": "嘲讽贬损"
+        "reason": "嘲讽其与常人无异"
       },
       {
         "number": 66,
-        "reason": "贬损其为装逼王"
+        "reason": "贬损其装逼"
       },
       {
         "number": 67,
-        "reason": "贬损其活得累无乐趣"
+        "reason": "贬损其活得累，体验不到乐趣"
       }
     ],
-    "positive_count": 11,
-    "neutral_count": 26,
+    "positive_count": 12,
+    "neutral_count": 15,
     "analyzed_count": 67,
     "classification_valid": true,
     "themes": [],
