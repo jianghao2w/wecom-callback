@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15052961690687834651",
-  "started_at": 1796201017,
-  "completed_at": 1796201021,
+  "started_at": 1796289737,
+  "completed_at": 1796289755,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -123,6 +123,18 @@
       "content": "身价上亿？",
       "likes": 4,
       "created_at": "1794455512",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067737573301558480",
+      "parent_comment_id": "",
+      "author": "少南",
+      "content": "短视频这种资产上亿的董事长可多了，万亿资产，",
+      "likes": 0,
+      "created_at": "1796214291",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -439,7 +451,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "画面展示打开的空钱包，无文字与评论，含义不明"
     },
     {
@@ -486,18 +498,6 @@
       "content": "[强]",
       "likes": 0,
       "created_at": "1794521979",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067567875108969788",
-      "parent_comment_id": "",
-      "author": "氦氖氩氪氙氡",
-      "content": "多吃块肉资金链就断了",
-      "likes": 0,
-      "created_at": "1796194061",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -617,71 +617,87 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪偏负面，负面评论21条多于正面18条和中性10条。正面内容以点赞表情和称赞为主；负面内容集中在对上市承诺的质疑催促，以及对当事人身材言行的嘲讽与人身攻击。",
+    "overall": "本批评论共50条，其中正面16条、中性9条、负面25条。正面评论多为表情符号表达支持；负面评论集中在对上市承诺的质疑，以及对董事长身份和行为的嘲讽与人身攻击；中性评论为普通提问或含义不明。",
     "negatives": [
       {
         "number": 1,
-        "reason": "以捂脸表情调侃敲钟上市，含质疑嘲讽意味"
+        "reason": "用反讽语气提及敲钟上市，暗示承诺未兑现"
+      },
+      {
+        "number": 3,
+        "reason": "吹嘘夸张，暗含嘲讽"
       },
       {
         "number": 6,
-        "reason": "追问上市，含质疑催促"
+        "reason": "质疑上市进展，催促"
       },
       {
         "number": 8,
-        "reason": "质问上市去向，含质疑催促"
+        "reason": "质疑上市进展，催促"
       },
       {
         "number": 10,
-        "reason": "反问身价上亿，含质疑嘲讽"
+        "reason": "质疑身价上亿的真实性"
       },
       {
-        "number": 12,
-        "reason": "追问上市时间，含催促质疑"
+        "number": 11,
+        "reason": "嘲讽短视频中虚假资产宣称"
       },
       {
         "number": 13,
-        "reason": "嘲讽不再提11月18日上市承诺"
+        "reason": "催促上市，质疑进展"
       },
       {
-        "number": 16,
-        "reason": "以哈哈嘲讽“亿”的说法"
+        "number": 14,
+        "reason": "讽刺不再提11月18日上市承诺"
       },
       {
-        "number": 21,
-        "reason": "贬损身材，含嘲讽"
+        "number": 15,
+        "reason": "用拼夕夕暗指廉价虚假"
       },
       {
-        "number": 23,
-        "reason": "以憨笑表情反复调侃上市，含嘲讽"
+        "number": 17,
+        "reason": "嘲讽身价上亿"
+      },
+      {
+        "number": 22,
+        "reason": "贬损身材，指出肚腩"
       },
       {
         "number": 24,
-        "reason": "以捂脸表情调侃18号，含嘲讽"
+        "reason": "用憨笑表情反讽上市宣称"
       },
       {
-        "number": 39,
-        "reason": "“充钱就可以了”含讽刺贬损"
+        "number": 25,
+        "reason": "讽刺上市日期未到"
       },
       {
-        "number": 41,
-        "reason": "嘲讽资金链脆弱"
+        "number": 31,
+        "reason": "嘲讽饮食自律过度"
+      },
+      {
+        "number": 32,
+        "reason": "贬损外貌，暗示不年轻"
+      },
+      {
+        "number": 40,
+        "reason": "讽刺公司只知收钱"
       },
       {
         "number": 42,
-        "reason": "人身攻击，称其心理变态"
+        "reason": "人身攻击，骂心理变态"
       },
       {
         "number": 43,
-        "reason": "恶意诽谤，称其为刑满释放人员"
+        "reason": "恶意诽谤，称刑满释放人员"
       },
       {
         "number": 44,
-        "reason": "贬损并喊开除，含攻击"
+        "reason": "嘲讽用餐礼仪，要求开除"
       },
       {
         "number": 45,
-        "reason": "质疑其小家子气、装"
+        "reason": "贬损做作，质疑老板身份"
       },
       {
         "number": 46,
@@ -689,29 +705,29 @@
       },
       {
         "number": 47,
-        "reason": "嘲讽时刻都在装"
+        "reason": "指责时刻在装"
       },
       {
         "number": 48,
-        "reason": "贬损其活在自己世界里"
+        "reason": "贬损活在自己世界"
       },
       {
         "number": 49,
-        "reason": "揣测身体有毛病，含贬损"
+        "reason": "恶意猜测身体有毛病"
       },
       {
         "number": 50,
-        "reason": "贬损其自大不礼貌"
+        "reason": "人身攻击，称自大不礼貌"
       }
     ],
-    "positive_count": 18,
-    "neutral_count": 10,
-    "analyzed_count": 49,
+    "positive_count": 16,
+    "neutral_count": 9,
+    "analyzed_count": 50,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "上亿身价的董事长，就算应酬满桌山珍海味，依旧选择减脂餐，自律从来不是说说而已！！！#万全通 #新健康运动 #健康运动 ",
