@@ -9,7 +9,7 @@ DAY = 24 * HOUR
 BEIJING_OFFSET = 8 * HOUR
 QUIET_END = 9 * HOUR
 MATURE_AGE = 48 * HOUR
-MATURE_RUN_HOUR = 12
+MATURE_RUN_HOUR = 13
 
 
 def resume_after_quiet_hours(timestamp):
@@ -40,7 +40,7 @@ def due_for_monitoring(published_at, now, last_run_at=None):
 
 
 def mature_monitor_slot(published_at, registered_at, now, last_run_at=None):
-    """Return today's noon slot if the work was eligible and has not finished it."""
+    """Return today's daily slot if the work was eligible and has not finished it."""
     local_midnight = now - (now + BEIJING_OFFSET) % DAY
     earliest = max(published_at + MATURE_AGE, registered_at)
     slot = local_midnight + MATURE_RUN_HOUR * HOUR

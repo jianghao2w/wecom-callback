@@ -12,7 +12,7 @@ def timestamp(day, clock):
 
 class QuietHoursTest(unittest.TestCase):
     def test_official_scheduling_claims_only_synced_account_works(self):
-        now = timestamp(28, '12:00')
+        now = timestamp(28, '13:00')
         published = timestamp(25, '08:00')
         with tempfile.TemporaryDirectory() as folder:
             store = ScheduleStore(Path(folder) / 'test.db')
@@ -39,37 +39,37 @@ class QuietHoursTest(unittest.TestCase):
             self.assertEqual(len(store.claim_due(timestamp(28, '09:00'))), 1)
             self.assertFalse(store.claim_due(timestamp(28, '09:00:01')))
 
-    def test_mature_video_runs_once_at_noon_even_when_completion_is_late(self):
+    def test_mature_video_runs_once_at_13_even_when_completion_is_late(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / 'test.db'
             store = ScheduleStore(path)
             store.register('channels', 'video', timestamp(25, '08:00'), 'group', timestamp(28, '08:00'))
-            self.assertFalse(store.claim_due(timestamp(28, '11:59:59')))
-            noon = store.claim_due(timestamp(28, '12:00:20'))[0]['scheduled_at']
-            self.assertEqual(noon, timestamp(28, '12:00'))
-            store.complete('channels', 'video', True, timestamp(28, '12:03'), scheduled_at=noon)
+            self.assertFalse(store.claim_due(timestamp(28, '12:59:59')))
+            slot = store.claim_due(timestamp(28, '13:00:20'))[0]['scheduled_at']
+            self.assertEqual(slot, timestamp(28, '13:00'))
+            store.complete('channels', 'video', True, timestamp(28, '13:03'), scheduled_at=slot)
             store = ScheduleStore(path)
             self.assertFalse(store.claim_due(timestamp(28, '15:00')))
             self.assertFalse(store.claim_due(timestamp(28, '21:00')))
             self.assertFalse(store.claim_due(timestamp(29, '09:00')))
-            self.assertEqual(len(store.claim_due(timestamp(29, '12:00'))), 1)
+            self.assertEqual(len(store.claim_due(timestamp(29, '13:00'))), 1)
 
     def test_maturity_between_slots_waits_for_the_next_slot(self):
         with tempfile.TemporaryDirectory() as folder:
             store = ScheduleStore(Path(folder) / 'test.db')
-            store.register('channels', 'video', timestamp(26, '13:00'), 'group', timestamp(26, '13:00'))
+            store.register('channels', 'video', timestamp(26, '14:00'), 'group', timestamp(26, '14:00'))
             store.complete('channels', 'video', True, timestamp(28, '04:00'))
             self.assertIsNone(store.claim_due(timestamp(28, '10:00'))[0]['scheduled_at'])
             store.complete('channels', 'video', True, timestamp(28, '10:03'))
             self.assertFalse(store.claim_due(timestamp(28, '13:00')))
-            self.assertEqual(store.claim_due(timestamp(29, '12:00'))[0]['scheduled_at'], timestamp(29, '12:00'))
+            self.assertEqual(store.claim_due(timestamp(29, '13:00'))[0]['scheduled_at'], timestamp(29, '13:00'))
 
     def test_newly_registered_mature_video_waits_and_retries_same_slot(self):
         with tempfile.TemporaryDirectory() as folder:
             store = ScheduleStore(Path(folder) / 'test.db')
-            store.register('channels', 'video', timestamp(25, '11:00'), 'group', timestamp(28, '13:00'))
+            store.register('channels', 'video', timestamp(25, '11:00'), 'group', timestamp(28, '14:00'))
             self.assertFalse(store.claim_due(timestamp(28, '15:00')))
-            self.assertEqual(len(store.claim_due(timestamp(29, '12:00'))), 1)
-            store.complete('channels', 'video', False, timestamp(29, '12:01'))
-            self.assertFalse(store.claim_due(timestamp(29, '12:05')))
-            self.assertEqual(store.claim_due(timestamp(29, '12:06'))[0]['scheduled_at'], timestamp(29, '12:00'))
+            self.assertEqual(len(store.claim_due(timestamp(29, '13:00'))), 1)
+            store.complete('channels', 'video', False, timestamp(29, '13:01'))
+            self.assertFalse(store.claim_due(timestamp(29, '13:05')))
+            self.assertEqual(store.claim_due(timestamp(29, '13:06'))[0]['scheduled_at'], timestamp(29, '13:00'))
