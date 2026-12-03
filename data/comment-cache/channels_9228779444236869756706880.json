@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9228779444236869756706880",
-  "started_at": 1796193777,
-  "completed_at": 1796193781,
+  "started_at": 1796274211,
+  "completed_at": 1796274229,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -57,18 +57,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15040851705150183981",
-      "parent_comment_id": "",
-      "author": "用户1155155094",
-      "content": "万总，这次11月18号一定让我们老百姓相信你的人，不要失望了[爱心]",
-      "likes": 4,
-      "created_at": "1793009246",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15040752185921248039",
       "parent_comment_id": "",
       "author": "北凤、男飞",
@@ -111,30 +99,6 @@
       "content": "[强]",
       "likes": 3,
       "created_at": "1793096597",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15041559046587881834",
-      "parent_comment_id": "",
-      "author": "方哥",
-      "content": "不会是明年或后年11月18日吧",
-      "likes": 3,
-      "created_at": "1793093567",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15043014128291678724",
-      "parent_comment_id": "15041559046587881834",
-      "author": "万董健身日记",
-      "content": "今年哟/:strong 就在下个月",
-      "likes": 1,
-      "created_at": "1793267026",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -465,18 +429,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15041970468957657149",
-      "parent_comment_id": "",
-      "author": "韦来可期9832",
-      "content": "就看到了11月18号又如何说呀",
-      "likes": 1,
-      "created_at": "1793142613",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15041772726724270179",
       "parent_comment_id": "",
       "author": "周丽君6059",
@@ -555,18 +507,6 @@
       "content": "[强][强][强][强][强][强][强][强][玫瑰][玫瑰][强]",
       "likes": 1,
       "created_at": "1793105407",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15041641697754221409",
-      "parent_comment_id": "",
-      "author": "风雨兼程",
-      "content": "万董，一定要成功，不要让我们失望了[强][强][强][强][合十][合十]",
-      "likes": 1,
-      "created_at": "1793103420",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -896,34 +836,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 71,
-  "reply_count": 3,
+  "primary_count": 67,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，多数表达对11月18日事件的期待、支持和鼓励，使用大量表情符号；少数评论对承诺表示质疑或担忧，判为负面；部分提问和含义不明评论判为中性。总计74条评论，其中正面54条、中性16条、负面4条。",
-    "negatives": [
-      {
-        "number": 5,
-        "reason": "对承诺表示担忧，隐含质疑"
-      },
-      {
-        "number": 10,
-        "reason": "质疑承诺时间，带有嘲讽"
-      },
-      {
-        "number": 39,
-        "reason": "对承诺表示质疑"
-      },
-      {
-        "number": 47,
-        "reason": "对承诺表示担忧，隐含质疑"
-      }
-    ],
-    "positive_count": 54,
+    "overall": "所有评论整体以正面情绪为主，多数表达对11月18日事件的期待、支持和赞美，并大量使用表情符号；少数为普通提问或含义不明，无负面评论。分类计数显示正面53条、中性16条、负面0条。",
+    "negatives": [],
+    "positive_count": 53,
     "neutral_count": 16,
-    "analyzed_count": 74,
+    "analyzed_count": 69,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
