@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15044894634723117583",
-  "started_at": 1796197416,
-  "completed_at": 1796197441,
+  "started_at": 1796290097,
+  "completed_at": 1796290120,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -201,6 +201,18 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15053204724368677816",
+      "parent_comment_id": "",
+      "author": "🍒金蝉到",
+      "content": "是的，所付出的一切都是最好的安排。[强][强][强][强][强][强]",
+      "likes": 4,
+      "created_at": "1794481840",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15045107485383069084",
       "parent_comment_id": "",
       "author": "尹连强",
@@ -231,18 +243,6 @@
       "content": "祝福祖国繁荣昌盛国泰民安[合十]",
       "likes": 4,
       "created_at": "1793516416",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053204724368677816",
-      "parent_comment_id": "",
-      "author": "🍒金蝉到",
-      "content": "是的，所付出的一切都是最好的安排。[强][强][强][强][强][强]",
-      "likes": 3,
-      "created_at": "1794481840",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1391,7 +1391,7 @@
       "platform": "channels",
       "comment_id": "15053920919816642127",
       "parent_comment_id": "",
-      "author": "[emoji] 万紫千红[emoji]",
+      "author": "🌸 万紫千红🌸",
       "content": "成功的路上有你，有我，有他[合十][合十][合十][合十][强][强][强][强]/",
       "likes": 0,
       "created_at": "1794567217",
@@ -1757,7 +1757,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "婴儿面部特写，眼睛斜视，左上角有“真的”文字，无评论内容，含义不清"
     },
     {
@@ -2674,24 +2674,36 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068137176999533374",
+      "parent_comment_id": "",
+      "author": "天道有轮回。苍天饶过谁！31313",
+      "content": "哭死在前面等",
+      "likes": 0,
+      "created_at": "1796261927",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
-  "primary_count": 213,
+  "primary_count": 214,
   "reply_count": 7,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "两批评论整体情绪非常积极，绝大多数为正面赞美、感谢、支持和期待，尤其围绕万董和公司上市表达强烈信心与祝福；少数为中性提问或陈述；无负面评论。分类计数：正面181条，中性38条，负面0条。",
+    "overall": "两批评论整体以正面为主，共184条正面、37条中性、0条负面。评论集中表达对万董/万总的信任、感恩、鼓励与祝福，肯定其十年坚持，并对公司上市或成功抱有期待；少数为中性提问或陈述，无明显负面评论。",
     "negatives": [],
-    "positive_count": 181,
-    "neutral_count": 38,
-    "analyzed_count": 219,
+    "positive_count": 184,
+    "neutral_count": 37,
+    "analyzed_count": 221,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "10年 多少个不眠夜晚，吃了多少苦 只有他自己知道，10年信任 10年等待！他绝不会辜负信任他的人。。#万全通 #新健康运动 #健康运动",
