@@ -1,8 +1,8 @@
 {
-  "status": "complete",
+  "status": "failed",
   "platform": "channels",
   "content_id": "15061039481908562435",
-  "started_at": 1796200597,
+  "started_at": 1796279897,
   "completed_at": 1796200614,
   "pages": 0,
   "page_limit_reached": false,
@@ -435,5 +435,6 @@
     "description": "同心聚力 同心同行，方向坚定 步履不停，所有努力都不会白费，不必被负面声音影响！！！！#万全通 #新健康运动 #健康运动 ",
     "create_time": 1795415816,
     "account_name": "万董健身日记"
-  }
+  },
+  "error": "Locator.screenshot: Timeout 1991ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
 }
