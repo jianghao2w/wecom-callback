@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9659340674841099184123209",
-  "started_at": 1796194379,
-  "completed_at": 1796194394,
+  "started_at": 1796275231,
+  "completed_at": 1796275250,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -62,7 +62,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论均为正面情感，表达对母亲的认同与点赞支持。",
+    "overall": "本批评论均为点赞表情或表达对孝敬父母主题的认同，整体态度积极正面，共4条正面评论，无中立或负面评论。",
     "negatives": [],
     "positive_count": 4,
     "neutral_count": 0,
