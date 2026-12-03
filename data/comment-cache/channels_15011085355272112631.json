@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15011085355272112631",
-  "started_at": 1796198557,
-  "completed_at": 1796198576,
+  "started_at": 1796291237,
+  "completed_at": 1796291255,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -45,18 +45,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15058874003042208169",
-      "parent_comment_id": "",
-      "author": "高俊侠",
-      "content": "万董合发什么时候上市？请回复[合十][合十][合十][合十][合十][合十]",
-      "likes": 12,
-      "created_at": "1795157671",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15012255539854712185",
       "parent_comment_id": "",
       "author": "盗龄空间曹姐",
@@ -71,7 +59,7 @@
       "platform": "channels",
       "comment_id": "15060258331610318851",
       "parent_comment_id": "15012255539854712185",
-      "author": "登奎[Ballon]",
+      "author": "登奎[气球]",
       "content": "家庭幸福吗？",
       "likes": 0,
       "created_at": "1795322696",
@@ -127,7 +115,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "猪八戒服装人物做动作，背景有人坐着，无文字评论"
     },
     {
@@ -508,27 +496,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 37,
+  "primary_count": 36,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面赞美和支持为主，包含大量点赞表情；另有少数中性提问和陈述，以及一条负面评论质疑上市进展。",
-    "negatives": [
-      {
-        "number": 4,
-        "reason": "询问上市时间，隐含催促和质疑"
-      }
-    ],
+    "overall": "本批评论整体情绪积极，以正面赞美和支持为主，包含大量点赞表情；另有少量中性提问或陈述，未出现负面评论。",
+    "negatives": [],
     "positive_count": 31,
-    "neutral_count": 8,
+    "neutral_count": 9,
     "analyzed_count": 40,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "经营企业和经营家庭一样，把合作伙伴当家人，生意才能长久#万全通 #新健康运动 #健康运动 ",
