@@ -2,23 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9429812944390542818674370",
-  "started_at": 1796195088,
-  "completed_at": 1796195098,
+  "started_at": 1796276611,
+  "completed_at": 1796276628,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "15007942662602102876",
-      "parent_comment_id": "",
-      "author": "孙秀英",
-      "content": "评论区的掉队了，根本不了解公司，你们到总公司去一趟就要后悔没有跟上公司，投钱了什么都不做，哪有结果，你开个小超市没人买能盈利吗？只惦记自己的本钱，跟上公司的人今年过年都肥了",
-      "likes": 1,
-      "created_at": "1789086182",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "15007936920537472243",
@@ -63,18 +51,6 @@
       "content": "给万董点赞[强][强][强]",
       "likes": 0,
       "created_at": "1789086747",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007941726896656133",
-      "parent_comment_id": "",
-      "author": "天官赐福",
-      "content": "上市了吗",
-      "likes": 2,
-      "created_at": "1789086070",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -236,26 +212,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 19,
+  "primary_count": 17,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，集中表现为对万董的点赞、感恩和鼓励；另有少量中性评论，以及个别质疑上市进展或带有施压嘲讽的负面评论。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "贬损评论区质疑者，带有传销式鼓动和施压，隐含对未跟进者的嘲讽"
-      },
-      {
-        "number": 6,
-        "reason": "质疑上市进展"
-      }
-    ],
+    "overall": "本批评论整体情绪积极，以正面赞美、点赞和鼓励为主，另有少量普通陈述或含义不明的内容，未出现负面评论。",
+    "negatives": [],
     "positive_count": 14,
     "neutral_count": 3,
-    "analyzed_count": 19,
+    "analyzed_count": 17,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
