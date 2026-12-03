@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9616695957490244249026530",
-  "started_at": 1796193845,
-  "completed_at": 1796193866,
+  "started_at": 1796274451,
+  "completed_at": 1796274470,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -103,7 +103,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -177,7 +177,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -306,7 +306,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞表情和赞美为主，另有少数普通提问或含义不明的陈述，无负面评论；分类计数为正面13条、中性9条、负面0条。",
+    "overall": "本批评论整体情绪积极，以正面赞美为主，多数使用[强]等表情表达支持与鼓励；另有部分为普通提问或陈述，无负面内容。分类计数：正面13条、中性9条、负面0条。",
     "negatives": [],
     "positive_count": 13,
     "neutral_count": 9,
