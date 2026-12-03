@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9033699716719810337780813",
-  "started_at": 1796195598,
-  "completed_at": 1796195603,
+  "started_at": 1796277421,
+  "completed_at": 1796277438,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,18 +15,6 @@
       "content": "加油哦万董[强][拳头][拳头][拳头]",
       "likes": 7,
       "created_at": "1787395951",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15005808243838617895",
-      "parent_comment_id": "",
-      "author": "大漠甘泉",
-      "content": "上市公司，上了吗[Facepalm]",
-      "likes": 6,
-      "created_at": "1788831739",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -75,18 +63,6 @@
       "content": "万董太棒了！👍👍👍🌹🌹🌹",
       "likes": 3,
       "created_at": "1787412143",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15037950071670311665",
-      "parent_comment_id": "",
-      "author": "小方哥-燕滋堂",
-      "content": "肌肉一般般吧/::D",
-      "likes": 0,
-      "created_at": "1792663344",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -153,30 +129,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003424205593971621",
-      "parent_comment_id": "",
-      "author": "闽南星城",
-      "content": "差在大腿臀大肌没了",
-      "likes": 0,
-      "created_at": "1788547540",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002571191834974546",
-      "parent_comment_id": "",
-      "author": "星耀健身  朗教瘦",
-      "content": "腿不行呀",
-      "likes": 0,
-      "created_at": "1788445853",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15002326348269886240",
       "parent_comment_id": "",
       "author": "老骥",
@@ -219,42 +171,6 @@
       "content": "/:strong/:strong/:strong",
       "likes": 0,
       "created_at": "1787805387",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14996086765505550696",
-      "parent_comment_id": "",
-      "author": "王清茸",
-      "content": "哪家公司上市了[Doge]",
-      "likes": 2,
-      "created_at": "1787672849",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14996032153802312187",
-      "parent_comment_id": "",
-      "author": "那株凤尾竹",
-      "content": "一点都下健美，看这腿呀！",
-      "likes": 0,
-      "created_at": "1787666339",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14996026775299819946",
-      "parent_comment_id": "",
-      "author": "圆圆1176",
-      "content": "等上市[强]先预热[强][强][捂脸]",
-      "likes": 0,
-      "created_at": "1787665697",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -750,76 +666,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007630072680553418",
-      "parent_comment_id": "",
-      "author": "沈烈毅scandina",
-      "content": "董事长气质怎么像个街溜子",
-      "likes": 1,
-      "created_at": "1789048918",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15007977519132641785",
-      "parent_comment_id": "15007630072680553418",
-      "author": "万董健身日记",
-      "content": "这个叫年轻 气质有活力",
-      "likes": 0,
-      "created_at": "1789090337",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 61,
-  "reply_count": 3,
+  "primary_count": 53,
+  "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，共45条正面评论，多表达对万董的敬佩、赞美与支持鼓励；负面评论8条，主要涉及质疑上市进展及贬损身材和气质；中性评论11条，多为普通提问或含义不明。",
-    "negatives": [
-      {
-        "number": 2,
-        "reason": "质疑上市进展"
-      },
-      {
-        "number": 7,
-        "reason": "贬损肌肉一般"
-      },
-      {
-        "number": 13,
-        "reason": "贬损身材"
-      },
-      {
-        "number": 14,
-        "reason": "贬损腿不行"
-      },
-      {
-        "number": 19,
-        "reason": "质疑上市公司"
-      },
-      {
-        "number": 20,
-        "reason": "贬损不健美"
-      },
-      {
-        "number": 21,
-        "reason": "嘲讽等上市"
-      },
-      {
-        "number": 63,
-        "reason": "贬损气质像街溜子"
-      }
-    ],
-    "positive_count": 45,
+    "overall": "本批评论整体情绪非常积极，绝大多数为正面赞美和鼓励，另有少量中性提问或陈述，没有出现负面评论。",
+    "negatives": [],
+    "positive_count": 44,
     "neutral_count": 11,
-    "analyzed_count": 64,
+    "analyzed_count": 55,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
