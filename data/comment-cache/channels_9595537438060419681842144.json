@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9595537438060419681842144",
-  "started_at": 1796224200,
-  "completed_at": 1796224220,
+  "started_at": 1796267333,
+  "completed_at": 1796267402,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -13,8 +13,20 @@
       "parent_comment_id": "",
       "author": "艮古万象",
       "content": "发税票让大家核查一下",
-      "likes": 20,
+      "likes": 36,
       "created_at": "1796200588",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068181071717403523",
+      "parent_comment_id": "15067622624587094346",
+      "author": "陈建新",
+      "content": "己判刑缓刑2次了，估计离进去喝茶不远了。",
+      "likes": 0,
+      "created_at": "1796267160",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -25,7 +37,7 @@
       "parent_comment_id": "",
       "author": "站直了别趴下6990",
       "content": "三个亿，失忆，回忆，记忆！",
-      "likes": 7,
+      "likes": 17,
       "created_at": "1796215040",
       "content_unavailable": false,
       "media_only": false,
@@ -37,8 +49,83 @@
       "parent_comment_id": "",
       "author": "小陈",
       "content": "周全勇",
-      "likes": 5,
+      "likes": 9,
       "created_at": "1796192807",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067724191060855115",
+      "parent_comment_id": "",
+      "author": "ཌ༈铱༒鈊༈ད[Cat]ཌ༈而༒行༈ད",
+      "content": "[动画表情]",
+      "likes": 8,
+      "created_at": "1796212695",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "画面语义不明确",
+      "media_description": "男子在舞台上演讲，字幕反复出现“梭哈”并称其为智慧，结合视频文案宣传草根逆袭和拼搏，评论为空，无法判断态度。"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067817263411436875",
+      "parent_comment_id": "",
+      "author": "福牌熟食",
+      "content": "周子第二",
+      "likes": 6,
+      "created_at": "1796223791",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068027068789168522",
+      "parent_comment_id": "",
+      "author": "苏钰峰的旅程",
+      "content": "洪泽湖农场欢迎你",
+      "likes": 5,
+      "created_at": "1796248801",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067828877125360315",
+      "parent_comment_id": "",
+      "author": "[爱心]风生水起[爱心]",
+      "content": "万董～咱一起梭哈吧",
+      "likes": 5,
+      "created_at": "1796225175",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067769921010731440",
+      "parent_comment_id": "",
+      "author": "坚持坚持再坚持",
+      "content": "如果是上亿也有我的上万元投资呢",
+      "likes": 5,
+      "created_at": "1796218147",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068152250211568560",
+      "parent_comment_id": "15067769921010731440",
+      "author": "请叫我红领巾2178",
+      "content": "啊哈哈",
+      "likes": 0,
+      "created_at": "1796263724",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -49,7 +136,7 @@
       "parent_comment_id": "",
       "author": "李宝强",
       "content": "此生追随万百万\n​给个县长都不换\n​紧跟公司别掉队\n​无缘无悔就是干",
-      "likes": 4,
+      "likes": 5,
       "created_at": "1796195648",
       "content_unavailable": false,
       "media_only": false,
@@ -57,18 +144,32 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067724191060855115",
+      "comment_id": "15068077431888943639",
       "parent_comment_id": "",
-      "author": "ཌ༈铱༒鈊༈ད[猫]ཌ༈而༒行༈ད",
+      "author": "王秀艳",
       "content": "[动画表情]",
-      "likes": 3,
-      "created_at": "1796212695",
+      "likes": 4,
+      "created_at": "1796254805",
       "content_unavailable": true,
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
+      "media_reason": "资源地址不可用"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067737400935057583",
+      "parent_comment_id": "",
+      "author": "阿文",
+      "content": "[捂脸][动画表情]",
+      "likes": 4,
+      "created_at": "1796214270",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0,
+      "media_status": "unavailable",
       "media_reason": "画面语义不明确",
-      "media_description": "视频展示男子在舞台上演讲并配有梭哈字幕，评论为空，无法判断态度。"
+      "media_description": "画面为手持刀切割绿色植物根部，评论仅含捂脸动画表情，无明确讽刺或隐喻指向，含义不清"
     },
     {
       "platform": "channels",
@@ -76,8 +177,49 @@
       "parent_comment_id": "",
       "author": "中国游客",
       "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强]",
-      "likes": 3,
+      "likes": 4,
       "created_at": "1796203603",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067822487857732401",
+      "parent_comment_id": "",
+      "author": "金泽强",
+      "content": "[动画表情]",
+      "likes": 3,
+      "created_at": "1796224413",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 1,
+      "media_status": "unavailable",
+      "media_reason": "资源地址不可用"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068061921148144523",
+      "parent_comment_id": "15067822487857732401",
+      "author": "鑫缘6568",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1796252956",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "画面语义不明确",
+      "media_description": "无毛幼鸟行走配励志文字，评论为动画表情，含义不清"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067767553363679261",
+      "parent_comment_id": "",
+      "author": "樂",
+      "content": "旁边的人都交钱入会了吗",
+      "likes": 3,
+      "created_at": "1796217865",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -96,36 +238,236 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067817263411436875",
+      "comment_id": "15068182595167132222",
       "parent_comment_id": "",
-      "author": "福牌熟食",
-      "content": "周子第二",
+      "author": "用户0537458084",
+      "content": "去年上市60多家企业有见到收过的吗？",
       "likes": 0,
-      "created_at": "1796223791",
+      "created_at": "1796267341",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
     },
     {
       "platform": "channels",
-      "comment_id": "15067806758222564103",
+      "comment_id": "15068160801374936559",
       "parent_comment_id": "",
-      "author": "JamYin",
-      "content": "这人[Doge]不是11月来美国上市的那只？",
+      "author": "驰骋万里3896",
+      "content": "说是在美国AAQL上市了，又打电话给我交1280元再赠给我30个骨是真的吗？",
       "likes": 0,
-      "created_at": "1796222538",
+      "created_at": "1796264743",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
     },
     {
       "platform": "channels",
-      "comment_id": "15067805869657819768",
+      "comment_id": "15068144814196657699",
       "parent_comment_id": "",
-      "author": "都好",
-      "content": "什么时候把本金给我们",
+      "author": "让每个家庭都有一个懂辩证的人",
+      "content": "不是上市了吗？股票代码呢",
+      "likes": 1,
+      "created_at": "1796262838",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068141843274075073",
+      "parent_comment_id": "",
+      "author": "吊州大牛",
+      "content": "[动画表情]",
       "likes": 0,
-      "created_at": "1796222432",
+      "created_at": "1796262483",
+      "content_unavailable": false,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "analyzed",
+      "media_reason": "",
+      "media_description": "手写文字“呸”，表达轻蔑。",
+      "visual_sentiment": "negative",
+      "analysis_content": "图片或表情描述：手写文字“呸”，表达轻蔑。"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068138688775003108",
+      "parent_comment_id": "",
+      "author": "放翁",
+      "content": "听着！头上三尺有神灵！明白吗？",
+      "likes": 0,
+      "created_at": "1796262107",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068131769755569011",
+      "parent_comment_id": "",
+      "author": "刘尊海",
+      "content": "快了",
+      "likes": 0,
+      "created_at": "1796261283",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068123273757989707",
+      "parent_comment_id": "",
+      "author": "罙港",
+      "content": "进去以后记得不要弯腰捡肥皂哈[捂脸]",
+      "likes": 1,
+      "created_at": "1796260270",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068106137841573345",
+      "parent_comment_id": "",
+      "author": "钟",
+      "content": "上市了吗？之前天天说敲钟",
+      "likes": 1,
+      "created_at": "1796258227",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068087485102955336",
+      "parent_comment_id": "",
+      "author": "淡淡如水",
+      "content": "[捂脸]",
+      "likes": 0,
+      "created_at": "1796256003",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068084316927887395",
+      "parent_comment_id": "",
+      "author": "雁飞7081",
+      "content": "又一个大师",
+      "likes": 0,
+      "created_at": "1796255626",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068084198203334040",
+      "parent_comment_id": "",
+      "author": "YuFang",
+      "content": "敲钟呢？[得意]",
+      "likes": 0,
+      "created_at": "1796255612",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068055057206217042",
+      "parent_comment_id": "",
+      "author": "淡淡的忧伤1887",
+      "content": "[动画表情]",
+      "likes": 0,
+      "created_at": "1796252138",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "画面语义不明确",
+      "media_description": "评论为空，画面为两人对视大笑，结合视频文案为励志内容，无明确情感倾向"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068029500166572917",
+      "parent_comment_id": "",
+      "author": "蔡保华",
+      "content": "他爷爷是金矿的",
+      "likes": 0,
+      "created_at": "1796249091",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067996604438878700",
+      "parent_comment_id": "",
+      "author": "徐桂娣",
+      "content": "出生于农村的草根，到如今身价过亿的老总，55岁 他还在拼，只为不辜负每一份信任！#万全通 #新健康运动 #健康运动",
+      "likes": 2,
+      "created_at": "1796245170",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067994316591859791",
+      "parent_comment_id": "",
+      "author": "邱（跨越出圈（平安行",
+      "content": "上市了吗？",
+      "likes": 0,
+      "created_at": "1796244897",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067937204328859904",
+      "parent_comment_id": "",
+      "author": "郭馥榕",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1796238089",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067926230364330648",
+      "parent_comment_id": "",
+      "author": "凌云壮志",
+      "content": "做人真诚就好",
+      "likes": 2,
+      "created_at": "1796236780",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067875572140743822",
+      "parent_comment_id": "",
+      "author": "中国队长",
+      "content": "敲终没有[呲牙]",
+      "likes": 2,
+      "created_at": "1796230741",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067830528142482674",
+      "parent_comment_id": "",
+      "author": "优视2026",
+      "content": "没跑路？",
+      "likes": 2,
+      "created_at": "1796225372",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -156,42 +498,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067769921010731440",
-      "parent_comment_id": "",
-      "author": "坚持坚持再坚持",
-      "content": "如果是上亿也有我的上万元投资呢",
-      "likes": 1,
-      "created_at": "1796218147",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067767553363679261",
-      "parent_comment_id": "",
-      "author": "樂",
-      "content": "旁边的人都交钱入会了吗",
-      "likes": 0,
-      "created_at": "1796217865",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067761921733041017",
-      "parent_comment_id": "",
-      "author": "咖啡",
-      "content": "看着这群人，突然我不骂人了[捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1796217193",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15067756283625081415",
       "parent_comment_id": "",
       "author": "鲤鱼跳龙门",
@@ -213,21 +519,6 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067737400935057583",
-      "parent_comment_id": "",
-      "author": "阿文",
-      "content": "[捂脸][动画表情]",
-      "likes": 1,
-      "created_at": "1796214270",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
-      "media_description": "画面为手持刀具切割绿色植物根部，评论仅含捂脸动画表情，无明确讽刺或隐喻指向，含义不清"
     },
     {
       "platform": "channels",
@@ -261,7 +552,7 @@
       "parent_comment_id": "",
       "author": "袁袁9435",
       "content": "万董事长，辛苦了。[强][强][强][强][强][强][强][强]",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1796208415",
       "content_unavailable": false,
       "media_only": false,
@@ -280,7 +571,7 @@
       "replies": 0,
       "media_status": "unavailable",
       "media_reason": "画面语义不明确",
-      "media_description": "多名女性室内并排行走，中间红衣，两侧浅色外套，有运动模糊"
+      "media_description": "多名女性并排行走，中间红衣两侧浅色套装，画面有噪点，无文字"
     },
     {
       "platform": "channels",
@@ -474,6 +765,270 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15068153619256708383",
+      "parent_comment_id": "",
+      "author": "浙江辉煌船务",
+      "content": "人生平安才是福，骗到最后进局子，国家正在严打，严查，真的不要命，要财[捂脸]",
+      "likes": 0,
+      "created_at": "1796263887",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068152288566577740",
+      "parent_comment_id": "",
+      "author": "中国台湾蔬菜肉类高端机械",
+      "content": "继续梭哈",
+      "likes": 0,
+      "created_at": "1796263729",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068145883534134941",
+      "parent_comment_id": "",
+      "author": "彭志家",
+      "content": "税务局该查查这些人的税了",
+      "likes": 0,
+      "created_at": "1796262965",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068131199067950408",
+      "parent_comment_id": "",
+      "author": "Jerry Shao",
+      "content": "坑蒙拐骗，究竟哪些韭菜会相信他们？",
+      "likes": 0,
+      "created_at": "1796261215",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068127199004789119",
+      "parent_comment_id": "",
+      "author": "金刀",
+      "content": "早进晚进早晚进。",
+      "likes": 0,
+      "created_at": "1796260738",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068117868855827862",
+      "parent_comment_id": "",
+      "author": "专注卫浴五金",
+      "content": "割命根子的男人",
+      "likes": 0,
+      "created_at": "1796259626",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068117800584616515",
+      "parent_comment_id": "",
+      "author": "杰哥2958",
+      "content": "都是老头老太太[捂脸]",
+      "likes": 0,
+      "created_at": "1796259617",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068112694952857205",
+      "parent_comment_id": "",
+      "author": "乐今赏古",
+      "content": "这种场面都是团队包装出来的。",
+      "likes": 0,
+      "created_at": "1796259009",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068111351632104470",
+      "parent_comment_id": "",
+      "author": "曾经的曾经56司通",
+      "content": "不得不承认：割韭菜的还是挣大米了！",
+      "likes": 1,
+      "created_at": "1796258849",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068099720770619788",
+      "parent_comment_id": "",
+      "author": "董辰伟",
+      "content": "身价过亿？天天在外诈骗",
+      "likes": 0,
+      "created_at": "1796257462",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068099152719387450",
+      "parent_comment_id": "",
+      "author": "叶永超",
+      "content": "小人玩套路，高人讲诚信！万炳水这种人一文不值！",
+      "likes": 1,
+      "created_at": "1796257394",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068094042210372194",
+      "parent_comment_id": "",
+      "author": "迎风布阵-老魏",
+      "content": "传销诈骗犯，还钱",
+      "likes": 0,
+      "created_at": "1796256785",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068093604691974341",
+      "parent_comment_id": "",
+      "author": "吴焕宰.台州",
+      "content": "走路都跌跌撞撞的人，根本不稳。",
+      "likes": 0,
+      "created_at": "1796256733",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068093300401839029",
+      "parent_comment_id": "",
+      "author": "好运书院街",
+      "content": "过亿的身价都是韭菜们给的",
+      "likes": 1,
+      "created_at": "1796256697",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068078339657832813",
+      "parent_comment_id": "",
+      "author": "清茶一杯",
+      "content": "传销头目",
+      "likes": 1,
+      "created_at": "1796254913",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068068001732368567",
+      "parent_comment_id": "",
+      "author": "单硅酸",
+      "content": "频繁出镜的人都是骗子",
+      "likes": 1,
+      "created_at": "1796253681",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068061761197574879",
+      "parent_comment_id": "",
+      "author": "A言出法随",
+      "content": "就一老百姓装B呀",
+      "likes": 1,
+      "created_at": "1796252937",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068046258422553524",
+      "parent_comment_id": "",
+      "author": "地毯草皮PⅤc地板胶安装阿国",
+      "content": "都是皮包公司，身份都是自己给的[捂脸]",
+      "likes": 1,
+      "created_at": "1796251089",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068035571269306975",
+      "parent_comment_id": "",
+      "author": "青天云端",
+      "content": "满嘴跑火车的人而已，忽悠傻子去听课，听完课更穷了",
+      "likes": 0,
+      "created_at": "1796249815",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068029576590399811",
+      "parent_comment_id": "",
+      "author": "老刘聊运维",
+      "content": "中国咋这么多这些人了",
+      "likes": 0,
+      "created_at": "1796249100",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067934747722516765",
+      "parent_comment_id": "",
+      "author": "🥀এ᭄凉城旧ꦿ梦[emoji]ོ࿐ᩚ",
+      "content": "迟早进去",
+      "likes": 0,
+      "created_at": "1796237796",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067837466750098052",
+      "parent_comment_id": "",
+      "author": "郑邦华",
+      "content": "周梭哈进去了，万人毛还远吗？！",
+      "likes": 0,
+      "created_at": "1796226199",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15067591158556073155",
       "parent_comment_id": "",
       "author": "秋实0752",
@@ -485,38 +1040,218 @@
       "replies": 0,
       "media_status": "unavailable",
       "media_reason": "画面语义不明确",
-      "media_description": "画面为多人室内行走，无文字与评论，文案讲述草根奋斗故事，无讽刺或负面表达。"
+      "media_description": "画面为多名女性在室内走廊行走，无可见文字与评论，文案讲述草根逆袭故事，整体无明确讽刺或负面表达"
     }
   ],
-  "primary_count": 38,
-  "reply_count": 0,
+  "primary_count": 80,
+  "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，共18条正面评论，多使用点赞表情和赞美言辞；中性评论13条，主要为提问或含义不明；负面评论3条，表现为质疑、催促还款或嘲讽。",
+    "overall": "本批评论情感两极分化：部分用户明确表达赞美、感谢和支持（点赞表情、感恩万董等），但大量评论为负面，集中质疑上市真实性、税务合规、传销诈骗、人身攻击和入狱威胁，整体负面情绪显著。计数显示正面19条、中性13条、负面48条，负面占多数。",
     "negatives": [
       {
+        "number": 1,
+        "reason": "要求发税票核查，隐含对公司税务合规的质疑"
+      },
+      {
+        "number": 2,
+        "reason": "称对方已判刑缓刑，预测将入狱，属恶意诽谤和威胁"
+      },
+      {
+        "number": 3,
+        "reason": "用“失忆”等词暗讽身价三亿的说法不可信"
+      },
+      {
+        "number": 6,
+        "reason": "“周子第二”暗指对方与已出事者类似，含贬损"
+      },
+      {
+        "number": 7,
+        "reason": "“洪泽湖农场欢迎你”暗指监狱，属嘲讽威胁"
+      },
+      {
+        "number": 8,
+        "reason": "“梭哈”在此语境含赌博、冒险讽刺意味"
+      },
+      {
         "number": 9,
-        "reason": "质疑上市真实性，含嘲讽意味"
+        "reason": "暗示自己投资上万元，质疑资金去向"
       },
       {
         "number": 10,
-        "reason": "催促归还本金，表达不满"
+        "reason": "“啊哈哈”对投资质疑的嘲讽回应"
       },
       {
-        "number": 15,
-        "reason": "嘲讽意味，暗示这群人行为可笑"
+        "number": 17,
+        "reason": "质疑是否交钱入会，暗示传销模式"
+      },
+      {
+        "number": 19,
+        "reason": "质疑上市企业数量真实性"
+      },
+      {
+        "number": 20,
+        "reason": "质疑上市真实性并提及交钱赠骨，暗示骗局"
+      },
+      {
+        "number": 21,
+        "reason": "质问股票代码，质疑上市真实性"
+      },
+      {
+        "number": 22,
+        "reason": "手写“呸”表达轻蔑辱骂"
+      },
+      {
+        "number": 23,
+        "reason": "“头上三尺有神灵”暗含警告和威胁"
+      },
+      {
+        "number": 25,
+        "reason": "“进去以后捡肥皂”暗指入狱并含性侮辱"
+      },
+      {
+        "number": 26,
+        "reason": "质疑上市承诺，催促敲钟"
+      },
+      {
+        "number": 28,
+        "reason": "“又一个大师”含嘲讽贬损"
+      },
+      {
+        "number": 29,
+        "reason": "“敲钟呢？”带得意表情，嘲讽上市未兑现"
+      },
+      {
+        "number": 31,
+        "reason": "暗示对方靠爷爷金矿而非草根奋斗，质疑人设"
+      },
+      {
+        "number": 33,
+        "reason": "质问上市，质疑承诺"
+      },
+      {
+        "number": 36,
+        "reason": "“敲终”谐音“敲钟”并带呲牙，嘲讽上市未兑现"
+      },
+      {
+        "number": 37,
+        "reason": "“没跑路？”质疑公司诚信"
+      },
+      {
+        "number": 46,
+        "reason": "“梭哈”在此语境含赌博、冒险讽刺意味"
+      },
+      {
+        "number": 49,
+        "reason": "质疑运动为何需要卖单，暗示传销"
+      },
+      {
+        "number": 51,
+        "reason": "要求分享投资资金，质疑资金去向和信任"
+      },
+      {
+        "number": 53,
+        "reason": "“万子”含轻蔑称呼"
+      },
+      {
+        "number": 61,
+        "reason": "称骗到最后进局子，警告严打，属威胁贬损"
+      },
+      {
+        "number": 62,
+        "reason": "“继续梭哈”含赌博讽刺意味"
+      },
+      {
+        "number": 63,
+        "reason": "要求税务局查税，质疑税务合规"
+      },
+      {
+        "number": 64,
+        "reason": "称坑蒙拐骗，骂相信者是韭菜，恶意贬损"
+      },
+      {
+        "number": 65,
+        "reason": "“早进晚进早晚进”暗指入狱，威胁嘲讽"
+      },
+      {
+        "number": 66,
+        "reason": "“割命根子的男人”恶意贬损"
+      },
+      {
+        "number": 67,
+        "reason": "“都是老头老太太”带捂脸，嘲讽参与者"
+      },
+      {
+        "number": 68,
+        "reason": "称场面是团队包装，质疑真实性"
+      },
+      {
+        "number": 69,
+        "reason": "称割韭菜挣大米，讽刺贬损"
+      },
+      {
+        "number": 70,
+        "reason": "称天天在外诈骗，恶意诽谤"
+      },
+      {
+        "number": 71,
+        "reason": "称万炳水一文不值，人身攻击"
+      },
+      {
+        "number": 72,
+        "reason": "称传销诈骗犯并要求还钱，辱骂诽谤"
+      },
+      {
+        "number": 73,
+        "reason": "嘲讽走路不稳，贬损"
+      },
+      {
+        "number": 74,
+        "reason": "称身价过亿都是韭菜给的，讽刺贬损"
+      },
+      {
+        "number": 75,
+        "reason": "称传销头目，恶意诽谤"
+      },
+      {
+        "number": 76,
+        "reason": "称频繁出镜的人都是骗子，恶意诽谤"
+      },
+      {
+        "number": 77,
+        "reason": "称老百姓装B，辱骂贬损"
+      },
+      {
+        "number": 78,
+        "reason": "称皮包公司身份自己给，质疑贬损"
+      },
+      {
+        "number": 79,
+        "reason": "称满嘴跑火车忽悠傻子，辱骂贬损"
+      },
+      {
+        "number": 80,
+        "reason": "“中国咋这么多这些人了”含贬损嘲讽"
+      },
+      {
+        "number": 81,
+        "reason": "“迟早进去”暗指入狱，威胁嘲讽"
+      },
+      {
+        "number": 82,
+        "reason": "称周梭哈进去了，问万人毛还远吗，威胁嘲讽"
       }
     ],
-    "positive_count": 18,
+    "positive_count": 19,
     "neutral_count": 13,
-    "analyzed_count": 34,
+    "analyzed_count": 80,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 4
+    "unavailable_count": 3
   },
   "video": {
     "description": "出生于农村的草根，到如今身价过亿的老总，55岁 他还在拼，只为不辜负每一份信任！#万全通 #新健康运动 #健康运动",
