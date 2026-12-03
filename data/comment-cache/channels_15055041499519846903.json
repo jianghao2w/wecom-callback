@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15055041499519846903",
-  "started_at": 1796200897,
-  "completed_at": 1796200916,
+  "started_at": 1796289559,
+  "completed_at": 1796289577,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -45,18 +45,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067581159140559680",
-      "parent_comment_id": "",
-      "author": "黄药师",
-      "content": "哈佛大学博士，证书呢",
-      "likes": 0,
-      "created_at": "1796195645",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15066716786916662021",
       "parent_comment_id": "",
       "author": "观沧海3645",
@@ -67,7 +55,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "画面为男子坐在桌前，字幕“现在开始点名”，评论为空，无明确情感表达"
     },
     {
@@ -142,7 +130,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "视频展示幼儿在推车中转头眨眼，画面文字为“切”，评论为空，无明确讽刺或祝福语境。"
     },
     {
@@ -521,6 +509,18 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068310046383082799",
+      "parent_comment_id": "",
+      "author": "吕君",
+      "content": "作死",
+      "likes": 0,
+      "created_at": "1796282535",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
   "primary_count": 41,
@@ -529,21 +529,21 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量点赞、爱心表情和鼓励性话语，表达对万董的赞美与感谢；另有少数中性提问和陈述，仅有一条质疑学历证书的负面评论。分类计数为正面30条、中性9条、负面1条。",
+    "overall": "本批评论以正面为主，多数为点赞表情、鼓励支持和辛苦慰问；少数中性提问或陈述；仅一条负面辱骂。总计正面30条、中性11条、负面1条。",
     "negatives": [
       {
-        "number": 4,
-        "reason": "质疑学历证书，含质疑贬损"
+        "number": 42,
+        "reason": "“作死”为贬损辱骂"
       }
     ],
     "positive_count": 30,
-    "neutral_count": 9,
-    "analyzed_count": 40,
+    "neutral_count": 11,
+    "analyzed_count": 42,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 2
+    "unavailable_count": 0
   },
   "video": {
     "description": "每天不同的会议开到晚，吃饭只有车上对付一下——55岁董事长的日常#万全通 #新健康运动 #健康运动",
