@@ -2,7 +2,7 @@
   "status": "failed",
   "platform": "channels",
   "content_id": "15063953891783477757",
-  "started_at": 1796287519,
+  "started_at": 1796288239,
   "completed_at": 1796200379,
   "pages": 0,
   "page_limit_reached": false,
@@ -1012,5 +1012,5 @@
     "create_time": 1795763241,
     "account_name": "万董健身日记"
   },
-  "error": "Locator.screenshot: Timeout 1993ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
+  "error": "Locator.screenshot: Timeout 1996ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
 }
