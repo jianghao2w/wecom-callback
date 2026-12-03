@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9727520488591946286197234",
-  "started_at": 1796195106,
-  "completed_at": 1796195115,
+  "started_at": 1796276671,
+  "completed_at": 1796276688,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -209,18 +209,6 @@
       "created_at": "1789009334",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15010159930514611004",
-      "parent_comment_id": "15007298018105105461",
-      "author": "张爱华[emoji]",
-      "content": "万总所有的美满幸福都得到了、别忘所有的老人们宝贝们的结果钱啥时到手你自己高兴了、大家可流泪了、老人们开始因为能见彩虹但是见到的可是黑暗十年也没见到光[流泪][流泪][流泪][流泪][流泪][流泪][流泪]",
-      "likes": 5,
-      "created_at": "1789350501",
-      "content_unavailable": false,
-      "media_only": false,
       "replies": 0
     },
     {
@@ -273,21 +261,16 @@
     }
   ],
   "primary_count": 21,
-  "reply_count": 1,
+  "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，多为点赞表情和赞美祝福；中性评论2条；负面评论1条，为第18条质疑承诺未兑现、表达失望。",
-    "negatives": [
-      {
-        "number": 18,
-        "reason": "质疑承诺未兑现，表达失望与催促"
-      }
-    ],
+    "overall": "本批评论整体氛围正面积极，以点赞、爱心表情和赞美祝福为主，共19条正面、2条中性、0条负面；其中仅有一条捂脸表情含义不明，判为中性。",
+    "negatives": [],
     "positive_count": 19,
     "neutral_count": 2,
-    "analyzed_count": 22,
+    "analyzed_count": 21,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
