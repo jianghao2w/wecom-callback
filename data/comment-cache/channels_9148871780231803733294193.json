@@ -2,11 +2,23 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9148871780231803733294193",
-  "started_at": 1796308758,
-  "completed_at": 1796308776,
+  "started_at": 1796312418,
+  "completed_at": 1796312435,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15068430096625442011",
+      "parent_comment_id": "",
+      "author": "云盈路531",
+      "content": "幸福的一家人[玫瑰][玫瑰][玫瑰][合十][合十][合十][强][强][强]",
+      "likes": 3,
+      "created_at": "1796296846",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
     {
       "platform": "channels",
       "comment_id": "15068369393528871706",
@@ -15,6 +27,30 @@
       "content": "梭哈第二[捂脸][捂脸][捂脸]",
       "likes": 3,
       "created_at": "1796289610",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068543750598691018",
+      "parent_comment_id": "",
+      "author": "[指环]英子[emoji][emoji]",
+      "content": "幸福的一家人[玫瑰][玫瑰][玫瑰][合十][合十][合十][强][强][强]",
+      "likes": 0,
+      "created_at": "1796310395",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068540739013975540",
+      "parent_comment_id": "",
+      "author": "春景",
+      "content": "[强][强][强][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1796310036",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -51,18 +87,6 @@
       "content": "这上市了，到底在买什么呀？",
       "likes": 1,
       "created_at": "1796297382",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15068430096625442011",
-      "parent_comment_id": "",
-      "author": "云盈路531",
-      "content": "幸福的一家人[玫瑰][玫瑰][玫瑰][合十][合十][合十][强][强][强]",
-      "likes": 2,
-      "created_at": "1796296846",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -152,26 +176,26 @@
       "replies": 0
     }
   ],
-  "primary_count": 12,
+  "primary_count": 14,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，共9条，内容多为点赞表情及感恩、称楷模、慰问辛苦等表达；另有2条负面评论，分别质疑入股兑现和上市买什么；还有1条含义不明，判为中性。",
+    "overall": "本批评论整体以正面情绪为主，多数表达赞美、感恩和支持；少数评论质疑入股兑现和上市业务，属于负面；另有一条含义不明，判为中性。分类计数为正面11条、中性1条、负面2条。",
     "negatives": [
       {
-        "number": 3,
-        "reason": "质疑入股能否兑现，表达对公司或承诺的不信任"
+        "number": 6,
+        "reason": "质疑入股兑现，表达对公司或承诺的质疑"
       },
       {
-        "number": 4,
-        "reason": "质疑上市到底在买什么，含嘲讽与不信任"
+        "number": 7,
+        "reason": "质疑上市后买什么，表达对公司或业务的质疑"
       }
     ],
-    "positive_count": 9,
+    "positive_count": 11,
     "neutral_count": 1,
-    "analyzed_count": 12,
+    "analyzed_count": 14,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
