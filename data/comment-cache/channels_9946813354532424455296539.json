@@ -2,35 +2,11 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9946813354532424455296539",
-  "started_at": 1796195572,
-  "completed_at": 1796195585,
+  "started_at": 1796277361,
+  "completed_at": 1796277380,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
-    {
-      "platform": "channels",
-      "comment_id": "14995072519536056863",
-      "parent_comment_id": "",
-      "author": "盗龄健康",
-      "content": "全球各地有2000多家实体店，谁说没有店了，不了解就不要评价，赶紧回家[合十][合十][合十]",
-      "likes": 6,
-      "created_at": "1787551941",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15006612021386349146",
-      "parent_comment_id": "14995072519536056863",
-      "author": "张镒麟zyl",
-      "content": "哈哈哈[捂脸]",
-      "likes": 1,
-      "created_at": "1788927557",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
     {
       "platform": "channels",
       "comment_id": "14995090477489789448",
@@ -123,30 +99,6 @@
       "content": "有前任性",
       "likes": 0,
       "created_at": "1788742892",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002992777030013105",
-      "parent_comment_id": "",
-      "author": "海天一色",
-      "content": "上市了吗？[捂脸][捂脸][捂脸]",
-      "likes": 2,
-      "created_at": "1788496110",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14999649245547206713",
-      "parent_comment_id": "",
-      "author": "杨开云1008",
-      "content": "公司啥时候上市了？",
-      "likes": 0,
-      "created_at": "1788097530",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -271,7 +223,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -281,18 +233,6 @@
       "content": "可敬可佩[合十][合十][合十]",
       "likes": 0,
       "created_at": "1787817167",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14997215361116805509",
-      "parent_comment_id": "",
-      "author": "好运连连",
-      "content": "上市老总[捂脸][捂脸][捂脸][捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1787807388",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -341,18 +281,6 @@
       "content": "[强][强]",
       "likes": 0,
       "created_at": "1787750280",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14996638610350348885",
-      "parent_comment_id": "",
-      "author": "钱",
-      "content": "你是哪家公市上市了，老总请报出上市公司名称",
-      "likes": 0,
-      "created_at": "1787738634",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -429,7 +357,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 返回的作品归属或发布时间无法核验"
     },
     {
       "platform": "channels",
@@ -733,18 +661,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "14995075480581380271",
-      "parent_comment_id": "",
-      "author": "金8878098",
-      "content": "还不如我呢身体表现！身价比不了[Facepalm]",
-      "likes": 0,
-      "created_at": "1787552294",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "14995068589268208159",
       "parent_comment_id": "",
       "author": "刘里军1094",
@@ -829,30 +745,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15025681082507790943",
-      "parent_comment_id": "",
-      "author": "李子",
-      "content": "早市吗",
-      "likes": 0,
-      "created_at": "1791200766",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "14995935678308555113",
-      "parent_comment_id": "",
-      "author": "昊罡",
-      "content": "万董事长几个老婆生了五个孩子？",
-      "likes": 0,
-      "created_at": "1787654838",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "14995069427848645146",
       "parent_comment_id": "",
       "author": "刘里军1094",
@@ -864,50 +756,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 70,
-  "reply_count": 1,
+  "primary_count": 62,
+  "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共49条正面评论，多使用点赞、爱心等表情表达对万董的鼓励与支持；中性评论13条，包含少量提问和含义不明内容；负面评论8条，主要对上市真实性提出质疑或嘲讽。",
-    "negatives": [
-      {
-        "number": 1,
-        "reason": "反驳并带有指责语气，让不了解的人回家，具有攻击性"
-      },
-      {
-        "number": 11,
-        "reason": "质疑上市，带有嘲讽表情"
-      },
-      {
-        "number": 12,
-        "reason": "质疑公司上市时间"
-      },
-      {
-        "number": 24,
-        "reason": "使用捂脸表情，对上市老总称呼带有嘲讽"
-      },
-      {
-        "number": 29,
-        "reason": "质疑上市公司名称，带有质问语气"
-      },
-      {
-        "number": 61,
-        "reason": "贬低对方身体表现不如自己，带有嘲讽"
-      },
-      {
-        "number": 69,
-        "reason": "谐音“早市”嘲讽上市"
-      },
-      {
-        "number": 70,
-        "reason": "询问私生活，带有恶意八卦和攻击性"
-      }
-    ],
+    "overall": "本批评论绝大多数为正面赞美、支持和鼓励，少量中性提问或陈述，无负面评论。",
+    "negatives": [],
     "positive_count": 49,
-    "neutral_count": 13,
-    "analyzed_count": 70,
+    "neutral_count": 12,
+    "analyzed_count": 61,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
