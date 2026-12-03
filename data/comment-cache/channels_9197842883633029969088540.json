@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9197842883633029969088540",
-  "started_at": 1796194724,
-  "completed_at": 1796194730,
+  "started_at": 1796275651,
+  "completed_at": 1796275670,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -55,7 +55,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -69,7 +69,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -83,7 +83,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -97,7 +97,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -142,7 +142,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论均为点赞表情或明确鼓励赞美，整体情绪积极正面，共6条正面评论，无中立或负面评论。",
+    "overall": "所有评论均为点赞表情或明确鼓励赞美，整体情绪积极正面，无负面内容。",
     "negatives": [],
     "positive_count": 6,
     "neutral_count": 0,
