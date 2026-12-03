@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9240133520658009765163116",
-  "started_at": 1796194865,
-  "completed_at": 1796194870,
+  "started_at": 1796276071,
+  "completed_at": 1796276076,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -43,7 +43,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -244,10 +244,15 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含15条正面评论、3条中性评论和0条负面评论。正面评论多为点赞表情以及对万总的信任与感恩；中性评论为普通询问，未出现负面内容。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，包含多条赞美和感恩表达，另有少数中性提问，以及一条对上市承诺的质疑。",
+    "negatives": [
+      {
+        "number": 9,
+        "reason": "对上市承诺的质疑"
+      }
+    ],
     "positive_count": 15,
-    "neutral_count": 3,
+    "neutral_count": 2,
     "analyzed_count": 18,
     "classification_valid": true,
     "themes": [],
