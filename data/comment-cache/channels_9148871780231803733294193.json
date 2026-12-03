@@ -1,0 +1,174 @@
+{
+  "status": "complete",
+  "platform": "channels",
+  "content_id": "9148871780231803733294193",
+  "started_at": 1796305098,
+  "completed_at": 1796305116,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15068369393528871706",
+      "parent_comment_id": "",
+      "author": "一叶拂尘",
+      "content": "梭哈第二[捂脸][捂脸][捂脸]",
+      "likes": 3,
+      "created_at": "1796289610",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068443378679422432",
+      "parent_comment_id": "",
+      "author": "百合竹溪",
+      "content": "前几年入的股，有兑现的吗",
+      "likes": 0,
+      "created_at": "1796298429",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068434596949593626",
+      "parent_comment_id": "",
+      "author": "一维6014",
+      "content": "这上市了，到底在买什么呀？",
+      "likes": 0,
+      "created_at": "1796297382",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068430096625442011",
+      "parent_comment_id": "",
+      "author": "云盈路531",
+      "content": "幸福的一家人[玫瑰][玫瑰][玫瑰][合十][合十][合十][强][强][强]",
+      "likes": 0,
+      "created_at": "1796296846",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068415024392968237",
+      "parent_comment_id": "",
+      "author": "寒冰",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 1,
+      "created_at": "1796295049",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068413691501218665",
+      "parent_comment_id": "",
+      "author": "李宝强",
+      "content": "感恩万董",
+      "likes": 0,
+      "created_at": "1796294890",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068395046147594950",
+      "parent_comment_id": "",
+      "author": "林美珍6050",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796292668",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068390947391671459",
+      "parent_comment_id": "",
+      "author": "番茄西红柿",
+      "content": "万董  楷模",
+      "likes": 0,
+      "created_at": "1796292179",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068379195470649551",
+      "parent_comment_id": "",
+      "author": "彭木财",
+      "content": "[强][强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1796290778",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068363703822392779",
+      "parent_comment_id": "",
+      "author": "颜姣美13875424627",
+      "content": "万董您辛苦了！吃苦了！[强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1796288931",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15068340168710884819",
+      "parent_comment_id": "",
+      "author": "祭酒",
+      "content": "万董您辛苦了！吃苦了！[强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1796286126",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 11,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "本批评论整体以正面为主，多条用强和爱心表情表达对万董的赞美、感谢与支持；少数评论质疑入股兑现和上市实质，含不信任与嘲讽，判为负面；另有一条含义不明判为中性。计数：正面8条，中性1条，负面2条。",
+    "negatives": [
+      {
+        "number": 2,
+        "reason": "质疑入股能否兑现，表达对公司或承诺的不信任"
+      },
+      {
+        "number": 3,
+        "reason": "质疑上市后到底在买什么，含嘲讽与不信任"
+      }
+    ],
+    "positive_count": 8,
+    "neutral_count": 1,
+    "analyzed_count": 11,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "二十出头就远赴海外打拼，如今身价过亿，55岁携妻带子重回故乡，回看这一路走来真的不容易!#万全通 #新健康运动 #健康运动 #回家",
+    "create_time": 1796283458,
+    "account_name": "万董健身日记"
+  }
+}
