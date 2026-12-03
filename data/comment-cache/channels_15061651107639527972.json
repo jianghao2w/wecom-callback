@@ -1,8 +1,8 @@
 {
-  "status": "complete",
+  "status": "failed",
   "platform": "channels",
   "content_id": "15061651107639527972",
-  "started_at": 1796200537,
+  "started_at": 1796285238,
   "completed_at": 1796200556,
   "pages": 0,
   "page_limit_reached": false,
@@ -494,5 +494,6 @@
     "description": "大道之行 贵在坚持，心有方向 不惧外界杂音，根基扎得越深，后面走得才会越稳！！#万全通 #新健康运动 #健康运动 #健康",
     "create_time": 1795488728,
     "account_name": "万董健身日记"
-  }
+  },
+  "error": "Locator.screenshot: Timeout 1995ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
 }
