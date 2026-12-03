@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9164109694944947680264482",
-  "started_at": 1796194753,
-  "completed_at": 1796194764,
+  "started_at": 1796275771,
+  "completed_at": 1796275789,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -698,10 +698,19 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论绝大多数为正面，集中赞美董事长/万总孝顺、认同百善孝为先并配以点赞表情；少数为普通提问或含义不明的中性评论，无负面评论。",
-    "negatives": [],
+    "overall": "本批评论以正面为主，共51条，普遍赞美孝顺；中性4条，多为提问或建议；负面2条，涉及质疑上市公司身份和催促特定日期。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "催促特定日期看表现，隐含对承诺或进展的期待与压力"
+      },
+      {
+        "number": 14,
+        "reason": "连续问号质疑上市公司身份，表达怀疑"
+      }
+    ],
     "positive_count": 51,
-    "neutral_count": 6,
+    "neutral_count": 4,
     "analyzed_count": 57,
     "classification_valid": true,
     "themes": [],
