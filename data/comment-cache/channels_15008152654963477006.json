@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15008152654963477006",
-  "started_at": 1796198677,
-  "completed_at": 1796198697,
+  "started_at": 1796291357,
+  "completed_at": 1796291376,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -37,7 +37,7 @@
       "parent_comment_id": "15012370105986063108",
       "author": "万董健身日记",
       "content": "一直在路上，一直在努力，不会忘记的[Worship]",
-      "likes": 8,
+      "likes": 9,
       "created_at": "1789710890",
       "content_unavailable": false,
       "media_only": false,
@@ -115,7 +115,7 @@
       "media_only": true,
       "replies": 1,
       "media_status": "unavailable",
-      "media_reason": "资源地址不可用"
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -321,18 +321,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15059723436128672609",
-      "parent_comment_id": "",
-      "author": "理想413",
-      "content": "买的期权股能兑现了吗",
-      "likes": 0,
-      "created_at": "1795258931",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15059719133308983765",
       "parent_comment_id": "",
       "author": "徐桂娣",
@@ -351,18 +339,6 @@
       "content": "[强][强][强]",
       "likes": 0,
       "created_at": "1795251505",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15059446975083387667",
-      "parent_comment_id": "",
-      "author": "山高人为峰",
-      "content": "大哥，你瞧了吗？你老说瞧瞧的，",
-      "likes": 0,
-      "created_at": "1795225974",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -459,18 +435,6 @@
       "content": "相信万董，你一直努力奋进，我们紧跟着你，一定能成功，你辛苦了，我们发財有希望了！！！[爱心][爱心][爱心][爱心][爱心][發][發][發][發][發][强][强][强][强][强][礼物][礼物][礼物][礼物][礼物][玫瑰][玫瑰][玫瑰][玫瑰][玫瑰]",
       "likes": 0,
       "created_at": "1794921491",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15056593912908417039",
-      "parent_comment_id": "",
-      "author": "八方聚财1629",
-      "content": "明天18号敲钟了，大家开始发财了",
-      "likes": 0,
-      "created_at": "1794885863",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -638,18 +602,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15054066490208164428",
-      "parent_comment_id": "",
-      "author": "林楚明",
-      "content": "什么时候上市",
-      "likes": 1,
-      "created_at": "1794584571",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15054014716800212143",
       "parent_comment_id": "",
       "author": "贾淯宁1314",
@@ -772,7 +724,7 @@
       "platform": "channels",
       "comment_id": "15020230616480811554",
       "parent_comment_id": "",
-      "author": "丽萍🌺",
+      "author": "丽萍[emoji]",
       "content": "[强][强][强][合十][合十][合十]",
       "likes": 0,
       "created_at": "1790551020",
@@ -964,7 +916,7 @@
       "platform": "channels",
       "comment_id": "15008271314707814589",
       "parent_comment_id": "",
-      "author": "🌻天使的翅膀🌻",
+      "author": "[emoji]天使的翅膀[emoji]",
       "content": "/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong/:strong",
       "likes": 1,
       "created_at": "1789125360",
@@ -1101,34 +1053,58 @@
       "replies": 0
     }
   ],
-  "primary_count": 86,
+  "primary_count": 82,
   "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，包含大量点赞和祝福表情；部分评论提醒公司不要忘记早期参与者，属于中性；少数评论质疑上市、期权兑现或催促承诺，判为负面。分类计数为正面61条、中性22条、负面4条。",
+    "overall": "本批评论整体以正面支持为主，包含大量点赞和祝福表情；部分评论提及合发并暗示要求兑现承诺，带有质疑意味，判为负面；其余为普通提问或陈述。分类计数为正面62条、中性11条、负面10条。",
     "negatives": [
       {
-        "number": 26,
-        "reason": "质疑期权股能否兑现，表达对公司承诺的怀疑"
+        "number": 5,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
+      },
+      {
+        "number": 6,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
+      },
+      {
+        "number": 20,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
+      },
+      {
+        "number": 22,
+        "reason": "提及合发和投资，暗示要求兑现承诺，带有质疑意味"
+      },
+      {
+        "number": 24,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
       },
       {
         "number": 29,
-        "reason": "催促对方兑现承诺，带有质疑和催促意味"
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
       },
       {
-        "number": 38,
-        "reason": "提及敲钟上市，结合语境可能带有质疑或催促意味"
+        "number": 44,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
       },
       {
-        "number": 52,
-        "reason": "询问上市时间，结合语境可能带有质疑或催促意味"
+        "number": 82,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
+      },
+      {
+        "number": 83,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
+      },
+      {
+        "number": 84,
+        "reason": "提及合发，暗示要求兑现承诺，带有质疑意味"
       }
     ],
-    "positive_count": 61,
-    "neutral_count": 22,
-    "analyzed_count": 87,
+    "positive_count": 62,
+    "neutral_count": 11,
+    "analyzed_count": 83,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
