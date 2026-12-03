@@ -1,12 +1,29 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "15063218626332068385",
-  "started_at": 1796278258,
-  "completed_at": 1796200316,
+  "started_at": 1796289019,
+  "completed_at": 1796289022,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15063738640595815046",
+      "parent_comment_id": "",
+      "author": "御风乎",
+      "content": "[动画表情]",
+      "likes": 6,
+      "created_at": "1795737581",
+      "content_unavailable": false,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "analyzed",
+      "media_reason": "动态表情或图片待补取",
+      "media_description": "白底手写文字“最佳表演奖”配简笔画奖杯，无评论文字，结合视频文案属中性表达",
+      "visual_sentiment": "neutral",
+      "analysis_content": "图片或表情描述：白底手写文字“最佳表演奖”配简笔画奖杯，无评论文字，结合视频文案属中性表达"
+    },
     {
       "platform": "channels",
       "comment_id": "15063282229864632751",
@@ -18,23 +35,6 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15063738640595815046",
-      "parent_comment_id": "",
-      "author": "御风乎",
-      "content": "[动画表情]",
-      "likes": 5,
-      "created_at": "1795737581",
-      "content_unavailable": false,
-      "media_only": true,
-      "replies": 0,
-      "media_status": "analyzed",
-      "media_reason": "动态表情或图片待补取",
-      "media_description": "白底手写文字“最佳表演奖”配简笔画奖杯，无评论文字，结合视频文案属中性表达",
-      "visual_sentiment": "neutral",
-      "analysis_content": "图片或表情描述：白底手写文字“最佳表演奖”配简笔画奖杯，无评论文字，结合视频文案属中性表达"
     },
     {
       "platform": "channels",
@@ -64,10 +64,22 @@
       "platform": "channels",
       "comment_id": "15063358162177301691",
       "parent_comment_id": "",
-      "author": "爱真之音生态农业[emoji]",
+      "author": "爱真丰枢",
       "content": "坚定不移，不忘初心，方能致远[强][强][强]\n​",
       "likes": 3,
       "created_at": "1795692224",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067831035545521356",
+      "parent_comment_id": "",
+      "author": "番茄西红柿",
+      "content": "加油",
+      "likes": 0,
+      "created_at": "1796225432",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -263,7 +275,7 @@
       "parent_comment_id": "15063718894890649805",
       "author": "李霞",
       "content": "激活了需要交1280元吗，",
-      "likes": 0,
+      "likes": 1,
       "created_at": "1795756940",
       "content_unavailable": false,
       "media_only": false,
@@ -365,7 +377,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "评论仅含动画表情，无文字信息，无法判断态度"
     },
     {
@@ -493,6 +505,30 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15068097810474343604",
+      "parent_comment_id": "",
+      "author": "黎军1765",
+      "content": "钟都没敲了快完了",
+      "likes": 0,
+      "created_at": "1796257234",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067780023533903414",
+      "parent_comment_id": "",
+      "author": "舍得",
+      "content": "专业诈骗分子，不知害了多少人了，缺钱就年年上市来诈骗，垃圾食品",
+      "likes": 1,
+      "created_at": "1796219351",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15065226726156016242",
       "parent_comment_id": "",
       "author": "盛久(武警老兵)1554055039",
@@ -504,17 +540,26 @@
       "replies": 0
     }
   ],
-  "primary_count": 37,
+  "primary_count": 40,
   "reply_count": 2,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "全部评论以正面支持、点赞和感谢为主，含少量中性提问与陈述，无负面评论。",
-    "negatives": [],
+    "overall": "本批评论整体以正面支持为主，多数表达鼓励、赞美和感谢；少数为中性提问或陈述；个别负面评论涉及质疑进展和辱骂诽谤。",
+    "negatives": [
+      {
+        "number": 40,
+        "reason": "质疑敲钟进展，表达失望嘲讽"
+      },
+      {
+        "number": 41,
+        "reason": "辱骂诈骗分子、垃圾食品，恶意诽谤"
+      }
+    ],
     "positive_count": 32,
-    "neutral_count": 7,
-    "analyzed_count": 39,
+    "neutral_count": 8,
+    "analyzed_count": 42,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
@@ -525,6 +570,5 @@
     "description": "所有难熬的时刻，都是登顶前最后的考验，看得懂长远布局，才懂得这份坚守有多珍贵，脚步不停 一起静待佳音。#万全通 #新健康运动 #健康运动 ",
     "create_time": 1795675590,
     "account_name": "万董健身日记"
-  },
-  "error": "Locator.screenshot: Timeout 1992ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n"
+  }
 }
