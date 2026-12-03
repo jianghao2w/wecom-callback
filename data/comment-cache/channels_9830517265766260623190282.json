@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9830517265766260623190282",
-  "started_at": 1796195122,
-  "completed_at": 1796195136,
+  "started_at": 1796276731,
+  "completed_at": 1796276751,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -141,30 +141,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15006752532029381685",
-      "parent_comment_id": "",
-      "author": "杨树",
-      "content": "肌肉都不明显！！！",
-      "likes": 1,
-      "created_at": "1788944307",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15012702202401528598",
-      "parent_comment_id": "15006752532029381685",
-      "author": "David健身教练",
-      "content": "居然还是冠军[捂脸]",
-      "likes": 0,
-      "created_at": "1789653563",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15006746999924988472",
       "parent_comment_id": "",
       "author": "马姐",
@@ -175,7 +151,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -189,7 +165,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -228,26 +204,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 17,
-  "reply_count": 1,
+  "primary_count": 16,
+  "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面支持为主，多数为点赞和爱心表情；少数含贬损或嘲讽意味，个别陈述含义不明。",
-    "negatives": [
-      {
-        "number": 12,
-        "reason": "带感叹号贬损肌肉不明显"
-      },
-      {
-        "number": 13,
-        "reason": "捂脸表情含嘲讽质疑意味"
-      }
-    ],
+    "overall": "本批评论整体氛围积极，以点赞、爱心等表情为主，多为对视频内容的赞美与支持，情绪正面；另有少量普通陈述或含义不明的评论，无负面内容。",
+    "negatives": [],
     "positive_count": 11,
     "neutral_count": 3,
-    "analyzed_count": 16,
+    "analyzed_count": 14,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
