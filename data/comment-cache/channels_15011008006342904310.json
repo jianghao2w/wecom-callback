@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15011008006342904310",
-  "started_at": 1796198617,
-  "completed_at": 1796198636,
+  "started_at": 1796291297,
+  "completed_at": 1796291316,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -33,6 +33,30 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15053196585422822829",
+      "parent_comment_id": "",
+      "author": "黄江",
+      "content": "可是合肥的？[捂脸]",
+      "likes": 4,
+      "created_at": "1794480870",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 1
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15060911705751882585",
+      "parent_comment_id": "15053196585422822829",
+      "author": "夏斌520",
+      "content": "[捂脸]为合肥点赞",
+      "likes": 0,
+      "created_at": "1795400584",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15011275453818539150",
       "parent_comment_id": "",
       "author": "谭翠兰",
@@ -51,30 +75,6 @@
       "content": "为万董点赞[强][强][强]",
       "likes": 3,
       "created_at": "1794562685",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15053196585422822829",
-      "parent_comment_id": "",
-      "author": "黄江",
-      "content": "可是合肥的？[捂脸]",
-      "likes": 3,
-      "created_at": "1794480870",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15060911705751882585",
-      "parent_comment_id": "15053196585422822829",
-      "author": "夏斌520",
-      "content": "[捂脸]为合肥点赞",
-      "likes": 0,
-      "created_at": "1795400584",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -271,7 +271,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "穿猪八戒服装的人做动作，背景有人坐着，无文字与评论，视频文案谈企业持之以恒"
     },
     {
@@ -564,12 +564,12 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067591102815079409",
+      "comment_id": "15067845490523376197",
       "parent_comment_id": "",
-      "author": "鑫达总",
-      "content": "明天进牢房",
+      "author": "（杨）鸿福",
+      "content": "从小到大，只记住了一句话：王婆卖瓜，自卖自夸。",
       "likes": 0,
-      "created_at": "1796196830",
+      "created_at": "1796227155",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -598,21 +598,37 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，共30条正面表态，内容多为点赞、感恩及支持万董；中性评论16条，主要为普通询问和表情；另有1条负面评论，含诅咒性内容。",
+    "overall": "本批评论整体以正面支持为主，包含大量点赞、感恩和鼓励；部分评论对上市进展提出质疑或催促，判为负面；其余为普通提问或含义不明，判为中性。计数：正面30条，中性13条，负面5条。",
     "negatives": [
       {
+        "number": 1,
+        "reason": "结合语境，质疑公司承诺的上市日期，暗示未兑现"
+      },
+      {
+        "number": 14,
+        "reason": "结合语境，质疑公司上市进展，含嘲讽意味"
+      },
+      {
+        "number": 23,
+        "reason": "结合语境，暗示18号上市承诺，含催促质疑意味"
+      },
+      {
+        "number": 26,
+        "reason": "结合语境，质疑上市进展，含嘲讽意味"
+      },
+      {
         "number": 47,
-        "reason": "诅咒明天进牢房"
+        "reason": "用王婆卖瓜讽刺自卖自夸，贬损公司或人物"
       }
     ],
     "positive_count": 30,
-    "neutral_count": 16,
-    "analyzed_count": 47,
+    "neutral_count": 13,
+    "analyzed_count": 48,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "真正要做好一个企业，需要的是持之以恒#万全通 #新健康运动 #健康运动 ",
