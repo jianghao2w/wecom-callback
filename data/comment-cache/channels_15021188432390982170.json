@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15021188432390982170",
-  "started_at": 1796197776,
-  "completed_at": 1796197797,
+  "started_at": 1796290457,
+  "completed_at": 1796290476,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -981,6 +981,18 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15068053551147064644",
+      "parent_comment_id": "",
+      "author": "涛哥舞动奇迹",
+      "content": "投资者的权益，回报在哪里？给别人做嫁衣？我也是投资者之一。",
+      "likes": 0,
+      "created_at": "1796251958",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15066785211589794490",
       "parent_comment_id": "",
       "author": "徐诚13...",
@@ -1028,17 +1040,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 81,
+  "primary_count": 82,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以正面支持为主，用户多表达对上市的祝贺、期待和鼓励；另有部分中性提问或陈述，未出现负面评论。",
-    "negatives": [],
-    "positive_count": 60,
-    "neutral_count": 25,
-    "analyzed_count": 85,
+    "overall": "本批评论整体以正面情绪为主，用户大量使用[强][爱心]等表情符号表达赞美与支持，部分评论祝贺上市敲钟；中性评论多为提问和陈述，负面评论仅一条，质疑投资者权益。",
+    "negatives": [
+      {
+        "number": 82,
+        "reason": "质疑投资者权益和回报"
+      }
+    ],
+    "positive_count": 58,
+    "neutral_count": 27,
+    "analyzed_count": 86,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
