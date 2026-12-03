@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9205782910538098753446478",
-  "started_at": 1796195316,
-  "completed_at": 1796195334,
+  "started_at": 1796277091,
+  "completed_at": 1796277112,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -127,7 +127,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -359,18 +359,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15003361718218594856",
-      "parent_comment_id": "",
-      "author": "娇嗲奶乖公主",
-      "content": "还没我男友好看",
-      "likes": 0,
-      "created_at": "1788540091",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15003256387587938676",
       "parent_comment_id": "",
       "author": "好",
@@ -381,7 +369,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -673,18 +661,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15001727942773770525",
-      "parent_comment_id": "",
-      "author": "智慧天下",
-      "content": "这有啥意思？",
-      "likes": 0,
-      "created_at": "1788345330",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15001719579442219162",
       "parent_comment_id": "",
       "author": "huang",
@@ -718,92 +694,19 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001677626847988420",
-      "parent_comment_id": "",
-      "author": "骑行者的sun",
-      "content": "原配在哪里？[Facepalm][Facepalm]",
-      "likes": 19,
-      "created_at": "1788339331",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15003133860862102396",
-      "parent_comment_id": "",
-      "author": "漫步人生4901",
-      "content": "孩子都是谁生的[Worship]",
-      "likes": 0,
-      "created_at": "1788512928",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15002127912537951848",
-      "parent_comment_id": "",
-      "author": "梧凤栖梧[椰树]",
-      "content": "5个孩子，几个老婆？/::D",
-      "likes": 0,
-      "created_at": "1788393010",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15001804559720651113",
-      "parent_comment_id": "",
-      "author": "山间小溪",
-      "content": "几个老婆生5个孩子",
-      "likes": 0,
-      "created_at": "1788354463",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
     }
   ],
-  "primary_count": 60,
+  "primary_count": 54,
   "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，包含大量正面表情和祝福；中性评论占一定比例；负面评论较少，主要表现为少量质疑和嘲讽性内容，如质疑家庭关系、贬损外貌等。",
-    "negatives": [
-      {
-        "number": 30,
-        "reason": "贬损，比较说不如男友好看"
-      },
-      {
-        "number": 56,
-        "reason": "质疑，表示没意思"
-      },
-      {
-        "number": 60,
-        "reason": "质疑原配，带有嘲讽"
-      },
-      {
-        "number": 61,
-        "reason": "质疑孩子母亲，带有嘲讽"
-      },
-      {
-        "number": 62,
-        "reason": "质疑几个老婆，带有嘲讽"
-      },
-      {
-        "number": 63,
-        "reason": "质疑几个老婆生5个孩子，带有嘲讽"
-      }
-    ],
+    "overall": "本批评论以正面为主，包含大量点赞表情和祝福赞美；少数为中性提问或陈述；无负面评论。总计正面40条、中性15条、负面0条。",
+    "negatives": [],
     "positive_count": 40,
     "neutral_count": 15,
-    "analyzed_count": 61,
+    "analyzed_count": 55,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
