@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15054316719642642972",
-  "started_at": 1796200957,
-  "completed_at": 1796200978,
+  "started_at": 1796289617,
+  "completed_at": 1796289637,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -21,15 +21,17 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15067597118774254199",
+      "comment_id": "15067738556811906489",
       "parent_comment_id": "15054401424901933454",
-      "author": "zxl",
-      "content": "卫生间自己敲的",
+      "author": "所愿皆大成",
+      "content": "[图片]",
       "likes": 0,
-      "created_at": "1796197547",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
+      "created_at": "1796214408",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "已停用 TikHub 图片和表情补取"
     },
     {
       "platform": "channels",
@@ -117,6 +119,44 @@
     },
     {
       "platform": "channels",
+      "comment_id": "15054457259703994452",
+      "parent_comment_id": "",
+      "author": "万家福别墅高端系统门窗吕朝业",
+      "content": "逆袭成功[强][强][强]",
+      "likes": 3,
+      "created_at": "1794631154",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067737454392511920",
+      "parent_comment_id": "",
+      "author": "所愿皆大成",
+      "content": "[图片]",
+      "likes": 0,
+      "created_at": "1796214277",
+      "content_unavailable": true,
+      "media_only": true,
+      "replies": 0,
+      "media_status": "unavailable",
+      "media_reason": "已停用 TikHub 图片和表情补取"
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067648666287016366",
+      "parent_comment_id": "",
+      "author": "全挥不去",
+      "content": "家里铺红地毯[捂脸]",
+      "likes": 0,
+      "created_at": "1796203692",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
       "comment_id": "15067572623761803365",
       "parent_comment_id": "",
       "author": "大白菜",
@@ -135,18 +175,6 @@
       "content": "18号上市吗",
       "likes": 0,
       "created_at": "1796190425",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15067417417452428105",
-      "parent_comment_id": "",
-      "author": "美业增长陪跑",
-      "content": "哈哈哈哈回家走红毯[捂脸][强]",
-      "likes": 0,
-      "created_at": "1796176125",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -974,18 +1002,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15054457259703994452",
-      "parent_comment_id": "",
-      "author": "万家福别墅高端系统门窗吕朝业",
-      "content": "逆袭成功[强][强][强]",
-      "likes": 2,
-      "created_at": "1794631154",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15054445331777980835",
       "parent_comment_id": "",
       "author": "文心雕龙",
@@ -1111,34 +1127,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15054375841472121238",
-      "parent_comment_id": "",
-      "author": "一",
-      "content": "[图片]",
-      "likes": 0,
-      "created_at": "1794621448",
-      "content_unavailable": true,
-      "media_only": true,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15054375797613529494",
-      "parent_comment_id": "",
-      "author": "一",
-      "content": "[图片]",
-      "likes": 0,
-      "created_at": "1794621443",
-      "content_unavailable": true,
-      "media_only": true,
-      "replies": 0,
-      "media_status": "unavailable",
-      "media_reason": "图片获取或视觉分析失败"
-    },
-    {
-      "platform": "channels",
       "comment_id": "15054374191360055935",
       "parent_comment_id": "",
       "author": "卫海测控短剧",
@@ -1160,24 +1148,80 @@
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067671492983134449",
+      "parent_comment_id": "",
+      "author": "画饼艺术家",
+      "content": "有些钱还是少挣点，周文强已经进去了",
+      "likes": 0,
+      "created_at": "1796206413",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067670351823964967",
+      "parent_comment_id": "",
+      "author": "[膜拜]",
+      "content": "看看他学信网截图，估计是便宜",
+      "likes": 0,
+      "created_at": "1796206277",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
     }
   ],
-  "primary_count": 89,
+  "primary_count": 90,
   "reply_count": 6,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面情绪为主，大量使用点赞、爱心表情并赞美万董成功、衣锦还乡；少数负面评论嘲讽敲钟在卫生间并质疑上市真实性；其余为普通提问或含义不明的陈述。分类计数：正面59条，中性33条，负面1条。",
+    "overall": "本批评论整体以正面为主，包含大量点赞、爱心表情和赞美鼓励；部分评论对上市、敲钟、学历和挣钱方式提出质疑或嘲讽，判为负面；其余为普通提问或含义不明。分类计数：正面59条，中性26条，负面9条。",
     "negatives": [
       {
-        "number": 2,
-        "reason": "嘲讽敲钟在卫生间，质疑上市真实性"
+        "number": 1,
+        "reason": "质疑敲钟上市，含催促嘲讽意味"
+      },
+      {
+        "number": 4,
+        "reason": "以敲钟上市进行反讽"
+      },
+      {
+        "number": 13,
+        "reason": "质疑敲钟，含嘲讽"
+      },
+      {
+        "number": 14,
+        "reason": "质疑上市，含催促"
+      },
+      {
+        "number": 42,
+        "reason": "反讽一路顺，暗示炫耀"
+      },
+      {
+        "number": 87,
+        "reason": "质疑天天回去，含嘲讽"
+      },
+      {
+        "number": 90,
+        "reason": "表达厌烦，含负面"
+      },
+      {
+        "number": 95,
+        "reason": "质疑挣钱方式，提及周文强进去，含贬损"
+      },
+      {
+        "number": 96,
+        "reason": "质疑学历，含贬损"
       }
     ],
     "positive_count": 59,
-    "neutral_count": 33,
-    "analyzed_count": 93,
+    "neutral_count": 26,
+    "analyzed_count": 94,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
