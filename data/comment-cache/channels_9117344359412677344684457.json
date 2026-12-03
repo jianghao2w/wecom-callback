@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9117344359412677344684457",
-  "started_at": 1796194802,
-  "completed_at": 1796194817,
+  "started_at": 1796275891,
+  "completed_at": 1796275907,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -153,18 +153,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15021144553864432385",
-      "parent_comment_id": "",
-      "author": "訫洳芷氺",
-      "content": "自己夸自己",
-      "likes": 8,
-      "created_at": "1790659970",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15021125010697820721",
       "parent_comment_id": "",
       "author": "新天地",
@@ -224,22 +212,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 18,
+  "primary_count": 17,
   "reply_count": 0,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体以正面为主，多数通过点赞、爱心等表情表达支持与赞美；中性评论包括一条普通提问和一条含义不明的内容；负面评论仅有一条，为质疑自夸。",
-    "negatives": [
-      {
-        "number": 13,
-        "reason": "嘲讽自夸"
-      }
-    ],
+    "overall": "本批评论整体以正面赞美为主，包含点赞、爱心、玫瑰等表情及明确感谢支持，共15条正面；另有2条中性内容，分别为一条普通提问和一条含义不明的捂脸表情；无负面内容。",
+    "negatives": [],
     "positive_count": 15,
     "neutral_count": 2,
-    "analyzed_count": 18,
+    "analyzed_count": 17,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
