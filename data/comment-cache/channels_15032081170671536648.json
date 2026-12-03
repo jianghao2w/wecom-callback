@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15032081170671536648",
-  "started_at": 1796197656,
-  "completed_at": 1796197674,
+  "started_at": 1796290337,
+  "completed_at": 1796290354,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -151,7 +151,7 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "所有评论均为正面情感，共11条，无中性或负面内容；评论以感恩及点赞、爱心等表情表达赞美与支持。",
+    "overall": "所有评论均为正面情感，共11条，无中性或负面内容；评论以感恩、点赞、爱心、玫瑰等表情表达对万董及作品的赞美与支持。",
     "negatives": [],
     "positive_count": 11,
     "neutral_count": 0,
