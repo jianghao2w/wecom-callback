@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "15016828035664906751",
-  "started_at": 1796197956,
-  "completed_at": 1796197975,
+  "started_at": 1796290637,
+  "completed_at": 1796290656,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -11,7 +11,7 @@
       "platform": "channels",
       "comment_id": "15016846303383521564",
       "parent_comment_id": "",
-      "author": "燃牛工厂运营中心康仔",
+      "author": "南京康仔",
       "content": "万总牛逼，如果让兄弟们都能挣到钱就更好了。",
       "likes": 9,
       "created_at": "1790147579",
@@ -39,6 +39,18 @@
       "content": "肯定会的",
       "likes": 0,
       "created_at": "1794539570",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15067718188838755641",
+      "parent_comment_id": "",
+      "author": "有谁知我心",
+      "content": "领到钱了吗",
+      "likes": 0,
+      "created_at": "1796211980",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -455,7 +467,7 @@
       "platform": "channels",
       "comment_id": "15018229311924935024",
       "parent_comment_id": "",
-      "author": "200...",
+      "author": "20[钱]04-98李明银\n19921098812",
       "content": "[强][强][强][强][强][强]",
       "likes": 0,
       "created_at": "1790312446",
@@ -524,17 +536,30 @@
       "replies": 0
     }
   ],
-  "primary_count": 39,
+  "primary_count": 40,
   "reply_count": 4,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极正面，以点赞表情、赞美、感谢和鼓励为主，共38条正面评论；另有5条中性评论，多为含义不明的提问和调侃；无负面评论。",
-    "negatives": [],
-    "positive_count": 38,
-    "neutral_count": 5,
-    "analyzed_count": 43,
+    "overall": "本批评论整体以正面支持为主，包含大量点赞和鼓励；少数负面评论质疑领钱和会员收益，暗示承诺未兑现。分类计数为正面40条、中性1条、负面3条。",
+    "negatives": [
+      {
+        "number": 4,
+        "reason": "质疑是否领到钱，暗示承诺未兑现"
+      },
+      {
+        "number": 10,
+        "reason": "暗示只有上层丰收，下面的人未必，带嘲讽质疑"
+      },
+      {
+        "number": 19,
+        "reason": "暗示会员未必都笑，质疑公司承诺"
+      }
+    ],
+    "positive_count": 40,
+    "neutral_count": 1,
+    "analyzed_count": 44,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
