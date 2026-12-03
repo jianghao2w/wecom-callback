@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "14993679873004276261",
-  "started_at": 1796199997,
-  "completed_at": 1796200020,
+  "started_at": 1796292677,
+  "completed_at": 1796292698,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -451,7 +451,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "画面语义不明确",
+      "media_reason": "已停用 TikHub 图片和表情补取",
       "media_description": "画面为白底红色书法字“霸生”，配彩色竖线纹理，视频文案祝贺万总获WFF冠军，评论为空，无法判断态度。"
     },
     {
@@ -475,7 +475,7 @@
       "platform": "channels",
       "comment_id": "14994300510927129186",
       "parent_comment_id": "",
-      "author": "燃牛工厂运营中心康仔",
+      "author": "南京康仔",
       "content": "牛逼",
       "likes": 0,
       "created_at": "1787459911",
@@ -1760,16 +1760,16 @@
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "两批评论整体情绪高度正面，绝大多数为对万董获得WFF健身大赛冠军的祝贺、赞美、感谢与点赞支持，表达钦佩和祝福；少数为中性普通陈述、提问或外貌陈述，无任何负面评论。分类计数显示正面138条、中性5条、负面0条。",
+    "overall": "所有评论整体以正面为主，共139条正面、5条中性、0条负面。评论内容集中祝贺和赞美万总获得WFF健身比赛冠军，表达支持、敬佩与祝福；少数中性评论为含义不明的提问、调侃或外貌年龄陈述，无任何负面评论。",
     "negatives": [],
-    "positive_count": 138,
+    "positive_count": 139,
     "neutral_count": 5,
-    "analyzed_count": 143,
+    "analyzed_count": 144,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
     "response_suggestions": [],
-    "unavailable_count": 1
+    "unavailable_count": 0
   },
   "video": {
     "description": "恭喜万总获得wff冠军#wff #健身比赛 #万全通",
