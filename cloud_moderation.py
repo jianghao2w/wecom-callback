@@ -20,6 +20,7 @@ HOME = PLATFORM + '/platform/interaction/comment?isImageMode=0'
 API = PLATFORM + '/micro/interaction/cgi-bin/mmfinderassistant-bin'
 FIELDS = ('_log_finder_uin', '_log_finder_id', 'rawKeyBuff', 'pluginSessionId', 'scene', 'reqScene')
 LOGIN_TTL = 300
+LOGIN_NOTICE_INTERVAL = 1800
 
 
 class LoginRequired(Exception):
@@ -216,6 +217,7 @@ class CloudModeration:
         self.lock = threading.Lock()
         self.status = 'idle'
         self.challenge = None
+        self.next_login_notice = 0
         self.png = None
         self.wake = threading.Event()
         self.reset = False
@@ -246,6 +248,8 @@ class CloudModeration:
             future.set_result(operation(browser))
         except Exception as exc:
             future.set_exception(exc)
+            if isinstance(exc, LoginRequired):
+                self.notify_login_required()
 
     def issue_login(self):
         token = secrets.token_urlsafe(32)
@@ -256,6 +260,26 @@ class CloudModeration:
             self.reset = True
         self.wake.set()
         return self.origin + '/cloud-login#' + token
+
+    def notify_login_required(self):
+        now = time.monotonic()
+        with self.lock:
+            if now < self.next_login_notice or (self.challenge and self.status != 'ready'
+                                               and now < self.challenge[1]):
+                return
+        link = self.issue_login()
+        try:
+            self.notice(f'【视频号监控】「{self.account}」需要重新授权。请在 5 分钟内打开链接，用微信扫码并确认。\n{link}\n'
+                        '授权成功后系统会自动续跑，无需在群里回复或手动重跑。')
+        except Exception as error:
+            with self.lock:
+                self.challenge = None
+                self.next_login_notice = now + 60
+            print(f'云端登录提醒发送失败: {type(error).__name__}', flush=True)
+        else:
+            with self.lock:
+                self.next_login_notice = now + LOGIN_NOTICE_INTERVAL
+            print('已发送视频号云端登录提醒', flush=True)
 
     def arm_enrollment(self):
         with self.lock:
@@ -385,8 +409,6 @@ class CloudModeration:
             verified = None
             opened_at = 0
             wrong_account = False
-            needs_notice = self.active
-            blocked_login = False
             slot = False
             idle_since = time.monotonic()
             next_receipt_attempt = 0
@@ -400,11 +422,13 @@ class CloudModeration:
                         print(f'删除结果通知发送失败: {type(error).__name__}', flush=True)
                 with self.lock:
                     challenge, status = self.challenge, self.status
+                    retry_notice = time.monotonic() >= self.next_login_notice
                     reset, self.reset = self.reset, False
                 pending_login = challenge and status != 'ready' and time.monotonic() < challenge[1]
                 batches = self.store.confirmed_batches(self.account_key if self.capacity is not None else None) if self.active else []
                 waiting = self.active and self.store.cloud_waiting(self.account_key)
-                work = pending_login or not self.reads.empty() or (self.armed and status == 'ready') or (not blocked_login and (batches or waiting))
+                deletion_work = (batches or waiting) and (status == 'ready' or retry_notice)
+                work = pending_login or not self.reads.empty() or (self.armed and status == 'ready') or deletion_work
                 if work:
                     idle_since = time.monotonic()
                 if not work:
@@ -460,10 +484,10 @@ class CloudModeration:
                             browser.auth = None
                             continue
                         verified = browser.generation
-                        blocked_login = False
                         self.publish_status('ready')
                         self.store.requeue_cloud_owner(self.anchor_id, self.account_key)
-                        needs_notice = True
+                        with self.lock:
+                            self.next_login_notice = 0
                         if self.active:
                             self.store.resume_cloud(self.account_key)
                     if browser.auth is None and pending_login:
@@ -487,12 +511,9 @@ class CloudModeration:
                             opened_at = time.monotonic()
                             continue
                         self.process(browser, batches[0])
-                    elif (browser.auth is None and needs_notice and not pending_login and
-                          time.monotonic() - opened_at > 8 and (batches or self.store.cloud_waiting(self.account_key))):
-                        needs_notice = False
-                        blocked_login = True
-                        link = self.issue_login()
-                        self.notice(f'目标视频号「{self.account}」需要重新验证，待删除任务已暂停。请在 5 分钟内打开官方二维码：{link}')
+                    elif browser.auth is None and retry_notice and not pending_login and time.monotonic() - opened_at > 8 and (batches or waiting):
+                        if browser.qr():
+                            self.notify_login_required()
                 except LoginRequired:
                     browser.auth = None
                     verified = None

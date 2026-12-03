@@ -935,7 +935,7 @@ def collect_target(platform, content_id, chat_id="", on_complete=None, first_run
             }
             if FULL_ANALYSIS_ENABLED:
                 numbered = [{**comment, 'number': i + 1} for i, comment in enumerate(comments)]
-                result['analysis'] = DeepSeekBatch(LLM_API_URL, LLM_API_KEY, LLM_MODEL).analyze(numbered)
+                result['analysis'] = DeepSeekBatch(LLM_API_URL, LLM_API_KEY, LLM_MODEL).analyze(numbered, video_context=video_context)
             if platform in ('channels', 'douyin'):
                 try:
                     if platform == 'douyin':
