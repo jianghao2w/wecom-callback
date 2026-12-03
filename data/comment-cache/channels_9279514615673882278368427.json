@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9279514615673882278368427",
-  "started_at": 1796194911,
-  "completed_at": 1796194918,
+  "started_at": 1796276251,
+  "completed_at": 1796276268,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -15,18 +15,6 @@
       "content": "股票代码",
       "likes": 9,
       "created_at": "1791588469",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15043910608407370950",
-      "parent_comment_id": "",
-      "author": "吴华庆",
-      "content": "拿什么上[捂脸]",
-      "likes": 0,
-      "created_at": "1793373895",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -332,22 +320,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 24,
+  "primary_count": 23,
   "reply_count": 3,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极支持，以点赞和爱心表情为主，共19条正面评论；另有7条中性评论，多为普通提问；仅1条负面评论，涉及对上市能力的质疑。",
+    "overall": "本批评论以正面点赞表情为主，表达支持；少数中性提问和一条质疑公司公信力的负面评论。整体情绪偏正面，共17条正面、8条中性、1条负面。",
     "negatives": [
       {
-        "number": 2,
-        "reason": "“拿什么上”带嘲讽质疑上市能力"
+        "number": 15,
+        "reason": "质疑公司公信力，暗示不如央企"
       }
     ],
-    "positive_count": 19,
-    "neutral_count": 7,
-    "analyzed_count": 27,
+    "positive_count": 17,
+    "neutral_count": 8,
+    "analyzed_count": 26,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
