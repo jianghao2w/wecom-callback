@@ -1,7 +1,117 @@
 {
-  "status": "failed",
+  "status": "complete",
   "platform": "channels",
   "content_id": "9189365373397022876808732",
-  "started_at": 1796195437,
-  "error": ""
+  "started_at": 1796277241,
+  "completed_at": 1796277242,
+  "pages": 0,
+  "page_limit_reached": false,
+  "comments": [
+    {
+      "platform": "channels",
+      "comment_id": "15018142710969077052",
+      "parent_comment_id": "",
+      "author": "华刚",
+      "content": "也就50多岁的样子[捂脸]",
+      "likes": 0,
+      "created_at": "1790302122",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15006464287113416440",
+      "parent_comment_id": "",
+      "author": "祭酒",
+      "content": "[强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][强][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心][爱心]",
+      "likes": 0,
+      "created_at": "1788909946",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15001855856631159356",
+      "parent_comment_id": "",
+      "author": "啊明湛江生蚝",
+      "content": "牛",
+      "likes": 0,
+      "created_at": "1788360578",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "15001502901273562257",
+      "parent_comment_id": "",
+      "author": "徐哥",
+      "content": "身体好的话还可以干30年，这种身体是很多年轻人不一定比的过的，不在意保养，30～40岁就会弄出一身老年病",
+      "likes": 0,
+      "created_at": "1788318503",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14999394073742023586",
+      "parent_comment_id": "",
+      "author": "于荣珍",
+      "content": "[强][强][强][强][强]",
+      "likes": 0,
+      "created_at": "1788067111",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14998807543779429296",
+      "parent_comment_id": "",
+      "author": "谭翠兰",
+      "content": "感恩大爱的万董辛苦了[合十][合十][合十]",
+      "likes": 0,
+      "created_at": "1787997191",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    },
+    {
+      "platform": "channels",
+      "comment_id": "14998724446090827952",
+      "parent_comment_id": "",
+      "author": "宋桂云",
+      "content": "[强][强][强]",
+      "likes": 0,
+      "created_at": "1787987285",
+      "content_unavailable": false,
+      "media_only": false,
+      "replies": 0
+    }
+  ],
+  "primary_count": 7,
+  "reply_count": 0,
+  "reply_pages": 0,
+  "source": "wechat_assistant",
+  "analysis": {
+    "no_comments": false,
+    "overall": "评论整体呈正面态度，多数以点赞表情或简短称赞表达对健美者的认可，仅有一条为中性陈述，无负面内容。",
+    "negatives": [],
+    "positive_count": 6,
+    "neutral_count": 1,
+    "analyzed_count": 7,
+    "classification_valid": true,
+    "themes": [],
+    "urgent": [],
+    "response_suggestions": [],
+    "unavailable_count": 0
+  },
+  "video": {
+    "description": "别拿年龄当借口！55 岁 5 个孩子的爸，事业爱情双丰收，照样征战健美比赛#万全通 #健美 #新健康运动",
+    "create_time": 1787973300,
+    "account_name": "万董健身日记"
+  }
 }
