@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9345817774185434619825601",
-  "started_at": 1796194635,
-  "completed_at": 1796194643,
+  "started_at": 1796275531,
+  "completed_at": 1796275549,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -27,18 +27,6 @@
       "content": "AAQL",
       "likes": 0,
       "created_at": "1793188856",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15044324871680040188",
-      "parent_comment_id": "",
-      "author": "小高7801",
-      "content": "合发上市了？为啥伙伴们都不知道呢！等快10年了？",
-      "likes": 0,
-      "created_at": "1793423279",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -199,7 +187,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -238,22 +226,17 @@
       "replies": 0
     }
   ],
-  "primary_count": 18,
+  "primary_count": 17,
   "reply_count": 1,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体情绪积极，以点赞表情和正面赞美为主；存在个别对上市真实性的质疑与失望等负面声音，另有少量普通提问和含义不明的陈述。",
-    "negatives": [
-      {
-        "number": 3,
-        "reason": "质疑上市真实性并表达等待近10年的失望"
-      }
-    ],
+    "overall": "本批评论整体氛围积极支持，以点赞表情和正面赞美为主，另有少数普通提问或含义不明的内容，无明显负面内容。",
+    "negatives": [],
     "positive_count": 12,
     "neutral_count": 5,
-    "analyzed_count": 18,
+    "analyzed_count": 17,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
