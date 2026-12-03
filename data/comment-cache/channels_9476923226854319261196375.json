@@ -2,8 +2,8 @@
   "status": "complete",
   "platform": "channels",
   "content_id": "9476923226854319261196375",
-  "started_at": 1796194926,
-  "completed_at": 1796194957,
+  "started_at": 1796276311,
+  "completed_at": 1796276346,
   "pages": 0,
   "page_limit_reached": false,
   "comments": [
@@ -185,7 +185,7 @@
       "created_at": "1789541131",
       "content_unavailable": false,
       "media_only": false,
-      "replies": 2
+      "replies": 1
     },
     {
       "platform": "channels",
@@ -195,18 +195,6 @@
       "content": "发财了！一股一般值2百5十万[掩面]",
       "likes": 0,
       "created_at": "1789546861",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011837435589237797",
-      "parent_comment_id": "15011759050191277773",
-      "author": "罗莉",
-      "content": "不要吓我，我胆子小，跟随都快11年了",
-      "likes": 0,
-      "created_at": "1789550475",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -645,18 +633,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15012293650841405748",
-      "parent_comment_id": "",
-      "author": "善缘路上",
-      "content": "希望这次是真的",
-      "likes": 0,
-      "created_at": "1789604860",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15012288391582260748",
       "parent_comment_id": "",
       "author": "妙音天女（陆瑛）",
@@ -867,18 +843,6 @@
       "content": "家人安康！愿所有合发人都马年成功，万董成功，我们拿回本金发大财！",
       "likes": 0,
       "created_at": "1789562657",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011936175695597049",
-      "parent_comment_id": "",
-      "author": "淡然",
-      "content": "那我们的期权股什么时候可以翻身了",
-      "likes": 0,
-      "created_at": "1789562246",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -1677,18 +1641,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011894008623532419",
-      "parent_comment_id": "",
-      "author": "张金伟",
-      "content": "不要再让人失望了",
-      "likes": 0,
-      "created_at": "1789557219",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15011893983720054024",
       "parent_comment_id": "",
       "author": "敏",
@@ -1819,7 +1771,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1833,7 +1785,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1847,7 +1799,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1861,7 +1813,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -1971,13 +1923,13 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
       "comment_id": "15011884399853837355",
       "parent_comment_id": "",
-      "author": "八一杠～[枪][枪]",
+      "author": "八一杠～🔫",
       "content": "[动画表情]",
       "likes": 0,
       "created_at": "1789556074",
@@ -1985,7 +1937,7 @@
       "media_only": true,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -2577,18 +2529,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011857674964373235",
-      "parent_comment_id": "",
-      "author": "樊伟",
-      "content": "别说了，干点实事[捂脸][捂脸]",
-      "likes": 0,
-      "created_at": "1789552888",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15011857589361055883",
       "parent_comment_id": "",
       "author": "龚维治",
@@ -2721,18 +2661,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011846710641561223",
-      "parent_comment_id": "",
-      "author": "兵哥",
-      "content": "低调吧，不然，，，，，",
-      "likes": 0,
-      "created_at": "1789551581",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15011846162860542539",
       "parent_comment_id": "",
       "author": "杨秀玲",
@@ -2811,30 +2739,6 @@
       "content": "家人安康[合十][合十][合十][爱心][爱心][爱心][爱心][爱心]",
       "likes": 2,
       "created_at": "1789550919",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011840714619362037",
-      "parent_comment_id": "",
-      "author": "吴炳菊",
-      "content": "到时候 愿万总兑现承诺",
-      "likes": 1,
-      "created_at": "1789550866",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 1
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15013179929094064667",
-      "parent_comment_id": "15011840714619362037",
-      "author": "万董健身日记",
-      "content": "肯定会的/:strong",
-      "likes": 0,
-      "created_at": "1789710513",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -3381,18 +3285,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011819429614722186",
-      "parent_comment_id": "",
-      "author": "章婉钰",
-      "content": "万总希望这一次你说的是真的。等了这么多年。",
-      "likes": 0,
-      "created_at": "1789548329",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15011818607442401872",
       "parent_comment_id": "",
       "author": "兰廷淑",
@@ -3453,18 +3345,6 @@
     },
     {
       "platform": "channels",
-      "comment_id": "15011817676061085375",
-      "parent_comment_id": "",
-      "author": "健康就是财富[emoji] [emoji] [emoji]",
-      "content": "10年磨一剑，这回真的上市啊！要真的上市没白等",
-      "likes": 0,
-      "created_at": "1789548120",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
       "comment_id": "15011816259648363076",
       "parent_comment_id": "",
       "author": "马姐2900",
@@ -3487,7 +3367,7 @@
       "media_only": false,
       "replies": 0,
       "media_status": "unavailable",
-      "media_reason": "动态表情或图片待补取"
+      "media_reason": "TikHub 未能补取图片或表情"
     },
     {
       "platform": "channels",
@@ -3833,18 +3713,6 @@
       "content": "上超市吧",
       "likes": 0,
       "created_at": "1789546376",
-      "content_unavailable": false,
-      "media_only": false,
-      "replies": 0
-    },
-    {
-      "platform": "channels",
-      "comment_id": "15011802955197714489",
-      "parent_comment_id": "",
-      "author": "米克",
-      "content": "我怎么感觉你是假发呢",
-      "likes": 0,
-      "created_at": "1789546365",
       "content_unavailable": false,
       "media_only": false,
       "replies": 0
@@ -6061,7 +5929,7 @@
       "platform": "channels",
       "comment_id": "15011798612938267021",
       "parent_comment_id": "",
-      "author": "品茶：品人生🙏 🙏 🙏 🌹",
+      "author": "品茶：品人生[膜拜] [膜拜] [膜拜] [玫瑰]",
       "content": "家人安康[合十][合十][合十]",
       "likes": 0,
       "created_at": "1789545847",
@@ -6238,58 +6106,22 @@
       "replies": 0
     }
   ],
-  "primary_count": 501,
-  "reply_count": 17,
+  "primary_count": 492,
+  "reply_count": 15,
   "reply_pages": 0,
   "source": "wechat_assistant",
   "analysis": {
     "no_comments": false,
-    "overall": "本批评论整体氛围高度积极，绝大多数为正面祝福和感恩，集中表达对家人安康、马年成功的祝愿，以及对万董/万总的感谢、鼓励与支持；少数为中性提问、陈述或含义不明；个别评论对上市进展提出质疑、催促或含贬损意味，判为负面。",
+    "overall": "所有批次评论均以正面祝福、感恩和支持为主，集中表达对家人安康、马年成功的美好祝愿，以及对万董/万总的支持与称赞；少数为中性提问或陈述，仅有一条负面抱怨投资人很苦。整体氛围积极正面，正面评论占绝对多数。",
     "negatives": [
       {
-        "number": 17,
-        "reason": "表达担忧和不安，对进展有疑虑"
-      },
-      {
-        "number": 54,
-        "reason": "表达怀疑，对真实性有疑虑"
-      },
-      {
-        "number": 73,
-        "reason": "质疑期权股何时能翻身，表达不满和催促"
-      },
-      {
-        "number": 140,
-        "reason": "表达失望与不满"
-      },
-      {
-        "number": 214,
-        "reason": "催促干实事，表达不满"
-      },
-      {
-        "number": 226,
-        "reason": "劝低调，含质疑警示意味"
-      },
-      {
-        "number": 234,
-        "reason": "对兑现承诺的质疑"
-      },
-      {
-        "number": 281,
-        "reason": "表达对承诺的质疑和等待的失望"
-      },
-      {
-        "number": 287,
-        "reason": "对上市进展的质疑和催促"
-      },
-      {
-        "number": 319,
-        "reason": "质疑对方是假发，含贬损意味"
+        "number": 118,
+        "reason": "表达投资人很苦，隐含对现状的抱怨和失望"
       }
     ],
-    "positive_count": 389,
-    "neutral_count": 113,
-    "analyzed_count": 512,
+    "positive_count": 482,
+    "neutral_count": 18,
+    "analyzed_count": 501,
     "classification_valid": true,
     "themes": [],
     "urgent": [],
