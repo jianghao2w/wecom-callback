@@ -206,9 +206,11 @@ update();
 
 
 class CloudModeration:
-    def __init__(self, path, account, anchor_id, origin, metadata, notice, *, account_key='default', capacity=None):
+    def __init__(self, path, account, anchor_id, origin, metadata, notice, *,
+                 account_key='default', capacity=None, auto_login_notices=True):
         self.store = ApprovalStore(path)
         self.account_key = account_key
+        self.auto_login_notices = auto_login_notices
         self.capacity = capacity
         folder = 'channels-browser' if account_key == 'default' else 'channels-browser-' + account_key
         self.profile = Path(path).parent / folder
@@ -278,6 +280,8 @@ class CloudModeration:
         return self.origin + '/cloud-login#' + token
 
     def notify_login_required(self):
+        if not self.auto_login_notices:
+            return
         link = self.issue_login(automatic=True)
         if not link:
             return

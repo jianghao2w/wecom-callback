@@ -415,7 +415,7 @@ MONITORED_CHANNEL = 'v2_060000231003b20faec8c4e48b1ccad1cf04ee33b07789d0e5290cb6
 MONITORED_CHANNEL_NAME = '万董健身日记'
 CHANNELS_OFFICIAL_READ = os.environ.get('CHANNELS_OFFICIAL_READ', '1') == '1'
 CHANNELS_TIKHUB_MEDIA_ENABLED = os.environ.get('CHANNELS_TIKHUB_MEDIA_ENABLED', '0') == '1'
-MONITORING_PAUSED = os.environ.get('MONITORING_PAUSED', '0') != '0'
+MONITORING_PAUSED = os.environ.get('MONITORING_PAUSED', '1') != '0'
 
 
 def monitored_channel_browser():
@@ -1090,6 +1090,8 @@ def monitor_loop():
 
 
 def official_rerun_loop():
+    if MONITORING_PAUSED:
+        return
     store = ScheduleStore(APPROVAL_DB_PATH)
     while True:
         try:
@@ -1316,6 +1318,8 @@ def cloud_login_manage():
         counts = store.official_rerun_status()
         if action == 'official-rerun-status':
             return jsonify(counts), 200, cloud_headers()
+        if MONITORING_PAUSED:
+            return jsonify(error='monitoring_paused', status=counts), 503, cloud_headers()
         if counts.get('queued') or counts.get('running'):
             return jsonify(error='rerun_in_progress', status=counts), 409, cloud_headers()
         tracked = store.account_work_metadata()
@@ -1779,11 +1783,13 @@ if __name__ == '__main__':
         cloud_moderation = CloudAccounts(APPROVAL_DB_PATH,
             os.environ.get('CHANNELS_CLOUD_ACCOUNT', '万董健身日记'),
             os.environ.get('CHANNELS_CLOUD_ANCHOR', '15063953891783477757'),
-            'https://' + os.environ['RAILWAY_PUBLIC_DOMAIN'], load_video_metadata, send_approval_message)
+            'https://' + os.environ['RAILWAY_PUBLIC_DOMAIN'], load_video_metadata, send_approval_message,
+            auto_login_notices=not MONITORING_PAUSED)
         print(f'已清理积压的旧待确认批次: {cloud_moderation.store.prune_old_unconfirmed()}', flush=True)
         threading.Thread(target=cloud_moderation.loop, daemon=True).start()
-        threading.Thread(target=official_rerun_loop, daemon=True, name='official-rerun').start()
     if not MONITORING_PAUSED:
+        if cloud_moderation:
+            threading.Thread(target=official_rerun_loop, daemon=True, name='official-rerun').start()
         threading.Thread(target=monitor_loop, daemon=True).start()
         if APPROVAL_DB_PATH and APPROVAL_CHAT_ID and (CHANNELS_OFFICIAL_READ or TIKHUB_TOKEN):
             threading.Thread(target=channel_sync_loop, daemon=True, name='channel-account-sync').start()

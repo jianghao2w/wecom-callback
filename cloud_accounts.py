@@ -6,8 +6,9 @@ from cloud_moderation import CloudModeration
 
 
 class CloudAccounts:
-    def __init__(self, path, default_account, anchor_id, origin, metadata, notice):
+    def __init__(self, path, default_account, anchor_id, origin, metadata, notice, *, auto_login_notices=True):
         self.path, self.origin, self.metadata, self.notice = path, origin, metadata, notice
+        self.auto_login_notices = auto_login_notices
         self.store = ApprovalStore(path)
         self.store.add_cloud_account(default_account, anchor_id, 'default')
         self.capacity = threading.BoundedSemaphore(2)
@@ -23,7 +24,8 @@ class CloudAccounts:
             worker = self.workers.get(key)
             if worker is None:
                 worker = CloudModeration(self.path, row['name'], row['anchor_id'], self.origin,
-                    self.metadata, self.notice, account_key=key, capacity=self.capacity)
+                    self.metadata, self.notice, account_key=key, capacity=self.capacity,
+                    auto_login_notices=self.auto_login_notices)
                 self.workers[key] = worker
                 threading.Thread(target=worker.loop, daemon=True, name='cloud-video-'+key).start()
             return worker
